@@ -12,13 +12,16 @@ ICD: 6A01.1
 
 In *The King's Speech* (2010), directed by Tom Hooper, King George VI, who has stammered since childhood, broadcasts Britain's declaration of war on 3 September 1939, with his speech therapist Lionel Logue silently guiding him through each phrase. Beneath his voice plays the second movement, [Allegretto, of Beethoven's Symphony No. 7 in A major, Op. 92 (1812)](https://www.youtube.com/watch?v=XJ45tVkUefo). The movement opens with a held wind chord, followed by a quiet theme in A minor played by violas, cellos, and basses. This theme is built on one repeating rhythm (long, two short, long, long). Then the second violins join, the first violins add a countermelody, and the same pattern grows louder until the full orchestra is sounding. As this recurring rhythm fills the gaps in the king's speech, the stammer is heard as [a struggle being steadily overcome](./kim-sungeun.md), and the audience is invited to listen with him rather than merely hear him. At the same time, the crescendo seems to promise an arrival before he reaches it. Because this is a live wartime broadcast, in which the nation expects its king to speak in a steady, unbroken voice, that promise resonates with the public's hope that his stammer will disappear, an expectation characteristic of the restitution narrative. The music can thus be heard as voicing a social demand for fluency. With the crescendo arriving before the king does, the scene leaves open whether the music gives voice to the king's own struggle or to the public's expectation.
 
+<img src="./lee-chaeeun.png" alt="A man in military uniform leans toward an old microphone in a recording room. Scattered letters spill from his chest, and a musical staff flows like a wave from the microphone to the people watching beyond a glass window." style="width:50%;" />
 
-Read through Frank's three types of illness narrative, this scene marks a shift from restitution toward quest. While the crescendo promises an arrival in advance, the public hopes for the restitution of a fluent king, yet his stammer does not disappear when the broadcast ends. The speech succeeds not as a cure but as the king fulfilling his role phrase by phrase, supported by Logue's silent gestures. Here the recurring rhythm does not erase the king's silences; it continues alongside them, sounding a process of moving forward with help. The music thus offers a promise of restitution while turning the narrative toward a quest, in which the speech goes on without a cure.
 
+Arthur Frank distinguishes three types of illness narrative: restitution, chaos, and quest. Read through these, George VI's story in this scene is closest to quest, though it begins from the hope for restitution. While the crescendo promises an arrival in advance, the public hopes for the restitution of a fluent king, yet his stammer does not disappear when the broadcast ends. The speech succeeds not as a cure but as the king fulfilling his role phrase by phrase, supported by Logue's silent gestures. Here the recurring rhythm does not erase the king's silences; it continues alongside them, sounding a process of moving forward with help. The music thus offers a promise of restitution while turning the narrative toward a quest, in which the speech goes on without a cure.
 
 ## My Funeral Music
 
 At my funeral, I would like Louis Armstrong's ["What a Wonderful World"](https://www.youtube.com/watch?v=CaCSuzR4DwM) to be played. The song calmly finds beauty in ordinary things such as trees, skies, and children. I hope my farewell will not be filled only with sorrow, but will also be a time to remember the ordinary days we shared. To the family and friends who come to see me off, I want this song to say: keep finding something beautiful in each of your days.
+
+
 
 # 킹스 스피치
 
@@ -27,8 +30,7 @@ At my funeral, I would like Louis Armstrong's ["What a Wonderful World"](https:/
 <img src="./lee-chaeeun.png" alt="군복 차림의 남자가 녹음실의 오래된 마이크 쪽으로 몸을 숙이고 있다. 그의 가슴에서는 흩어진 글자들이 쏟아지고, 마이크에서는 오선보가 물결처럼 이어져 유리창 너머로 지켜보는 사람들에게 닿는다." style="width:50%;" />
 
 
-프랭크의 세 유형으로 읽으면 이 장면은 복원 서사에서 탐구 서사로 기울어 가는 지점에 있다. 크레센도가 먼저 도착점을 약속하는 동안 대중은 말더듬이 사라지는 복원을 기대하지만 연설이 끝나도 왕의 말더듬은 사라지지 않는다. 연설의 성공은 완치가 아니라, 로그의 손짓에 기대어 한 구절씩 이어 가며 왕의 역할을 해내는 데 있다. 이때 되풀이되는 리듬은 왕의 침묵을 지워 주는 대신 그 곁에서 함께 이어지며 도움을 받으며 나아가는 과정을 들려준다. 그래서 이 음악은 복원을 약속하는 듯하면서도, 완치 없이 이어지는 연설을 통해 서사의 방향을 탐구로 옮긴다.
-
+아서 프랭크(Arthur Frank)는 질환 서사를 복원, 혼돈, 탐구의 세 유형으로 나눈다. 이에 비추어 보면 이 장면 속 조지 6세의 서사는 복원을 바라는 데서 출발하지만 탐구 서사에 가장 가깝다. 크레센도가 먼저 도착점을 약속하는 동안 대중은 말더듬이 사라지는 복원을 기대하지만 연설이 끝나도 왕의 말더듬은 사라지지 않는다. 연설의 성공은 완치가 아니라, 로그의 손짓에 기대어 한 구절씩 이어 가며 왕의 역할을 해내는 데 있다. 이때 되풀이되는 리듬은 왕의 침묵을 지워 주는 대신 그 곁에서 함께 이어지며 도움을 받으며 나아가는 과정을 들려준다. 그래서 이 음악은 복원을 약속하는 듯하면서도, 완치 없이 이어지는 연설을 통해 서사의 방향을 탐구로 옮긴다.
 
 ## 나의 장례식 음악
 
