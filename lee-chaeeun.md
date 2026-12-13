@@ -15,6 +15,7 @@ In *The King's Speech* (2010), directed by Tom Hooper, King George VI, who has s
 
 Read through Frank's three types of illness narrative, this scene marks a shift from restitution toward quest. While the crescendo promises an arrival in advance, the public hopes for the restitution of a fluent king, yet his stammer does not disappear when the broadcast ends. The speech succeeds not as a cure but as the king fulfilling his role phrase by phrase, supported by Logue's silent gestures. Here the recurring rhythm does not erase the king's silences; it continues alongside them, sounding a process of moving forward with help. The music thus offers a promise of restitution while turning the narrative toward a quest, in which the speech goes on without a cure.
 
+
 ## My Funeral Music
 
 At my funeral, I would like Louis Armstrong's ["What a Wonderful World"](https://www.youtube.com/watch?v=CaCSuzR4DwM) to be played. The song calmly finds beauty in ordinary things such as trees, skies, and children. I hope my farewell will not be filled only with sorrow, but will also be a time to remember the ordinary days we shared. To the family and friends who come to see me off, I want this song to say: keep finding something beautiful in each of your days.
@@ -27,6 +28,7 @@ At my funeral, I would like Louis Armstrong's ["What a Wonderful World"](https:/
 
 
 프랭크의 세 유형으로 읽으면 이 장면은 복원 서사에서 탐구 서사로 기울어 가는 지점에 있다. 크레센도가 먼저 도착점을 약속하는 동안 대중은 말더듬이 사라지는 복원을 기대하지만 연설이 끝나도 왕의 말더듬은 사라지지 않는다. 연설의 성공은 완치가 아니라, 로그의 손짓에 기대어 한 구절씩 이어 가며 왕의 역할을 해내는 데 있다. 이때 되풀이되는 리듬은 왕의 침묵을 지워 주는 대신 그 곁에서 함께 이어지며 도움을 받으며 나아가는 과정을 들려준다. 그래서 이 음악은 복원을 약속하는 듯하면서도, 완치 없이 이어지는 연설을 통해 서사의 방향을 탐구로 옮긴다.
+
 
 ## 나의 장례식 음악
 
