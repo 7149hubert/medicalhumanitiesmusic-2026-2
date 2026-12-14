@@ -29,9 +29,9 @@ Jin-tae's narrative in the film Keys to the Heart (2018) reads not as a restitut
 
 ## 나의 장례식 음악
 
-내 장례식에서는 작자 미상의 [‘가곡 태평가(이랴도)’](https://youtu.be/gwf_mg1LsS8?si=iak0TMhHfycFFZFW)가 연주되었으면 한다. 이 곡은 내가 평생을 직업으로 삼고 정진할 국악 중 주전공으로 삼고 공부해 나갈 ‘정가’에서도 가곡에 해당하는 곡 중 하나이다. 정가는 시를 노랫말로 하여 긴 호흡에 얹어 부르는 우리나라 전통의 양반 노래인 풍류방 음악으로 작자 미상의 곡인데, 태평가는 모두 태평하고 순탄한 인생과 여유롭고 속세없는 인생을 살아가자는 내용을 담은 시를 노래한다. 이러한 곡을 내 장레식에서 지인들과 가족들에게 들려주며 내가 생전에 어떤 음악에 인생을 걸고 공부하며 살았고, 또한 남은 이들에게 이 곡의 의미로써 담겨있는 인생의 여유와 고요함을 전해주며 떠나고싶어 이 음악을 들려주고싶다.
+내 장례식에서는 작자 미상의 [‘가곡 태평가(이랴도)’](https://youtu.be/gwf_mg1LsS8?si=iak0TMhHfycFFZFW)가 연주되었으면 한다. 이 곡은 내가 평생을 직업으로 삼고 정진할 국악 중 주전공으로 삼고 공부해 나갈 ‘정가’ 에서도 가곡에 해당하는 곡 중 하나이다. '정가'는 시를 노랫말로 하여 긴 호흡에 얹어 부르는 우리나라 전통의 양반 노래인 풍류방 음악으로 작자 미상의 곡인데, 태평가는 모두 태평하고 순탄한 인생과 여유롭고 속세없는 인생을 살아가자는 내용을 담은 시를 노래한다. 이러한 곡을 내 장례식에서 지인들과 가족들에게 들려주며 내가 생전에 어떤 음악에 인생을 걸고 공부하며 살았고, 또한 남은 이들에게 이 곡의 의미로써 담겨있는 인생의 여유와 고요함을 전해주며 떠나고싶어 이 음악을 들려주고싶다.
 
 
-## Music for My Funeral
+## My Funeral Music
 
 For my funeral, I would like the piece [Taepyeongga(also known as ‘Iryado’)—a traditional Korean vocal(‘gagok’)](https://youtu.be/gwf_mg1LsS8?si=iak0TMhHfycFFZFW) of unknown authorship—to be performed. This piece belongs to the genre of ‘Jeongga’—a style of traditional Korean vocal music once enjoyed by the literati (‘yangban’)—which I have dedicated my life to studying and pursuing as my primary professional focus. ‘Jeongga’ involves setting poetry to music, sung with long, sustained breaths. ‘Taepyeongga’ specifically features lyrics that speak of a peaceful, smooth life—a life lived with ease and, perhaps, a sense of detachment from the worldly concerns of the mundane realm. I wish for this music to be played for my family and friends at my funeral; it would serve as a reflection of the art I devoted my life to studying, while also offering those I leave behind a sense of tranquility and the grace of a relaxed, unhurried life.
