@@ -20,11 +20,13 @@ I would like The Beatles’ [《In My Life》 (1965)](https://www.youtube.com/wa
 
 ## My Questions
 
-1. Q1: How does the scene in which Ruby’s father senses her singing through vibrations transform the meaning of what it means to "listen" to music? `Week 11`
-2. Q2: How does musical communication through the sense of touch shift the narrative of Ruby’s family from a "narrative of chaos" to a "narrative of exploration"? `Week 13`
-3. Q3: Do I interpret all musical experiences solely based on my own auditory experiences? What kind of attitude should our society adopt to better understand the musical experiences of people who perceive the world through different senses? `Week 15`
+1. Q1: How does the scene in which Ruby's father feels the vibrations of her vocal cords with his hand change the meaning of listening to music? `Week 11`
 
-Why these questions matter: These questions encourage us to view music not merely as an art form to be appreciated through hearing, but as a means of communicating with and understanding others through a variety of sensory channels. Furthermore, they prompt us to reflect on the tendency to interpret the experiences of people with disabilities exclusively through an individualistic lens or from the perspective of non-disabled people.
+2. Q2: How does musical communication through touch transform Ruby's family narrative from a chaos narrative into a quest narrative? `Week 13`
+
+3. Q3: Considering the musical experiences through touch portrayed in CODA and [Sound of Metal](./jen-haeyong.md), am I interpreting others' musical experiences solely through my own auditory experiences? How should I and our society change the way we listen in order to understand the musical experiences of people who perceive the world through different senses? `Week 15`
+
+Why these questions matter: These questions encourage us to view music not merely as an auditory art form but as a means of communicating with and understanding others through various senses. Furthermore, they encourage us to reconsider the tendency to interpret the experiences of people with disabilities solely through our own experiences or from the perspective of non-disabled people.
 
 # 코다
 
@@ -38,8 +40,10 @@ Why these questions matter: These questions encourage us to view music not merel
 
 ## 나의 질문
 
-1. Q1: 루비의 아버지가 진동을 통해 루비가 노래한다는 것을 느끼는 장면은 음악을 듣는다는 것의 의미를 어떻게 변화시키는가? `Week 11`
-2. Q2: 촉각을 통한 음악적 소통은 루비 가족의 서사를 혼돈 서사에서 탐구 서사로 어떻게 변화시키는가? `Week 13`
-3. Q3: 나는 모든 음악 경험을 나의 청각적 경험만을 기준으로 해석하고 있지는 않은가? 서로 다른 감각을 가진 사람들의 음악적 경험을 이해하기 위해 우리 사회는 어떤 태도를 가져야 하는가? `Week 15`
+1. Q1: 루비의 아버지가 손으로 루비의 성대의 진동을 느끼는 장면은 음악을 듣는다는 것의 의미를 어떻게 변화시키는가? `Week 11`
 
-이 질문이 중요한 이유: 이 질문들은 음악을 단순히 청각을 통해 감상하는 예술이 아니라 다양한 감각을 통해 다른 사람과 소통하고 이해하는 수단으로 바라보게 한다. 또한 장애인의 경험을 개인의, 혹은 비장애인의 관점만으로 해석하는 태도를 돌아보게 한다.
+2. Q2: 촉각을 통한 음악적 소통은 루비 가족의 서사를 혼돈 서사에서 탐구 서사로 어떻게 변화시키는가? `Week 13`
+
+3. Q3: 《코다》와 [《사운드 오브 메탈》](./jen-haeyong.md)에서 나타나는 촉각을 통한 음악 경험을 고려할 때, 나는 타인의 음악적 경험을 나의 청각적 경험만으로 해석하고 있지는 않은가? 서로 다른 감각을 가진 사람들의 음악적 경험을 이해하기 위해 나와 우리 사회는 어떻게 듣는 태도를 변화시켜야 하는가? `Week 15`
+
+이 질문이 중요한 이유: 이 질문들은 음악을 단순히 청각을 통해 감상하는 예술이 아니라 다양한 감각을 통해 다른 사람과 소통하고 이해하는 수단으로 바라보게 한다. 또한 장애인의 경험을 자신의 경험이나 비장애인의 관점만으로 해석하는 태도를 돌아보게 한다.
