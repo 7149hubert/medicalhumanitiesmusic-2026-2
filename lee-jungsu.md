@@ -22,6 +22,14 @@ At my funeral, I would like [“Endangered Love” (멸종위기사랑)](https:/
 
 <img src="./lee-jungsu.png" alt="Blue light on the left and orange light on the right overlap above piano keys." style="width:50%;" />
 
+## My Questions
+
+1. Q1: When Ga-yul presses the first keys of the “Hungarian Dance No. 5” and Jin-tae answers, who is leading whom, and what changes when a man who speaks mostly in set phrases becomes the one his listener must follow? `Week 11`
+2. Q2: If Ga-yul’s silence and return to the piano move from Frank’s chaos narrative toward a quest, but Jin-tae’s story fits none of the three types, can the framework of illness narrative hold a disability that is not meant to be cured, or does a story of achievement simply fill the empty place? `Week 13`
+3. Q3: [Jung Jaehwan](./jung-jaehwan.md) hears the Tchaikovsky concerto at the end of the film as an equal dialogue between Jin-tae and the orchestra, while I hear it as a return to the overcoming narrative; when I join the applause for a disabled performer, am I listening beside him, or am I hearing “genius” before I hear his sound, and what kind of listening would let a disabled musician be accepted without first proving an exceptional gift? `Week 15`
+
+Why these questions matter: Holding on to them, I stop hearing Jin-tae’s playing as proof of a talent that earns him a place, and start asking what it would mean to listen to him the way Ga-yul does at the keyboard, as someone sitting beside him.
+
 
 # 그것만이 내 세상
 
@@ -34,3 +42,11 @@ At my funeral, I would like [“Endangered Love” (멸종위기사랑)](https:/
 ## 나의 장례식 음악
 
 내 장례식에서는 이찬혁의 [「멸종위기사랑」](https://www.youtube.com/watch?v=19oT04OuBhg)이 연주되었으면 한다. 이 곡은 2025년 정규 2집 『EROS』에 실린 곡으로, 코러스와 함께 터져 나오는 가스펠 사운드가 특징이다. '사라져 가는 사랑'을 노래하면서도 그 끝을 비극이 아니라 축제처럼 맞이하는 분위기가, 내가 바라는 작별의 모습과 닮아 이 곡을 골랐다. 나를 보내러 온 친구들과 가족들이 고개를 숙이고 울기보다, 함께 따라 부르고 몸을 흔들며 웃는 얼굴로 나를 기억해 주었으면 한다.
+
+## 나의 질문
+
+1. Q1: 가율이 「헝가리 무곡 제5번」의 첫 건반을 누르고 진태가 응답할 때, 누가 누구를 이끄는가? 평소 짧은 정해진 말을 주로 하는 진태가 상대가 따라가야 하는 사람이 될 때, 그 자리에서 무엇이 달라지는가? `Week 11`
+2. Q2: 가율의 침묵과 피아노로의 귀환이 프랭크의 혼돈 서사에서 탐구 서사로 옮겨 간다면, 세 유형 어디에도 들어맞지 않는 진태의 이야기 앞에서 질환서사의 틀은 치료할 대상이 아닌 장애를 담아낼 수 있는가, 아니면 그 빈자리를 성취의 서사가 대신 채우는가? `Week 13`
+3. Q3: [정재환](./jung-jaehwan.md)은 영화 결말의 차이콥스키 협연을 진태와 오케스트라의 대등한 대화로 듣고, 나는 같은 장면을 극복 서사로의 회귀로 듣는다. 장애가 있는 연주자에게 박수를 보낼 때 나는 그 곁에서 듣고 있는가, 아니면 그의 소리보다 ‘천재’라는 해석을 먼저 듣고 있는가? 비범한 재능을 먼저 증명하지 않아도 장애인 음악가가 받아들여지는 청취는 어떤 모습일까? `Week 15`
+
+이 질문이 중요한 이유: 이 질문을 붙들면 진태의 연주를 자리를 얻기 위한 재능의 증명으로 듣는 대신, 건반 앞의 가율처럼 그의 곁에 앉은 사람으로 듣는다는 것이 무엇인지 묻게 된다.
