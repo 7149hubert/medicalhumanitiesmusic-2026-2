@@ -20,6 +20,14 @@ In Arthur Frank's terms, Violetta's narrative moves from chaos toward quest and 
 
 At my funeral, I would like to hear ["Your New Home"](https://www.youtube.com/watch?v=Dh7enXPvFMI) by Gooseworx and Evan Alderete (2023), in a Hans Zimmer-style orchestral arrangement. In *The Amazing Digital Circus*, the song plays at the end of the pilot, when Pomni realizes that she can never leave the digital circus, so the words "your new home" sound like a quiet sentence of confinement. At my funeral, I hope the same title will sound different: not a place where I am trapped, but a place where I can finally rest. I would like the people who come to remember me to hear in it not only sorrow but a gentle farewell.
 
+## My Questions
+
+1. Q1: Why does Violetta, dying of tuberculosis, keep singing to the very end instead of coughing? `Week 6`
+2. Q2: If that song voices not Violetta herself but the redemption the audience wants for her, who is really writing the quest narrative that Frank describes? `Week 13`
+3. Q3: When I am moved by suffering turned into beautiful music, am I listening beside the person who suffers, or only admiring the performance, and is the same true for viewers of [another work about genius and illness](./lee-taemin.md)? `Week 15`
+
+Why these questions matter: Holding on to them, I hear a beautiful death aria not as a moving scene but as a record of how someone's pain was erased for those who watch.
+
 # 라 트라비아타
 
 <img src="./lee-seunghyeon.png" alt="새벽빛이 비치는 19세기 침실. 촛불이 켜진 침대 옆 탁자에 손으로 쓴 편지와 꽃잎 하나가 떨어진 흰 동백꽃 한 송이가 놓여 있고, 파리의 지붕들이 내다보이는 창가 침대의 흰 시트 위에 레이스 소매를 걸친 창백한 손이 놓여 있다." style="width:50%;" />
@@ -31,3 +39,11 @@ At my funeral, I would like to hear ["Your New Home"](https://www.youtube.com/wa
 ## 나의 장례식 음악
 
 내 장례식에서는 Gooseworx와 에반 알더레테의 [「Your New Home」](https://www.youtube.com/watch?v=Dh7enXPvFMI)(2023)이 한스 짐머 스타일의 관현악 편곡으로 연주되었으면 한다. 이 곡은 《어메이징 디지털 서커스》 파일럿 에피소드의 마지막에, 주인공 폼니가 디지털 서커스에서 영영 빠져나갈 수 없다는 사실을 깨닫는 장면에 흐르기 때문에 '너의 새집'이라는 제목은 조용한 감금 선고처럼 들린다. 하지만 내 장례식에서는 같은 제목이 다르게 들리기를 바란다. 갇혀 있어야 하는 곳이 아니라 마침내 쉴 수 있는 곳으로 말이다. 나를 기억하러 와 준 사람들이 이 곡에서 슬픔만이 아니라 다정한 작별 인사를 들었으면 좋겠다.
+
+## 나의 질문
+
+1. Q1: 결핵으로 죽어 가는 비올레타는 왜 마지막까지 기침 대신 노래를 하는가? `Week 6`
+2. Q2: 그 노래가 비올레타 자신이 아니라 관객이 바라는 구원의 목소리라면, 프랭크가 말한 탐구 서사를 쓰는 사람은 과연 누구인가? `Week 13`
+3. Q3: 아름다운 음악으로 바뀐 고통에 감동할 때 나는 고통받는 사람 곁에서 듣고 있는가, 아니면 연주를 감상하고 있을 뿐인가? [천재성과 광기를 하나로 묶어 그린 작품](./lee-taemin.md)을 보는 관객도 같은 자리에 서 있지 않은가? `Week 15`
+
+이 질문이 중요한 이유: 이 질문을 붙들면 아름다운 죽음의 아리아를 감동적인 장면이 아니라, 지켜보는 이들을 위해 누군가의 고통이 지워진 기록으로 듣게 된다.
