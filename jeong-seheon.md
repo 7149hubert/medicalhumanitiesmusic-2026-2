@@ -20,6 +20,14 @@ Maori's illness narrative in *Even If This Love Disappears from the World Tonigh
 
 At my funeral, I would like MyGO!!!!!'s ["Shiori (Bookmark)"](https://www.youtube.com/watch?v=wuUZjdiUCj0) to be played. It is a lyrical song whose lyrics embrace every part of oneself, even the clumsy and wandering moments, as truly one's own. Because I tried, even while sometimes losing my way, to walk a path I could be satisfied with as the master of my own life, I felt this song, whose Japanese title can also mean a marker left along the way so as not to get lost, could be like a guidepost on that path, showing those I leave behind the way I have walked. Above all, I want it to offer my family and friends who come to my funeral warm comfort instead of heavy sorrow, and to deliver my final words: "Thanks to you, my life was truly happy."
 
+## My Questions
+
+1. Q1: Why does the "night where you don't even know right from left," which Maori could not put into her own words, sound not as a song she hears within the film but only in another voice over the closing credits, after her story has ended? `Week 3`
+2. Q2: If, as Dorschel suggests, pain is "conquered" the moment it is stylized into melody, does "Left-Right Confusion," which sings of forgetting as something given away, let us hear Maori's pain, or does it make that pain disappear through beauty? `Week 6`
+3. Q3: When a song remembers on behalf of someone who has lost their memories, am I listening beside that person as a witness, or merely appreciating their sorrow as an audience? Compared with [*The Music Never Stopped*](./jo-minseong.md), where music opens a path back to memory, whose memory am I hearing? `Week 15`
+
+Why these questions matter: Holding on to them, I hear "Left-Right Confusion" not as a theme song that leaves a sad, romantic afterglow, but as a song that makes me ask where I stand when I listen to the pain of someone who has lost their memories.
+
 # 오늘 밤, 세계에서 이 사랑이 사라진다 해도
 
 이치조 미사키의 동명 소설을 원작으로 한 미키 다카히로 감독의《오늘 밤, 세계에서 이 사랑이 사라진다 해도》(2022)에서, 교통사고 이후 전향성 건망증으로 매일의 기억을 잃는 고등학생 히노 마오리는, 선천적 심장 질환을 숨기고 살아가는 가미야 도루와 사랑에 빠지게 된다. 마오리가 고백을 받아들이며 내건 '학교에서는 말 걸지 말 것, 연락은 간단히 할 것, 진심으로 좋아하지 말 것'이라는 세 가지 조건은, 다음 날이면 잊어버릴 관계에 마음을 주지 않으려는, 병이 만들어 낸 자기방어로 읽힌다. 영화는 마오리가 기억은 잃어도 마음은 도루를 잊지 않았음을 깨닫는 장면으로 끝나고, 이어지는 엔딩 크레딧 위로 주제가 [「좌우맹」](https://www.youtube.com/watch?v=Gf2W-DLPRm0)이 흐른다. 요루시카의 n-buna는 각본을 읽은 후 주제가 「좌우맹」을 썼다. 그는 이 곡에서 사랑하는 사람의 얼굴과 몸짓이 조금씩 흐려지는 것을 왼쪽과 오른쪽을 구분하지 못하는 감각에 빗대고, 타인을 위해 자신의 보석과 금박을 하나씩 내어 주는 왕자 동상의 이야기인 오스카 와일드의 "행복한 왕자"를 모티프로 삼았다고 밝혔다. 영화 속에서 이 이미지는 두 겹의 의미를 지닌다. 밤마다 조금씩 흐려지는 얼굴은 마오리에게서 멀어지는 도루의 얼굴이고, 자신을 하나씩 내어 주는 동상은 마오리가 매일 아침 자신의 죽음을 처음 알게 되는 슬픔을 반복하지 않도록 일기에서 자신의 흔적을 지워 달라고 부탁하는 도루다. 그래서 "오른쪽도 왼쪽도 모를 정도로 손으로 더듬어야 하는 밤 속을"이라는 가사는 MB21.10이라는 질병의 이름이 담지 못하는, 매일 아침 일기로 하루를 이어 가는 마오리의 질환과 겹쳐 읽힌다. 편곡도 이 의미를 함께 만든다. 영화 음악을 총괄한 가메다 세이지와 의견을 주고받으며 완성된 영화 버전은 어쿠스틱 기타를 더 부드럽게 다듬고 마지막 후렴에 남녀 코러스를 더해, 이야기가 끝나는 순간 두 목소리가 겹쳐 들리게 한다. 잊는 일이 빼앗기는 것이 아니라 스스로 내어 주는 것으로 그려지기에, 노래는 기억의 상실을 매일 겪어야 하는 고통이 아닌, 애틋하고 아름다운 소멸로 들려준다. 한편 개인적으로는 흔히 부정적으로만 여겨지는 기억 상실을 이 노래가 아름다운 것으로 승화해 들려준다는 점이 신선하게 느껴졌다. 다만 이처럼 상실을 아름답게 그리는 방식은 실제로 기억 장애를 겪는 사람들이 매일 마주하는 혼란과 고통을 가리고 질병을 낭만화할 위험도 안고 있기 때문에, 이 노래에서 느낀 감동 역시 한 발 물러서서 바라볼 필요가 있을 것 같다. 새로운 기억을 만들지 못하는 인물을 다룬 [《The Music Never Stopped》(2011)](./jo-minseong.md)와 함께 읽으면 좋은데, 그 영화에서는 익숙한 음악이 가브리엘을 옛 기억과 아버지에게로 이끄는 반면, 이 영화의 노래는 마오리가 아니라 그녀 대신 기억하게 되는 관객에게 닿는다는 점에서 다르다.
@@ -31,3 +39,11 @@ At my funeral, I would like MyGO!!!!!'s ["Shiori (Bookmark)"](https://www.youtub
 ## 나의 장례식 음악
 
 나의 장례식에서는 MyGO!!!!!의 [「시오리(길잡이)」](https://www.youtube.com/watch?v=wuUZjdiUCj0)가 연주되었으면 한다. 이 곡은 서툴고 헤매던 모습까지 온전히 나 자신으로 받아들이는 가사를 담은 서정적인 곡이다. 내 삶의 주인은 나 자신이기에 때로 헤매면서도 스스로 만족할 수 있는 길을 걸으려 애써 왔던 만큼, 이 곡이 그 길 위에 남겨 둔 길잡이처럼 내가 어떤 길을 걸어왔는지 남은 사람들에게 알려 주는 표식이 되어 줄 것이라 생각했다. 무엇보다 내 장례식을 찾아 준 소중한 가족과 친구들에게 무거운 슬픔 대신 따뜻한 위로를 건네며, "덕분에 내 삶은 충분히 행복했다"는 마지막 인사를 전하고 싶다.
+
+## 나의 질문
+
+1. Q1: 마오리가 스스로 말하지 못한 '오른쪽도 왼쪽도 모르는 밤'은 왜 영화 속에서 그녀가 듣는 노래가 아니라, 이야기가 끝난 뒤 엔딩 크레딧 위에서야 다른 목소리로 흐르는 것일까? `Week 3`
+2. Q2: 도르셸의 말처럼 고통이 선율로 양식화되는 순간 '정복된' 것이라면, 잊음을 스스로 내어 주는 것으로 노래하는 「좌우맹」은 마오리의 고통을 들려주는 것일까, 아니면 아름다움으로 그 고통을 사라지게 하는 것일까? `Week 6`
+3. Q3: 기억을 잃은 사람 대신 노래가 기억해 줄 때, 그 노래를 듣는 나는 그 사람 곁에 선 증인일까, 아니면 그 슬픔을 감상하는 관객일까? 음악이 기억으로 돌아가는 길을 열어 주는 [《The Music Never Stopped》](./jo-minseong.md)와 견주어 볼 때, 나는 누구의 기억을 듣고 있을까? `Week 15`
+
+이 질문이 중요한 이유: 이 질문들을 붙들면 「좌우맹」을 슬프고 낭만적인 여운을 남기는 주제가가 아니라, 기억을 잃은 사람의 고통을 내가 어떤 자리에서 듣고 있는지 되묻게 하는 노래로 듣게 된다.
