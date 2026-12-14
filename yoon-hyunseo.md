@@ -15,7 +15,9 @@ Prince Albert's illness narrative in *The King's Speech* can be interpreted as a
 
 <img src="./yoon-hyunseo.png" alt="A silhouetted man wearing headphones reads from a sheet of paper. Musical notes and an orchestra appear on one side, while a sound waveform and microphone appear on the other." style="width:25%;" />
 
+## My Funeral Music
 
+I would like [“Coming of Age Story” by Lee Mujin](https://www.youtube.com/watch?v=epLwSVHs8QA) to be played at my funeral. This song tells the story of youth, including the worries, challenges, and memories we experience in life. I chose this song because I want people to remember my life as a beautiful story rather than just a sad ending. I hope my family and friends will listen to this song and remember the happy moments we shared together.
 
 # 킹스 스피치
 
@@ -24,3 +26,7 @@ Prince Albert's illness narrative in *The King's Speech* can be interpreted as a
 《킹스 스피치》 속 앨버트 왕자의 질환서사는 말더듬을 극복하고 유창하게 말하려는 복원 서사에서, 자신의 말하기 방식을 이해하고 받아들이는 탐구 서사로 확장되는 과정으로 해석할 수 있다. 특히 앨버트가 모차르트의 《피가로의 결혼》 서곡을 헤드폰으로 들으며 《햄릿》의 독백을 읽는 장면은 이러한 변화를 보여 준다. 서곡이 자신의 목소리를 가리는 동안 앨버트는 말더듬에 대한 걱정에서 잠시 벗어나 낭독하고, 이후 녹음된 자신의 목소리를 들으며 예상과 다른 결과를 확인한다. 이 장면에서 음악은 단순히 말더듬을 없애는 도구가 아니라, 앨버트가 자신의 말하기 능력을 새로운 관점에서 바라보도록 하는 계기로 작용한다.
 
 <img src="./yoon-hyunseo.png" alt="헤드폰을 착용한 남성의 실루엣이 종이를 읽고 있다. 한쪽에는 오케스트라와 음표가, 다른 쪽에는 소리의 파형과 마이크가 보인다." style="width:25%;" />
+
+## 나의 장례식 음악
+
+내 장례식에서는 이무진의 [〈청춘만화〉](https://www.youtube.com/watch?v=epLwSVHs8QA)가 연주되었으면 한다. 이 노래는 청춘을 살아가며 겪는 고민과 도전, 그리고 추억을 담고 있다. 이 곡을 선택한 이유는 사람들이 나의 삶을 단순히 슬픈 결말이 아닌 하나의 아름다운 이야기로 기억해 주었으면 하기 때문이다. 가족과 친구들이 이 노래를 들으며 나와 함께했던 행복한 순간들을 떠올렸으면 좋겠다.

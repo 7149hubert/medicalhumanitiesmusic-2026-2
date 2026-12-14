@@ -17,6 +17,11 @@ The lyrics of “Both Sides Now,” which examine clouds, love, and life from th
 
 Using Arthur Frank’s three narrative types, the Deafness narrative in CODA moves from chaos to quest. The conflict between Ruby’s dream and her family’s livelihood reflects a chaos narrative because neither side is initially able to find a solution. However, when Ruby sings “Both Sides Now” while using sign language during her college audition, her family comes to understand the song’s meaning and Ruby’s dream through visual expression. In this scene, music does not function as a means of curing or overcoming Deafness; instead, it becomes a medium of quest that connects different sensory and communicative experiences and allows the family to discover new meaning in their relationship.
 
+## My Funeral Music
+
+The music I would like to be played at my funeral is [The Swan](https://youtu.be/b357X-jgDyQ?si=A0tZrwS023N074LA) from Camille Saint-Saëns's [The Carnival of the Animals], a short piece of about three minutes in which a cello sings a slow melody over gently rippling piano. It is melancholy yet graceful rather than heavy, so it suits the mood of a funeral without expressing only sorrow. Through this music, I hope to tell the people who come to my funeral, especially my friends, to let me go peacefully.
+
+
 This piece can be read alongside [another film about Deafness, *Sound of Metal*](./choi-seeun.md).
 
 Here is a video of Emilia Jones performing ["Both sides now"](https://youtu.be/QUAg5sJEDww?si=QV5ygQ8c0U3hEPhR)
@@ -30,6 +35,10 @@ Here is a video of Emilia Jones performing ["Both sides now"](https://youtu.be/Q
 「Both Sides Now」의 가사에서 구름과 사랑, 삶을 이상과 현실의 양면에서 바라보는 내용은 가족에 대한 책임과 음악가의 꿈 사이에서 갈등하는 루비의 상황과 맞닿아 있다. 루비에게 현실은 청각장애가 있는 가족과 생업을 함께 책임지는 것이고, 이상은 대학에 진학해 음악가의 꿈을 펼치는 것이다. 처음에는 가족에 대한 책임이 루비의 꿈을 가로막는 장애물처럼 보이지만, 대학 오디션에서 루비가 노래와 함께 수어를 사용하면서 음악은 서로 다른 세계를 이해하고 연결하는 매개체로 변화한다. 루비의 가족은 노래를 소리로 듣는 대신 수어와 표정, 몸짓을 통해 가사의 의미와 감정을 이해하고, 진동과 시각적 요소 등 다양한 감각으로 음악을 온전히 받아들인다. 이는 청취가 반드시 청각에만 의존하는 행위가 아니며, 시각과 촉각을 비롯한 여러 감각을 통해서도 음악의 의미와 정서를 경험할 수 있음을 보여준다. 결국 이 장면은 루비의 현실과 이상이 서로 대립하는 데 그치지 않고, 음악과 수어를 통해 하나로 이어질 수 있음을 드러낸다.
 
 아서 프랭크의 세 유형으로 보면, 《코다》의 청각장애 서사는 혼돈에서 탐구로 이동한다. 루비의 꿈과 가족의 생계가 충돌하여 어느 쪽도 해결책을 찾지 못하는 상황은 혼돈 서사의 특징을 보인다. 그러나 대학 오디션에서 루비가 「Both Sides Now」를 노래하며 수어를 함께 사용하자, 가족은 시각적 표현을 통해 노래의 의미와 루비의 꿈을 이해하게 된다. 이 장면에서 음악은 청각장애를 치료하거나 극복하는 수단이 아니라, 서로 다른 감각과 소통 방식을 연결하여 새로운 관계와 의미를 발견하게 하는 탐구의 매개체로 작용한다.
+
+## 나의 장례식 음악
+
+내 장례식에서 연주되었으면 하는 곡은 생상스의 [동물의 사육제] 중 [백조](https://youtu.be/b357X-jgDyQ?si=A0tZrwS023N074LA)로, 첼로가 잔잔한 물결 같은 피아노 위에서 느린 선율을 노래하는 3분 남짓한 곡이다. 이 곡은 쓸쓸하지만 무겁지 않고 우아해서, 장례식의 분위기에 어울리면서도 마냥 슬픔만을 표현하지는 않는다. 그래서 이 곡을 통해 내 장례식에 오는 지인들, 특히 친구들에게 나를 잘 보내 달라는 마음을 전하고 싶다.
 
 청각장애를 다룬 [다른영화:Sound of metal](./choi-seeun.md).와 함께 읽으면 좋다.
 
