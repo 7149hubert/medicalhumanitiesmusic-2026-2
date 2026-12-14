@@ -16,7 +16,7 @@ Metallica's [*One*](https://youtu.be/WM8bTdBs-cw) (1988), composed by James Hetf
 
 ## My Funeral Music
 
-At my funeral, I want Jungwoo's [*From Me To You*](https://youtu.be/YSm8nVlGp5Y) to be played. Jungwoo wrote this song around the time of her graduation, wishing happiness for the friends who had shared all her joys and struggles. The melody is bright and upbeat, yet when you reflect on the lyrics, you can feel a bittersweet loneliness of farewell that the cheerful tune alone cannot erase. I hope there will be no gloom or sorrow at my funeral. I chose this song hoping its bright melody would ease people's sadness, while its lyrics—like "Please send your unspoken words adrift on the sunlight"—would encourage them to remember me and silently speak to me in their hearts even after I am gone.
+At my funeral, I want Jungwoo's [*From Me To You*](https://youtu.be/YSm8nVlGp5Y) to be played. Jungwoo wrote this song around the time of her graduation, wishing happiness for the friends who had shared all her joys and struggles. The melody is bright and upbeat, yet when you reflect on the lyrics, you can feel a bittersweet loneliness of farewell that the cheerful tune alone cannot erase. I hope my funeral will be filled with warmth rather than overwhelming sorrow. I chose this song hoping its bright melody would ease people's sadness, while its lyrics—like "Please send your unspoken words adrift on the sunlight"—would encourage them to remember me and silently speak to me in their hearts even after I am gone.
 
 ## My Questions
 
@@ -36,7 +36,7 @@ Why these questions matter: When engaging with works that address social issues 
 
 ## 나의 장례식 음악
 
-내 장례식에서는 정우의 [《나에게서 당신에게》](https://youtu.be/YSm8nVlGp5Y)가 연주되었으면 한다. 《나에게서 당신에게》는 정우가 학교를 졸업할 무렵 동고동락하던 친구들의 행복을 바라며 만든 곡이다. 멜로디는 매우 밝고 경쾌하지만 가사를 곱씹어 보면 멜로디만으로는 지울 수 없는 이별의 쓸쓸함이 느껴진다. 나의 장례식에는 우울하고 슬퍼하는 사람들이 없었으면 좋겠다. 밝은 멜로디로 우울한 마음은 지우되, "못다 한 말은 햇살에 띄워주세요"라는 가사처럼, 내가 떠난 뒤에도 사람들이 나를 기억하며 마음속으로 말을 건네 주었으면 하는 마음에 이 노래를 선택하게 되었다.
+내 장례식에서는 정우의 [《나에게서 당신에게》](https://youtu.be/YSm8nVlGp5Y)가 연주되었으면 한다. 《나에게서 당신에게》는 정우가 학교를 졸업할 무렵 동고동락하던 친구들의 행복을 바라며 만든 곡이다. 멜로디는 매우 밝고 경쾌하지만 가사를 곱씹어 보면 멜로디만으로는 지울 수 없는 이별의 쓸쓸함이 느껴진다. 나의 장례식이 슬픔에 잠기기보다는 따뜻한 분위기로 채워졌으면 좋겠다. 밝은 멜로디로 우울한 마음은 지우되, "못다 한 말은 햇살에 띄워주세요"라는 가사처럼, 내가 떠난 뒤에도 사람들이 나를 기억하며 마음속으로 말을 건네 주었으면 하는 마음에 이 노래를 선택하게 되었다.
 
 ## 나의 질문
 
