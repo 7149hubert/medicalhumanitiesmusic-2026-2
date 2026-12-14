@@ -16,6 +16,10 @@ Nathan’s illness narrative in *X+Y* shifts from a chaos narrative to a quest n
 
 This work can also be read alongside [Keys to the Heart](./lee-jungsu.md), which also explores autism spectrum disorder. Both films share a quest narrative focused on finding meaning in life in one’s own way, rather than a restitution narrative centered on curing or overcoming disability.
 
+## My Funeral Music
+
+At my funeral, I would like Maren Morris’s ["Background Music"](https://youtu.be/Jk5kiAURAeU?si=VCk0znKWXT0spDlE) to be played. The song is about loving each other until we become nothing more than background music in this world. I chose this song because its lyrical melody creates a beautiful atmosphere, and its lyrics convey the importance of giving our best until the end, acknowledging that life is finite rather than promising eternity. Since I do not expect many people to attend my funeral, I would rather not choose anyone in particular to hear this song. Instead, I would like it to be heard by those who take care of the arrangements after my death.
+
 <img src="./cho-yuna.png" alt="A young man sits alone at his desk, surrounded by mathematical equations and textbooks, while listening to Keaton Henson’s “Small Hands.” A photograph of a smiling girl and a handwritten list of personal goals suggest his feelings of longing, fear of loss, and determination to move forward despite his difficulties in expressing emotions. 한 청년이 수학 공식과 교재에 둘러싸인 채 홀로 책상에 앉아 키튼 헨슨의 ‘Small Hands’를 듣고 있다. 미소 짓는 소녀의 사진과 손글씨로 작성된 목표 목록은 그의 그리움과 상실에 대한 두려움, 그리고 감정 표현의 어려움에도 불구하고 앞으로 나아가려는 의지를 보여준다." style="width:40%;" />
 
 # 네이든
@@ -25,3 +29,7 @@ This work can also be read alongside [Keys to the Heart](./lee-jungsu.md), which
 영화 《네이든》 속 네이든의 질환서사는 혼돈 서사에서 탐구 서사로 변화하는 양상을 보인다. 자폐 스펙트럼 장애가 있는 네이든은 장메이를 향한 사랑이라는 낯선 감정을 이해하고 표현하는 데 어려움을 겪지만, 어머니와 사랑과 상실에 대해 대화를 나눈 뒤 장메이를 다시 만나러 가기로 결심한다. 이 장면에서 사용되는 키튼 헨슨의 "Small Hands"는 가사를 통해 네이든의 상실감과 그리움을 강조하는 동시에, 끊임없이 이어지는 어쿠스틱 반주를 통해 자신의 감정을 마주하고 앞으로 나아가려는 의지를 드러낸다. 이러한 가사와 반주의 대비는 감정적 혼돈에서 벗어나 타인과의 관계 속에서 새로운 의미를 찾아가는 탐구 서사로의 전환을 뒷받침한다. 이때 음악은 장애의 극복이나 치료가 아닌, 자신의 감정을 이해하고 삶의 의미를 확장해 나가는 과정을 보여주는 서사적 장치로 기능한다. 
 
 자폐 스펙트럼 장애를 다룬 [《그것만이 내 세상》](./lee-jungsu.md)과 함께 읽으면 좋다. 두 작품 모두 장애의 치료나 극복에 초점을 맞춘 복원 서사가 아닌, 자신의 방식으로 삶의 의미를 찾아가는 탐구 서사를 공통적으로 다루고 있다.
+
+## 나의 장례식 음악
+
+내 장례식에서는 Maren Morris의 [「Background Music」](https://youtu.be/Jk5kiAURAeU?si=VCk0znKWXT0spDlE)이 연주되었으면 한다. 이 노래는 서로가 이 세상에서 그저 배경음악이 될 때까지 사랑하자는 내용을 담고 있다. 멜로디가 서정적이고 아름다운 분위기를 표현하고, 가사가 영원을 약속하기 보다는 끝이 있는 것을 알지만 그 순간까지 최선을 다하자는 의미를 담고 있어 선정하게 되었다. 내가 죽을 때에는 내 장례식에 올 사람이 거의 없을 것 같아서 딱히 들려주고 싶은 사람을 선정하고 싶지는 않기에 나의 죽음을 처리할 사람들이 들었으면 좋겠다.
