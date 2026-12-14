@@ -16,6 +16,8 @@ The illness narrative in Rain Man begins as a chaos narrative but gradually deve
 
 [Rain Man (Original Score) "Iko Iko"](https://www.youtube.com/watch?v=IJj3lTvXeR0&list=RDIJj3lTvXeR0&start_radio=1)
 
+## My Funeral Music
+
 I would like Guns N’ Roses’ [November Rain](https://www.youtube.com/watch?v=8SbUC-UaAxE&list=RD8SbUC-UaAxE&start_radio=1) to be played at my funeral. It is a song I personally love, but I chose it especially because the juxtaposition of the lyrics “Sometimes I need some time on my own” and “Everybody needs somebody” seems to capture a profoundly paradoxical moment: the desire to be alone, while at the same time not wanting to be alone at all.
 
 <img src="./bae-gunwoong.png" alt="A landscape set on a twilight road after the rain, where streaks of rain turn into numbers and the stars in the sky form orderly patterns." style="width:75%;" />
@@ -28,4 +30,5 @@ I would like Guns N’ Roses’ [November Rain](https://www.youtube.com/watch?v=
 
 [Rain Man (Original Score) "Iko Iko"](https://www.youtube.com/watch?v=IJj3lTvXeR0&list=RDIJj3lTvXeR0&start_radio=1)
 
+## 나의 장례식 음악
 내 장례식에서는 Guns N' Roses의 [November Rain](https://www.youtube.com/watch?v=8SbUC-UaAxE&list=RD8SbUC-UaAxE&start_radio=1)가 연주되었으면 한다. 개인적으로 좋아하는 음악이기도 하며, "Sometimes I need some time in my own", "Everybody needs somebody"라는 가사가 병치되어 혼자가 되길 원하지만 그러길 원치 않는 역설적 순간을 표현하는 것만 같아 이 노래를 선택하였다. 
