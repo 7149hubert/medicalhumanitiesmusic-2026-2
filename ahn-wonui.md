@@ -2,10 +2,11 @@
 Title: One
 Year: 1988
 Genre: Music
-Composer: "James Hetfield (1963– ) and Lars Ulrich (1963– )"
-Disease: "Traumatic amputation of arms and legs, blindness in both eyes, hearing loss"
+Composer: James Hetfield (1963– ) and Lars Ulrich (1963– )
+Disease: Traumatic amputation of arms and legs, blindness in both eyes, hearing loss
 ICD: "ND35, 9D90.6, AB52"
 ---
+
 # One
 
 <img src="./ahn-wonui.png" alt="A soldier who has lost his arms and legs lies curled up alone, wrapped in bandages, under a single beam of light in a pitch-dark room." style="width:25%;" />
