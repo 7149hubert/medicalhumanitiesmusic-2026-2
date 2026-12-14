@@ -28,6 +28,14 @@ For a related discussion, see [Hayoung Kwon’s entry on *The King’s Speech*](
 
 At my funeral, I would like Louis Armstrong’s [“What a Wonderful World”](https://www.youtube.com/watch?v=rBrd_3VMC3c) to be played. Its gentle melody and warm voice create the bright, peaceful atmosphere I would want for that gathering. I would like the people who come to remember the ordinary moments we enjoyed together and feel free to smile as well as grieve. For me, this music would express gratitude for a shared life while leaving room for each person’s own feelings.
 
+## My Questions
+
+1. Q1: When Driss dances to “Boogie Wonderland,” why do I take his enjoyment for granted but look for a smile on Philippe’s face before I can say he is enjoying the music too? `Week 2`
+2. Q2: When I read that smile as a moment of quest in Arthur Frank’s sense, where does Philippe’s own search for meaning end and the story I want to tell about him begin? `Week 13`
+3. Q3: [Nayoung Kwon’s entry on *CODA*](./kwon-nayoung.md) describes how Frank feels his daughter’s voice through his hand. When I listen to music with someone whose experience differs from mine, how can I make room for them to tell me what they hear, even if their response takes a form I don’t recognize? `Week 15`
+
+**Why these questions matter:** I wanted to show that Philippe could join in without dancing, yet I still looked for a smile as proof. These questions make me wonder whose ways of showing enjoyment I have learned to recognize and whose I might still miss.
+
 # 언터처블: 1%의 우정
 
 <img src="./kim-yunsang.png" alt="따뜻한 조명의 방에서 전동 휠체어를 탄 사람이 미소를 지으며 주변에서 춤추는 친구 세 명과 음악을 즐긴다." width="400" />
@@ -47,3 +55,11 @@ At my funeral, I would like Louis Armstrong’s [“What a Wonderful World”](h
 ## 나의 장례식 음악
 
 내 장례식에서는 루이 암스트롱의 [「What a Wonderful World」](https://www.youtube.com/watch?v=rBrd_3VMC3c)가 연주되었으면 한다. 부드러운 선율과 따뜻한 목소리가 내가 바라는 밝고 평온한 분위기를 만들어 주기 때문이다. 찾아온 사람들이 함께 즐겼던 평범한 순간들을 떠올리며, 슬퍼하면서도 편하게 웃을 수 있으면 좋겠다. 나에게 이 음악은 각자가 느끼는 감정을 존중하면서 함께한 삶에 대한 감사를 전하는 선택이다.
+
+## 나의 질문
+
+1. Q1: 드리스가 「Boogie Wonderland」에 맞춰 춤출 때, 나는 왜 드리스가 음악을 즐긴다는 건 당연하게 여기면서도 필리프가 즐기고 있다고 말하려면 먼저 그의 얼굴에서 미소를 찾게 될까? `Week 2`
+2. Q2: 그 미소를 아서 프랭크가 말한 탐구 서사의 한순간으로 읽을 때, 어디까지가 필리프 스스로 의미를 찾아가는 과정이고 어디부터가 내가 그에게서 보고 싶은 이야기일까? `Week 13`
+3. Q3: [권나영의 《코다》 글](./kwon-nayoung.md)에서 프랭크는 딸의 목소리를 손으로 느낀다. 나와 다른 방식으로 음악을 듣는 사람과 함께할 때, 그 사람의 반응이 내게 낯설더라도 그가 자신의 경험을 자기 방식으로 들려줄 수 있도록 나는 어떻게 귀 기울일 수 있을까? `Week 15`
+
+**이 질문이 중요한 이유:** 나는 필리프가 춤을 추지 않아도 파티에 참여할 수 있다고 쓰면서도 그 근거로 여전히 미소를 찾았다. 이 질문들을 통해 내가 누구의 즐거움은 쉽게 알아보고 누구의 즐거움은 놓치고 있는지 돌아보게 된다.
