@@ -16,6 +16,16 @@ Tom Hooper’s *The King’s Speech* (2010) follows Albert, a British prince who
 
 At my funeral, I’d like people to hear Radiohead’s [*No Surprises*](https://www.youtube.com/watch?v=u5CVsCnxyXg). The lyrics make me think of wanting a little peace, with nothing to startle you. I hope the people who come won’t feel they have to be sad just because it’s a funeral. I’d like them to feel at ease, sit down together and have a meal before they go.
 
+## My Questions
+
+1. Q1: Whenever George VI paused during his speech, why did I find myself hoping his next words would come out smoothly? When did I start thinking that a good speech had to flow without pauses? `Week 12`
+2. Q2: As the strings grew louder toward the end, why did finishing the speech feel like overcoming his stutter? Looking back at Frank’s restitution narrative, what kind of ending had I been hoping for? `Week 13`
+3. Q3: In [a classmate’s essay on *CODA*](./lee-yerin.md), Ruby’s family experiences her singing through her signs and facial expressions. When someone pauses while talking to me, what expressions or gestures might I miss while waiting for their next words? `Week 15`
+
+**Why these questions matter**
+
+At first, I thought the accompaniment made the king’s pauses feel longer. Now I wonder how much my own expectations about speaking influenced the way I listened to him.
+
 <img src="./choi-minseong.png" alt="어두운 배경의 책상 위에 빈티지 마이크가 놓여 있고, 뒤로 금색의 연속적인 파형과 긴 평평한 구간이 섞인 옅은 청색 파형이 지나간다. A vintage microphone stands on a desk against a dark background, with a continuous gold waveform and a pale blue waveform containing long flat sections behind it." width="600" />
 
 # 킹스 스피치
@@ -25,3 +35,13 @@ At my funeral, I’d like people to hear Radiohead’s [*No Surprises*](https://
 ## 나의 장례식 음악
 
 내 장례식에서는 라디오헤드의 [〈No Surprises〉](https://www.youtube.com/watch?v=u5CVsCnxyXg)가 흘렀으면 한다. 가사를 들으면 놀랄 일 없이 잠시 조용히 지내고 싶다는 마음이 떠오른다. 내 장례식에 와 준 사람들도 장례식이라고 꼭 슬퍼해야 한다는 부담은 없었으면 좋겠다. 그냥 편안하게 앉아서 같이 밥 한 끼 먹고 갔으면 한다.
+
+## 나의 질문
+
+1. Q1: 조지 6세가 연설 도중 말을 멈출 때마다 나는 왜 다음 말은 막힘없이 나오길 기다렸을까? 나는 언제부터인가 막힘없이 말하는 것을 좋은 연설의 기준으로 삼고 있었던 것은 아닐까? `Week 12`
+2. Q2: 연설 후반부에 현악기 소리가 커지면서 연설을 끝마친 것이 왜 말더듬까지 이겨낸 것처럼 느껴졌을까? 프랭크의 복원서사를 떠올려 보면 내가 기대했던 결말은 어떤 것이었을까? `Week 13`
+3. Q3: [《코다》에 관한 글](./lee-yerin.md)에서 루비의 가족은 수어와 표정을 통해 노래를 감상한다. 누군가 나와 대화하다 말을 멈췄을 때 나는 다음 말이 언제 나올지 기다리느라 상대방의 어떤 표정이나 몸짓을 놓치고 있을까? `Week 15`
+
+**이 질문이 중요한 이유**
+
+처음에는 반주 때문인지 왕이 말을 멈춘 시간이 유독 길게 느껴졌다. 하지만 내가 평소에 가지고 있던 말하기에 대한 기준이 왕의 연설을 듣는 데 얼마나 영향을 미쳤는지 생각해 보게 됐다.
