@@ -22,11 +22,11 @@ At my funeral, I hope [Time Walking on Memories](https://youtu.be/WmvZFkaftUo?si
 
 ## My Questions
 
-1. Q1: Why does David’s playing in the small restaurant sound so effortless and joyful amid casual chatter, whereas his Royal College of Music performance of Rachmaninoff’s concerto ends in suffocating collapse? `Week 2`
-2. Q2: If the conservatory stage demands an orthopedically and aesthetically "correct" posture that disciplines a musician into a docile body, does his later unpolished playing represent a loss of skill, or a liberation from normative standards of musical perfection? `Week 12`
-3. Q3: Outside the concert hall, how do we decide which sounds count as "professional art" and which are dismissed as mere eccentricity—a question that also connects to how we listen to [the voice of the sufferer](./lee-taejun.md)? `Week 3`
+1. Q1: Why does David’s playing in the small restaurant sound so effortless and joyful amid casual chatter, whereas his Royal College of Music performance of Rachmaninoff’s concerto ends in suffocating collapse? `Week 13`
+2. Q2: If the conservatory stage enforces a rigid standard of bodily and technical "correctness," does his later unpolished playing represent artistic decline, or a liberation from oppressive norms? `Week 12`
+3. Q3: Outside institutional standards of perfection, what allows music to become a genuine bridge for human connection rather than a lonely test of ability, much like the shared understanding in [A Silent Voice](./oh-kyungseok.md)? `Week 11`
 
-Why these questions matter: Asking these questions shifts my focus from David's clinical diagnosis to the institutional walls of the concert hall, making me reconsider how musical norms themselves define who gets to belong as a musician.
+Why these questions matter: Asking these questions shifts my focus from David's clinical diagnosis to the social spaces around him, making me reconsider how music can welcome vulnerability instead of judging it.
 
 # 샤인
 
@@ -42,8 +42,8 @@ Why these questions matter: Asking these questions shifts my focus from David's 
 
 ## 나의 질문
 
-1. Q1: 왕립음악원 무대에서 숨 막히는 붕괴로 끝났던 데이비드의 연주가, 훗날 손님들의 웅성거림이 섞인 작은 레스토랑에서는 어떻게 그토록 가볍고 자유로운 선율로 울려 퍼질 수 있었을까? `Week 2`
-2. Q2: 음악원 무대가 연주자를 '순종적 신체'로 길들이며 미학적·신체적으로 '올바른' 규범을 강요하는 공간이었다면, 훗날 정제되지 않은 그의 레스토랑 연주는 기량의 퇴보일까, 아니면 완벽주의라는 규범으로부터의 해방일까? `Week 12`
-3. Q3: 콘서트홀이라는 제도적 경계 밖에서, 우리는 어떤 소리를 '예술적 성취'로 인정하고 어떤 소리를 '기행이나 병적 증상'으로 밀어내고 있는가([당사자의 목소리](./lee-taejun.md)를 듣는 태도와도 맞닿아 있는 질문)? `Week 3`
+1. Q1: 왕립음악원 무대에서 숨 막히는 붕괴로 끝났던 데이비드의 연주가, 훗날 손님들의 웅성거림이 섞인 작은 레스토랑에서는 어떻게 그토록 가볍고 자유로운 선율로 울려 퍼질 수 있었을까? `Week 13`
+2. Q2: 음악원 무대가 신체적·기술적 '올바름'의 기준을 엄격히 강요하는 공간이었다면, 훗날 정제되지 않은 그의 레스토랑 연주는 기량의 퇴보일까, 아니면 억압적인 규범으로부터의 해방일까? `Week 12`
+3. Q3: 제도권이 정해둔 완벽함의 기준 밖에서, 음악이 외로운 능력의 시험대가 아니라 [《목소리의 형태》](./oh-kyungseok.md)에서처럼 타인과 이어지는 진정한 소통의 다리가 되려면 무엇이 필요할까? `Week 11`
 
-이 질문이 중요한 이유: 이 질문들을 따라가면 데이비드의 개인적 병리나 고통의 크기에만 매몰되지 않고, 누가 '정상적인 음악가'로 인정받을 수 있는지를 가르는 음악계의 규범과 문턱을 되돌아보게 된다.
+이 질문이 중요한 이유: 이 질문들을 따라가면 데이비드의 병리적 증상 자체보다 그를 둘러싼 공간과 시선에 주목하게 되며, 음악이 취약함을 평가하는 대신 품어주는 방식을 고민하게 된다.
