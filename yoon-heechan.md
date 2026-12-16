@@ -18,6 +18,14 @@ From the perspective of Arthur Frank's illness narratives, Ruby and her family's
 
 At my funeral, I would like Shin Hae-chul's ["Dream of a Freshwater Eel"](https://www.youtube.com/watch?v=xiGa6SH5yxg) (1999) to be played. The song portrays life as a difficult journey toward discovering who we truly are, and its emotional progression from quiet reflection to powerful expression resonates with me. I hope to be remembered not simply as someone who achieved certain goals, but as someone who continued to challenge himself and strove to live without regrets. I would like my family, friends, and those who shared my journey to hear this song and find the courage to continue pursuing their own paths.
 
+## My Questions
+
+1. Q1: When the sound disappears during the school concert in *CODA*, how far can hearing viewers understand the Deaf family's experience through this moment of silence? `Week 6`
+2. Q2: If silence alone cannot fully convey the family's experience, how might understanding Ruby's sign language as a form of musical expression challenge the hearing-centered assumptions of audism? `Week 11`
+3. Q3: Considering the barriers to social accessibility also discussed in [an analysis of *Extraordinary Attorney Woo*](./you-minseo.md), how can I distinguish between assuming that I understand another person's experience and listening alongside them while respecting their different ways of experiencing the world? `Week 15`
+
+Why these questions matter: Even an attempt to understand another person's experience may remain confined to my own sensory assumptions. These questions encourage me to reconsider both my attitude toward listening and my responsibility for creating a more accessible society.
+
 # 코다
 
 시아 헤더 감독의 《코다》(2021)는 농인 가족의 유일한 청인인 루비가 가족의 통역을 맡는 일과 음악을 향한 꿈 사이에서 갈등하는 이야기다. 학교 합창 공연 장면에서 영화는 가족의 시점으로 전환하며 소리를 지워, 음악을 반드시 청각으로만 경험해야 한다는 통념에 의문을 제기한다. 이러한 무음 연출은 청인 관객이 소리에만 의존하던 감상 방식에서 벗어나 인물의 표정과 몸짓, 주변 관객의 반응에 주목하게 한다. 이후 버클리 음대 오디션에서 루비는 조니 미첼의 [「Both Sides, Now」](https://www.youtube.com/watch?v=S3jN92J7fbg)를 부르며 가족을 위해 노랫말을 미국 수어로 전달한다. 서로 다른 관점에서 삶을 바라보는 노래의 주제는 농인과 청인의 세계를 오가는 루비의 상황과 맞닿아 있으며, 수어를 활용한 장면은 음악이 시각적 언어로도 전달될 수 있음을 보여 준다. 이는 청각이나 청인처럼 행동하는 능력을 우월한 기준으로 여기는 '청능주의(audism)'에 의문을 제기한다. 그러나 가족이 노랫말을 이해하기 위해 여전히 루비의 통역에 의존한다는 점은 공연 접근성의 책임에 대해 생각하게 한다. 공연장에서 수어 통역과 자막, 시각적 안내를 제공한다면 루비의 가족과 같은 농인 관객은 루비와 같은 개인의 도움에만 의존하지 않고 음악을 경험할 수 있을 것이다. 이처럼 접근성을 개인의 배려가 아닌 사회적 차원에서 보장해야 한다는 문제의식은 [《이상한 변호사 우영우》 분석](./you-minseo.md)과도 연결된다.
@@ -29,3 +37,11 @@ At my funeral, I would like Shin Hae-chul's ["Dream of a Freshwater Eel"](https:
 ## 나의 장례식 음악
 
 내 장례식에서는 신해철의 [「민물장어의 꿈」](https://www.youtube.com/watch?v=xiGa6SH5yxg)(1999)이 연주되었으면 한다. 이 곡은 삶을 진정한 자신을 찾아가는 고된 여정으로 표현하며, 담담한 성찰에서 폭발적인 감정으로 이어지는 음악적 흐름이 깊은 울림을 준다. 나는 단순히 어떤 목표를 달성한 사람보다는 끊임없이 도전하며 후회 없는 삶을 살고자 노력했던 사람으로 기억되고 싶다. 나와 함께했던 가족과 친구들이 이 음악을 들으며 각자의 삶에서도 자신만의 길을 계속 걸어갈 용기를 얻었으면 한다.
+
+## 나의 질문
+
+1. Q1: 《코다》의 학교 합창 공연 장면에서 소리가 사라질 때, 청인 관객은 이러한 무음 연출을 통해 농인 가족의 경험을 어디까지 이해할 수 있을까? `Week 6`
+2. Q2: 무음만으로 농인 가족의 경험을 온전히 전달하기 어렵다면, 루비의 수어를 음악적 표현의 한 형태로 바라보는 것은 청능주의의 청각 중심적 기준에 어떻게 의문을 제기할 수 있을까? `Week 11`
+3. Q3: [《이상한 변호사 우영우》 분석](./you-minseo.md)에서도 다루는 사회적 접근성의 문제를 생각할 때, 나는 타인의 경험을 이해한다고 믿는 것과 그들의 서로 다른 경험 방식을 존중하며 곁에서 듣는 것을 어떻게 구분할 수 있을까? `Week 15`
+
+이 질문이 중요한 이유: 타인의 경험을 이해하려는 시도조차 나 자신의 감각과 기준에 갇힐 수 있기 때문이다. 이러한 질문은 음악을 감상하는 나의 태도와 더 접근성 높은 사회를 만들기 위한 나의 책임을 함께 돌아보게 한다.
