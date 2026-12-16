@@ -3,6 +3,7 @@ Title: Kill Me, Heal Me
 Year: 2015
 Genre: TV Drama
 Music: Auditory Hallucination
+Composer: ZigZagNote
 Singer: Jang Jae In (feat. NaShow)
 Disease: Dissociative Identity Disorder
 ICD: 6B64
