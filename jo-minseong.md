@@ -12,10 +12,6 @@ ICD: C71.9
 
 *The Music Never Stopped* (2011) is a film directed by Jim Kohlberg. This American musical drama tells the story of a man who has difficulty forming new memories due to brain damage caused by a brain tumor. I also found it interesting that the film is based on an essay called "The Last Hippie," which is included in Oliver Sacks's book An Anthropologist on Mars. I found the film meaningful because it is based on a real case and shows the relationship between a person with memory impairment and his family through music.
 
-# The Music Never Stopped
-
-2011년에 개봉한 짐 콜버그 감독의 영화 《The Music Never Stopped》 (2011) 이다. 미국에서 제작된 음악 드라마로, 뇌종양과 관련된 뇌 손상으로 새로운 기억을 형성하는 데 어려움을 겪는 주인공의 이야기를 다루고 있다.이 영화는 올리버 색스 (Oliver Sacks)의 저서 《An Anthropologist on Mars》에 수록된 「The Last Hippie」라는 에세이를 바탕으로 만들어졌다는 점에서도 흥미롭고, 실제 사례를 바탕으로 기억 장애를 가진 사람과 그 가족의 관계를 음악이라는 소재를 통해 보여준다는 점에서 인상 깊게 느껴졌다.
-
 # Music Information
 
 The film uses various popular songs from different periods, as well as original music composed for the film. The film score was composed by Paul Cantelon, who was born in 1959. One of the important songs in the film is 'Touch of Grey' by the American rock band Grateful Dead. The song was written by Jerry Garcia (1942–1995) and Robert Hunter (1941–2019), and was released in 1987. Its lyrics express the idea of staying strong and continuing to live even when life is difficult. Other songs in the film include 'Uncle John's Band', 'Sugar Magnolia', 'Truckin'' and 'Ripple'. Music by other artists, including The Beatles, Bob Dylan, and Steppenwolf, is also featured.
@@ -45,6 +41,10 @@ Q2. Through music, Gabriel gradually reconnects with his past memories and his r
 Q3. In The Music Never Stopped, Gabriel expresses his memories and feelings through music. In The King's Speech, King George VI continues his speech one phrase at a time with the help of his speech therapist, Lionel Logue. Both characters find their own ways to express themselves, with the patience and support of others along the way. When listening to someone's story, how long should we wait, and how can we stay by their side and support them? 'Week 15'
 
 Why These Questions Matter: I think everyone has different ways of expressing their feelings and experiences, and there is no single right way to understand them. Through these questions, I want to think about how we can listen to others and build relationships with them without judging their expressions based on our own standards.
+
+# The Music Never Stopped
+
+2011년에 개봉한 짐 콜버그 감독의 영화 《The Music Never Stopped》 (2011) 이다. 미국에서 제작된 음악 드라마로, 뇌종양과 관련된 뇌 손상으로 새로운 기억을 형성하는 데 어려움을 겪는 주인공의 이야기를 다루고 있다.이 영화는 올리버 색스 (Oliver Sacks)의 저서 《An Anthropologist on Mars》에 수록된 「The Last Hippie」라는 에세이를 바탕으로 만들어졌다는 점에서도 흥미롭고, 실제 사례를 바탕으로 기억 장애를 가진 사람과 그 가족의 관계를 음악이라는 소재를 통해 보여준다는 점에서 인상 깊게 느껴졌다.
 
 # 음악 정보
 
