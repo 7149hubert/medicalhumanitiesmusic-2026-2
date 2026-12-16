@@ -20,10 +20,10 @@ At my funeral, I would like Earth, Wind & Fire's ["September"](https://www.youtu
 ## My Questions
 
 1. Q1: In the gala concert scene, when Jin-tae's forceful chords in Tchaikovsky's Piano Concerto No. 1 lock in with the orchestra, what turns the audience's response from merely hearing a virtuoso performance into truly listening to Jin-tae as a person? `Week 8`
-2. Q2: As [Juho's entry](./kim-juho.md) points out, if the audience's admiration turns disability into talent—hiding Jin-tae's everyday feelings and leaving autistic people without savant gifts unseen—does the grandeur of the gala concert let his own voice challenge the standards of normality, or does it merely romanticize disability on the condition of extraordinary skill? `Week 2`
-3. Q3: Beyond the concert hall, in everyday life stripped of virtuoso performance and savant talent, how can we resist both reducing someone to a diagnostic case and projecting easy sentiment onto them—and instead listen as witnesses and accompanists who support another's voice without speaking in their place? `Week 15`
+2. Q2: Both the gala concert and the home performance in [Juho Kim's entry](./kim-juho.md) share a common pattern: Jin-tae changes how others see him through extraordinary piano skill. When a film earns empathy by foregrounding savant talent, does Jin-tae's playing challenge the standards of normality with his own voice, or does it lean toward romanticizing disability only when it comes with exceptional ability? `Week 2`
+3. Q3: Outside the concert hall, when we encounter unfamiliar voices in everyday life with neither a grand stage nor extraordinary talent, how should we listen? What kind of attitude does it take to listen like a witness or an accompanist who stays beside another person—without distancing them as a diagnostic case or projecting easy sentiment onto them? `Week 15`
 
-Why these questions matter: Holding on to these questions keeps us from easily consuming Jin-tae's performance as a comforting story of savant genius and continually asks how we should listen beside others in everyday life when no extraordinary talent is on stage.
+Why these questions matter: Holding on to these questions keeps us from consuming Jin-tae's concert solely as an inspiring story of genius and pushes us to keep asking how we should listen to others in everyday life once the stage and talent are gone.
 
 # 그것만이 내 세상
 
@@ -38,7 +38,7 @@ Why these questions matter: Holding on to these questions keeps us from easily c
 ## 나의 질문
 
 1. Q1: 갈라 콘서트에서 진태가 치는 차이콥스키 피아노 협주곡 1번의 강렬한 화음이 오케스트라와 맞물리는 순간, 무엇이 관객의 반응을 단순한 연주 감상(듣기)에서 진태라는 한 사람에게 주의를 기울이는 '청취'로 바꾸어 놓는가? `Week 8`
-2. Q2: [주호 학우의 글](./kim-juho.md)이 짚었듯 관객의 감탄이 장애를 재능으로 바꾸어 받아들이게 하고 진태의 일상적인 감정과 특별한 재능이 없는 자폐인들을 오히려 보이지 않게 만든다면, 갈라 콘서트의 웅장한 협연은 정상성의 기준을 넘어선 당사자의 목소리일까, 아니면 비범한 기교라는 조건 아래서만 장애를 허용하는 낭만화일까? `Week 2`
-3. Q3: 그렇다면 화려한 협연과 서번트 재능이라는 무대가 걷힌 일상에서, 상대를 진단명 속 사례로 밀어내지도 섣부른 감동을 덧씌우지도 않은 채, 우리는 어떻게 타인의 목소리를 대신 말하지 않고 곁에서 받쳐 주는 반주자이자 증인으로 들을 수 있을까? `Week 15`
+2. Q2: [김주호 학우의 글](./kim-juho.md)이 다룬 가율의 집에서의 연주와 갈라 콘서트 무대는 모두 진태가 뛰어난 피아노 실력으로 주변의 시선을 바꾼다는 공통점이 있다. 이처럼 영화가 비범한 재능을 앞세워 공감을 끌어낸다면, 그 연주는 '정상'의 기준을 흔드는 진태의 목소리일까, 아니면 특별한 실력이 있을 때만 장애를 받아들이는 낭만화에 가까울까? `Week 2`
+3. Q3: 그렇다면 화려한 무대도, 특별한 재능도 없는 일상에서 익숙하지 않은 타인의 목소리를 마주할 때 우리는 어떻게 귀를 기울여야 할까? 상대를 진단명 속 사례로 거리 두지도, 섣부른 감동을 덧씌우지도 않으면서, 곁에서 받쳐 주는 반주자나 증인처럼 들으려면 어떤 태도가 필요할까? `Week 15`
 
-이 질문이 중요한 이유: 이 질문들을 붙들면 진태의 협연을 천재적인 극복 서사로 가볍게 소비하는 데서 멈추지 않고, 특별한 재능이나 무대가 없는 일상 속 타인의 목소리를 어떤 태도로 곁에서 들어야 하는지 계속 되묻게 된다.
+이 질문이 중요한 이유: 이 질문들을 붙들면 진태의 협연을 천재적인 극복 서사로만 소비하지 않고, 무대와 재능이 걷힌 일상에서 타인의 목소리를 어떤 태도로 들어야 하는지 계속 고민하게 된다.
