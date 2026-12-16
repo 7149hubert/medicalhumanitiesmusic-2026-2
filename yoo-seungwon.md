@@ -24,7 +24,7 @@ I would like Coldplay's [*Viva La Vida*](https://youtu.be/dvgZkm1xWPE) to be pla
 
 1. Q1: In the scene where Cha Do-hyun recovers his lost memories, how does “Auditory Hallucination” convey the suffering that he cannot express in words? `Week 6`
 
-2. Q2: When a person experiencing suffering struggles to tell their own story, as in Arthur Frank’s chaos narrative, can music convey an illness narrative that the person cannot articulate in words? `Week 13`
+2. Q2: In *Shine*(./jung-ahyoung.md), music similarly conveys the protagonist’s psychological pressure and inner turmoil through sound. When a person experiencing suffering struggles to tell their own story, as in Arthur Frank’s chaos narrative, can music convey an illness narrative that the person cannot articulate in words? `Week 13`
 
 3. Q3: When I encounter another person’s suffering through music, am I truly listening to their suffering, or am I merely consuming it as a dramatic emotional experience? `Week 15`
 
@@ -46,7 +46,7 @@ I would like Coldplay's [*Viva La Vida*](https://youtu.be/dvgZkm1xWPE) to be pla
 
 1. Q1: 차도현이 잃어버렸던 과거의 기억을 되찾는 장면에서 〈환청〉은 그가 말로 표현하지 못하는 고통을 어떻게 전달하는가? `Week 6`
 
-2. Q2: 아서 프랭크의 혼돈 서사에서처럼 고통을 경험하는 사람이 자신의 경험을 이야기하기 어려울 때, 음악은 그 사람이 말로 풀어내지 못하는 질환서사를 대신 전달할 수 있는가? `Week 13`
+2. Q2: 《샤인》(./jung-ahyoung.md)에서도 음악은 인물의 심리적 압박과 내면의 혼돈을 청각적으로 드러낸다. 아서 프랭크의 혼돈 서사에서처럼 고통을 경험하는 사람이 자신의 경험을 이야기하기 어려울 때, 음악은 그 사람이 말로 풀어내지 못하는 질환서사를 대신 전달할 수 있는가? `Week 13`
 
 3. Q3: 음악을 통해 타인의 고통을 접할 때, 나는 그 사람의 고통에 귀 기울이고 있는 것인가, 아니면 그 고통을 하나의 극적인 감정으로 소비하고 있는 것인가? `Week 15`
 
