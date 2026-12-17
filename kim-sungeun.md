@@ -22,6 +22,16 @@ The song expresses a longing for the warmth of California while enduring the col
 
 This song is well known for its appearance in the film Chungking Express, in which two characters part ways for a while but eventually reunite. Throughout the film, the music serves as a bridge connecting the two while they are apart. Even after I pass away, I hope the people who loved me will think of me whenever they hear this song. I also want to express my hope that death is not an eternal goodbye, but only a temporary separation before we meet again.
 
+## My Questions
+
+1. Q1: In the scene where Hawking speaks through a speech synthesizer, how does the clear, gentle melody of “The Voice Box,” heard alongside his mechanical voice, change the way I receive his communication? How does the warmth I feel relate to understanding his experience? `Week 6`
+
+2. Q2: I read this scene as a quest narrative partly because of its warmth, but how much room does this interpretation leave for the difficulties and chaos Hawking may still experience in communicating? `Week 13`
+
+3. Q3: Considering Hawking’s synthesized voice alongside [the scene in CODA where a father feels his daughter’s song by placing his hand on her throat](./kwon-nayoung.md), how do I listen in everyday life to people who communicate in unfamiliar ways? `Week 15`
+
+Why these questions matter: In my original entry, I wrote that music helps the audience empathize with Hawking, but I want to question whether I mistake being moved for understanding his experience. These questions take me beyond interpreting communication in a film and ask me to examine how I actually listen to others.
+
 <img src="./kim-sungeun.png" alt="A man communicates through a speech synthesizer while sitting in his wheelchair" style="width:50%;"/>
 
 # 사랑에 대한 모든 것
@@ -37,3 +47,13 @@ This song is well known for its appearance in the film Chungking Express, in whi
 이 노래는 추운 뉴욕의 겨울을 겪으면서 고향인 캘리포니아의 따뜻한 여름을 그리워하는 내용을 담고 있다. 장례식에서 틀 때는 내가 사랑했던 사람들과 함께 했던 따뜻한 시간들을 상징할 것이다. 그리고 남겨진 사람들이 이별의 슬픔 뿐만 아니라 나와 함께 했던 행복한 순간들도 기억해 주었으면 하는 바람이다.
 
 이 노래는 영화 중경삼림에 삽입된 곡으로 유명한데, 영화 속에서 두 인물은 한동안 헤어지지만 결국 다시 만나게 된다. 그 과정에서 이 음악은 떨어져 있던 두 사람을 연결하는 다리가 된다. 내가 세상을 떠난 이후에도 나를 사랑했던 사람들이 이 노래를 들으며 나를 떠올릴 수 있으면 좋겠고, 죽음이 영원한 이별이 아닌 다시 만날 수 있는 잠깐의 헤어짐이길 바라는 마음을 전하고 싶다.
+
+## 나의 질문
+
+1. Q1: 호킹이 음성 합성 장치로 말하는 장면에서 연주되는 The Voice Box의 맑고 부드러운 선율은 내가 그의 소통을 받아들이는 방식을 어떻게 바꾸는가? 이때 내가 느끼는 따뜻함은 호킹의 경험을 이해하는 것과 어떤 관계가 있을까? `Week 6`
+
+2. Q2: 나는 이 장면의 따뜻함을 근거로 호킹의 이야기를 탐구 서사로 읽었는데, 이런 해석은 그가 여전히 겪고 있을 소통의 어려움과 혼돈을 얼마나 담아낼 수 있을까? `Week 13`
+
+3. Q3: [《코다》에서 아버지가 딸의 목에 손을 얹어 노래를 느끼는 장면](./kwon-nayoung.md)과 호킹의 합성 음성 장면을 함께 생각할 때, 나는 일상에서 익숙하지 않은 방식으로 말하는 사람의 이야기를 어떻게 듣고 있는가? `Week 15`
+
+이 질문이 중요한 이유: 나는 기존 글에서 음악이 호킹에게 공감할 수 있게 돕는다고 썼지만, 내가 느낀 감동을 호킹의 경험을 이해했다는 인식과 혼동하고 있지는 않은지 돌아봐야 할 것 같다. 이 질문들은 영화 속 소통 방식을 해석하는 데에서 더 나아가, 타인의 말을 듣는 실제 나의 태도를 살펴보게 한다.
