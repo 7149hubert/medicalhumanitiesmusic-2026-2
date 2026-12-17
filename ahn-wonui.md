@@ -4,7 +4,7 @@ Year: 1988
 Genre: Music
 Composer: James Hetfield (1963– ) and Lars Ulrich (1963– )
 Disease: Traumatic amputation of arms and legs, blindness in both eyes, hearing loss
-ICD: "ND35, 9D90.6, AB52"
+ICD: ND35, 9D90.6, AB52
 ---
 
 # One
