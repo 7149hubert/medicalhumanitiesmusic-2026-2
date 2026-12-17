@@ -15,7 +15,9 @@ In the film *Me Too* (2009), the original score composed by Guille Milkyway runs
 
 The soundtrack weaves together soft, piano-led instrumental pieces and warm indie pop tracks, matching both the quiet intimacy of daily life and the emotional weight of a relationship that defies social norms. Guille Milkyway's original compositions — including *Tema de Yo También*, *Tema de Amor*, and *Tema de Amor Final* — carry the film's emotional core without framing Down syndrome as a tragedy or an object of pity. Instead, the music anchors the viewer in Daniel's own experience: his joy in small everyday moments, his vulnerability in love, and his quiet resolve to live life on his own terms. The main theme *Yo También*, performed by La Casa Azul, offers a lyrical, hopeful counterpoint to the more introspective instrumental tracks, and echoes the film's core conviction that people with intellectual disabilities hold the same right to love, independence, and self-determination as anyone else.
 
-From a narrative perspective, Daniel's journey aligns closely with the quest narrative framework. Rather than presenting disability as a deficit to be overcome, the film portrays his life as a process of navigating an often unaccommodating world, building connection, and finding meaning in his own way. The music supports this reading: its steady, gentle melodies do not erase the difficulties Daniel faces, but they guide the audience into his inner world and help reframe social prejudice — not his condition — as the true barrier. Ultimately, the soundtrack matters because it refuses to reduce Daniel to his diagnosis. Instead, it accompanies a universal story of love and belonging, inviting viewers to recognize the full dignity and individuality of people with Down syndrome.https://chatgpt.com/s/m_6b23c3f4f6fc81918fac6f8897391b34
+From a narrative perspective, Daniel's journey aligns closely with the quest narrative framework. Rather than presenting disability as a deficit to be overcome, the film portrays his life as a process of navigating an often unaccommodating world, building connection, and finding meaning in his own way. The music supports this reading: its steady, gentle melodies do not erase the difficulties Daniel faces, but they guide the audience into his inner world and help reframe social prejudice — not his condition — as the true barrier. Ultimately, the soundtrack matters because it refuses to reduce Daniel to his diagnosis. Instead, it accompanies a universal story of love and belonging, inviting viewers to recognize the full dignity and individuality of people with Down syndrome.
+
+![Me Too](./du-soyoon.png)
 
 ## My Funeral Music
 
@@ -31,7 +33,9 @@ For me, funeral music is just as much for the living as it is for the departed. 
 
 사운드트랙은 부드러운 피아노 중심의 연주곡과 따뜻한 인디 팝 트랙을 엮어내어, 일상의 작고 친밀한 순간부터 사회적 통념을 거스르는 관계의 감정적 무게까지 모두 섬세하게 담아낸다. 기예 밀키웨이가 작곡한 〈Tema de Yo También〉, 〈Tema de Amor〉, 〈Tema de Amor Final〉 등의 오리지널 곡들은 다운증후군을 비극이나 동정의 대상으로 그리지 않으면서도 영화의 감정적 중심을 단단히 지탱한다. 대신 음악은 일상의 작은 순간에서 느끼는 기쁨, 사랑 속의 나약함, 스스로의 삶을 살아가려는 다니엘의 조용한 의지와 같은 그의 주관적 경험에 관객을 자연스럽게 머물게 한다. La Casa Azul가 부른 주제곡 〈Yo También〉은 내성적인 연주곡들과 대비되며 서정적이고 희망적인 울림을 더하는데, 이는 지적 장애인도 사랑과 독립, 자기 결정의 권리를 똑같이 누릴 수 있다는 영화의 핵심 신념과 맞닿아 있다.
 
-서사적 관점에서 다니엘의 여정은 탐구 서사의 틀과 깊이 일치한다. 장애를 극복해야 할 결점으로 다루는 대신, 영화는 그의 삶을 배려가 부족한 세상을 헤쳐나가며 관계를 맺고 스스로의 방식으로 의미를 찾아가는 과정으로 그린다. 음악은 이러한 해석을 뒷받침한다. 잔잔하고 부드러운 선율은 다니엘이 마주하는 어려움을 지우지 않으면서도 그의 내면 세계로 관객을 이끌고, 장애 자체가 아니라 사회적 편견이 진정한 장벽임을 다시 생각하게 한다. 결국 이 사운드트랙은 다니엘을 진단명으로 축소하지 않는다는 점에서 의미가 깊다. 대신 사랑과 소속감이라는 보편적인 이야기를 함께하며 관객이 다운증후군을 가진 사람들의 온전한 존엄성과 개성을 인식하도록 이끈다.https://chatgpt.com/s/m_6b23c3f4f6fc81918fac6f8897391b34
+서사적 관점에서 다니엘의 여정은 탐구 서사의 틀과 깊이 일치한다. 장애를 극복해야 할 결점으로 다루는 대신, 영화는 그의 삶을 배려가 부족한 세상을 헤쳐나가며 관계를 맺고 스스로의 방식으로 의미를 찾아가는 과정으로 그린다. 음악은 이러한 해석을 뒷받침한다. 잔잔하고 부드러운 선율은 다니엘이 마주하는 어려움을 지우지 않으면서도 그의 내면 세계로 관객을 이끌고, 장애 자체가 아니라 사회적 편견이 진정한 장벽임을 다시 생각하게 한다. 결국 이 사운드트랙은 다니엘을 진단명으로 축소하지 않는다는 점에서 의미가 깊다. 대신 사랑과 소속감이라는 보편적인 이야기를 함께하며 관객이 다운증후군을 가진 사람들의 온전한 존엄성과 개성을 인식하도록 이끈다.
+
+![Me Too](./du-soyoon.png)
 
 ## 나의 장례식 음악
 
