@@ -14,7 +14,7 @@ ICD: 8B60.0
  
  From the perspective of Frank’s illness narrative typology, elements of the chaos narrative can be seen when Hawking loses his ability to speak after a tracheotomy and struggles to express his thoughts and feelings to others. The film can also be interpreted as a quest narrative rather than a restitution narrative, as Hawking accepts his changing physical condition and explores new ways of communicating and new possibilities in life rather than seeking a cure to return to his former life. The clear and gentle melody of *The Voice Box* in the scene where Hawking communicates through a speech synthesizer reinforces the quest narrative by emphasizing the possibilities of a new way of communicating rather than the loss of his previous one.
 
- ## My Funeral Music
+## My Funeral Music
 
  The song I would like to play at my funeral is [*California Dreamin'*](https://www.youtube.com/watch?v=Yh87974T6hk) by The Mamas & The Papas. I chose it not only because it is one of my favorite songs, but also because its melancholy yet warm and dreamlike atmosphere resembles the way I imagine saying goodbye.
 
