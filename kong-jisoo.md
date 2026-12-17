@@ -30,7 +30,7 @@ At my funeral, I would like [HANRORO's "Goodbye, My Summer" (시간을 달리네
 ## My Questions
 
 1. Q1: Is the string-less sound of the Introduction the world Iolanta actually perceives, or a world that sighted listeners imagine as "missing" something? `Week 2`
-2. Q2: If the Arioso's unnamed sorrow is answered at once by the Finale's hymn to light, was Iolanta ever given the chance to tell a chaos narrative of her own, in Frank's sense? `Week 13`
+2. Q2: If the Arioso's unnamed sorrow is answered at once by the Finale's hymn to light, whose world does that hymn belong to: the one Iolanta wanted, or the wish of those around her who wanted her to "see"? Was she ever given the chance to tell a chaos narrative of her own, in Frank's sense? `Week 13`
 3. Q3: When someone like the drummer in [*Sound of Metal*](./kwon-minjae.md) chooses silence instead of a cure, what must the people who "care" for them let go of for that choice to be heard not as a failure to overcome but as Deaf Gain? Have I ever decided for someone else what they should want, in the name of care? `Week 11`
 
 Why these questions matter: Holding on to them, I hear *Iolanta* not as a beautiful story of healing but as a question of who gets to define disability and who gets to tell its story.
@@ -58,7 +58,7 @@ Why these questions matter: Holding on to them, I hear *Iolanta* not as a beauti
 ## 나의 질문
 
 1. Q1: 현악기 없이 이어지는 〈서주〉의 소리는 이올란타가 실제로 지각하는 세계일까, 아니면 앞을 보는 사람들이 '무언가 빠진' 세계로 상상한 것일까? `Week 2`
-2. Q2: 아리오소의 이름 없는 슬픔이 피날레의 빛의 찬가로 곧바로 응답된다면, 이올란타에게 프랭크가 말한 혼돈 서사를 스스로 들려줄 기회는 처음부터 있었던 걸까? `Week 13`
+2. Q2: 아리오소의 이름 없는 슬픔이 피날레의 빛의 찬가로 곧바로 응답된다면, 그 찬가는 이올란타가 원한 세계일까, 아니면 그녀를 '보게' 만들고 싶었던 주변 사람들의 소원일까? 이올란타에게 프랭크가 말한 혼돈 서사를 스스로 들려줄 기회는 처음부터 있었던 걸까? `Week 13`
 3. Q3: [《사운드 오브 메탈》](./kwon-minjae.md)의 드러머처럼 누군가 치료 대신 침묵을 고를 때, 그 선택이 '극복의 실패'가 아니라 '농 이득'으로 들리려면 그를 '돌보는' 사람들과 사회는 무엇을 내려놓아야 할까? 나는 돌봄이라는 이름으로 누군가가 무엇을 원해야 하는지 대신 정해 본 적은 없을까? `Week 11`
 
 이 질문이 중요한 이유: 이 질문들을 붙들면 《이올란타》를 아름다운 치유의 이야기가 아니라, 누가 장애를 정의하고 누가 그 이야기를 들려줄 권리를 갖는지에 대한 이야기로 듣게 된다.
