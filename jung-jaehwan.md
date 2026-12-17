@@ -13,8 +13,16 @@ In *Keys to the Heart* (2018), directed by Choi-Sunghyun, the narrative centers 
 
 <img src="./jung-jaehwan.png" alt="An upright piano with sheet music, a metronome, and a red visual timer stands in an empty room, with noise-canceling headphones draped over the chair. On the wall and side table are a visual daily schedule, an emotion chart, neatly lined-up toy cars, and sensory fidget toys." style="width:50%;" />
 
+## My Funeral Music
+
+At my funeral, I would like Earth, Wind & Fire's ["September"](https://www.youtube.com/watch?v=OBM0DO8Xt1c) to be played. Released in 1978, this upbeat disco-funk classic opens with bright brass, an energetic rhythm, and the familiar question, "Do you remember?" Rather than filling the room with heavy grief, I chose this song so that the farewell feels like a warm, joyful gathering where laughter outweighs tears. Above all, I want to play it for my close friends, hoping they remember the lively, carefree moments we shared and leave with a smile.
+
 # 그것만이 내 세상
 
 최성현 감독의 《그것만이 내 세상》(2018)에서 자폐 스펙트럼 장애와 서번트 증후군을 지닌 주인공 진태는 언어적 소통의 한계를 피아노 연주를 통해 극복한다. 영화의 절정인 갈라 콘서트에서 진태는 표트르 일리치 차이콥스키(1840–1893)의 〈피아노 협주곡 1번〉을 대규모 오케스트라와 함께 협연한다. 이 작품은 비장애중심주의 사회가 '결핍'이나 '비정상'으로 환원하던 신경다양성 신체를 단순한 동정이나 감상적 볼거리로 소비하지 않고, 협주곡의 서정적이고 웅장한 선율을 통해 주체적인 신체화된 질환서사로 재구성한다. 일상적인 구어 발화가 단절된 자리에서 오케스트라와 대등하게 호흡하는 진태의 타건은 장애가 지닌 감각적 단절을 넘어 세계와 깊이 교감하고 인간적 존엄을 입증하는 가장 강력한 음악적 발화로 기능한다. 영상으로 함께 보면 좋은 지점을 링크로 덧붙이자면, 이러한 대등한 음악적 대화와 울림은 [〈피아노 협주곡 1번〉 갈라 콘서트 협연 장면](https://www.youtube.com/watch?v=jiQyA9bMHjc&t=383s)에서 생생하게 확인할 수 있다. 청각과 언어의 규범을 넘어선 음악적 소통을 다룬 [《반짝이는 워터멜론》](./kim-bokyoung.md)과 함께 읽으면 좋다. 《그것만이 내 세상》에서 진태의 질환서사는 장애를 치료해 정상으로 되돌아가는 복원 서사를 거부하며, 혼돈의 경계에서 자기만의 삶의 방식을 찾아가는 탐구 서사로 나아간다. 낯선 환경이나 일상의 균열 앞에서 진태가 겪는 불안과 고립은, 규범적인 언어로 정리되지 않는 혼돈 서사의 단면을 보여 준다. 그러나 갈라 콘서트에서 오케스트라와 함께 차이콥스키의 〈피아노 협주곡 1번〉을 협연하는 장면에 이르면, 진태는 장애를 지우려 하기보다 피아노 타건이라는 고유한 언어로 타인과 마주 선다. 이 장면에서 음악은 결핍을 메우는 배경이나 치유 수단이 아니라, 말로 다 표현되지 않던 감각을 대등한 대화로 바꾸며 서사의 방향을 혼돈에서 탐구로 옮겨 놓는 매개체다.
 
 <img src="./jung-jaehwan.png" alt="악보와 메트로놈, 빨간색 시각 타이머가 놓인 업라이트 피아노와 헤드폰이 걸린 의자가 빈 방 안에 자리하고 있다. 왼쪽 벽면과 탁자에는 시각 일과표와 감정 표, 일렬로 정렬된 장난감 자동차와 감각 놀이도구가 정돈되어 있다." style="width:50%;" />
+
+## 나의 장례식 음악
+
+내 장례식에서는 어스, 윈드 앤 파이어(Earth, Wind & Fire)의 [〈September〉](https://www.youtube.com/watch?v=OBM0DO8Xt1c)가 연주되었으면 한다. 1978년에 발표된 이 곡은 경쾌한 브라스와 신나는 디스코·펑크 리듬, 그리고 "기억하느냐(Do you remember)"라고 묻는 가사로 시작하는 밝은 노래다. 무겁고 침울한 애도보다는 함께 웃고 떠들던 기억을 기분 좋게 떠올리는 유쾌한 배웅의 자리가 되었으면 해서 이 곡을 골랐다. 무엇보다 나와 시간을 함께 보낸 친한 친구들에게 이 노래를 들려주고 싶으며, 눈물 대신 가벼운 미소로 나를 기억해 주었으면 한다.
