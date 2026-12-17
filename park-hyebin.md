@@ -36,7 +36,7 @@ Why these questions matter: These questions are important because they move beyo
 
 ## 나의 장례식 음악
 
-내 장례식에서는 Simon & Garfunkel의 ['Bridge Over Troubled Water'](https://youtu.be/4G-YQA_bsOU?si=yipl5HevBbSoNBKP)가 연주되었으면 한다. 이 곡은 1970년에 발표된 Simon & Garfunkel의 대표곡으로, 힘든 시간을 보내는 이에게 기꺼이 다리가 되어주겠다는 깊은 위로의 메시지를 담고 있다. 처음에 잔잔한 피아노 선율로 시작하고, 아트 가펑클의 호소력 짙은 보컬과 웅장한 오케스트라 사운드로 고조되는 구성이다. 이 곡으로 힘들었던 순간들을 떠나보내고 벅찬 오케스트라와 함께 삶을 아름답게 마무리하고 싶다. 배우자와 자녀, 나의 남아있는 친구들이 듣고 위로받기를 바란다.
+내 장례식에서는 Simon & Garfunkel의 ['Bridge Over Troubled Water'](https://youtu.be/4G-YQA_bsOU?si=yipl5HevBbSoNBKP)가 연주되었으면 한다. 이 곡은 1970년에 발표된 Simon & Garfunkel의 대표곡으로, 힘든 시간을 보내는 이에게 기꺼이 다리가 되어주겠다는 깊은 위로의 메시지를 담고 있다. 처음에 잔잔한 피아노 선율로 시작하고, 아트 가펑클의 호소력 짙은 보컬과 웅장한 오케스트라 사운드로 고조되는 구성이다. 이 곡으로 내가 살면서 맞닥뜨린 힘들었던 순간들을 떠나보내고 벅찬 오케스트라와 함께 삶을 아름답게 마무리하고 싶다. 배우자와 자녀, 나의 남아있는 친구들이 듣고 위로받기를 바란다.
 
 ## 나의 질문
 
