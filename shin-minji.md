@@ -22,6 +22,13 @@ In the musical Notre-Dame de Paris, Quasimodo's physical deformity and isolation
 I would like My Chemical Romance's ["Welcome to the Black Parade"](https://youtu.be/RRKJiM9Njr8?si=Iz4cibehAKMWnH3t) to be played at my funeral.
 Released in 2006, this song is one of My Chemical Romance's most famous songs. It begins with the story of a dying man who remembers a parade he once attended with his father. In the song, the parade can be interpreted as a symbol of facing death and reflecting on one's life. The song begins with a piano melody and gradually builds into a powerful and dramatic rock sound. I chose this song because I do not want death to be seen only as a sad and painful farewell. Instead, I want it to feel like one grand parade marking the end of a person's life. Through its powerful and dramatic atmosphere, I hope the people attending my funeral will remember me not only with sadness, but also as someone who lived confidently and expressed their own unique personality. I want my final departure to be just as unique as the way I lived.
 
+## My Questions
+1. Q1: Why do people judge Quasimodo by his appearance rather than his inner self or voice?
+2. Q2: Is disability shaped by an individual's physical condition, or intensified by a society that refuses to accept differences?
+3. Q3: Even today, do we limit someone's worth and potential based on their appearance or physical differences?
+
+These questions are important because they encourage us to think about how society's views of disabilities and physical differences affect an individual's life and dignity. Through Quasimodo in notre-dame de paris, we can go beyond examining prejudice in the past and reflect on the issues of discrimination and exclusion that still exist in our society today.
+
 # 노트르담 드 파리
 
 《노트르담 드 파리》는 신체적 기형을 가진 콰지모도를 통해 장애와 사회적 차별의 문제를 보여준다. 콰지모도는 외모 때문에 사람들에게 조롱과 배척을 당하지만, 내면에는 사랑과 연민을 느끼는 인간적인 면모를 지니고 있다. 작품은 콰지모도의 이야기를 통해 인간의 가치를 외모나 신체적 특징만으로 판단하는 사회의 편견을 드러낸다. 그러나 장애가 있는 인물을 비극적이거나 특별히 순수한 존재로만 묘사하는 방식에 대해서도 생각해 볼 필요가 있다. 뮤지컬 《노트르담 드 파리》의 [〈Le Pape des Fous〉](https://youtu.be/md3imvLhMjg?si=pJ3oLVgtlCv2cBW0)는 1막에서 바보들의 축제가 열리고, 콰지모도가 외모 때문에 ‘바보들의 교황’으로 선정된 뒤 등장하는 곡이다. 축제에 모인 사람들은 콰지모도의 외모를 구경거리로 삼고, 그는 군중의 환호 속에서 왕관을 쓰고 높은 자리에 앉는다. 이 장면에서 음악은 축제의 분위기를 이어 가면서도, 콰지모도가 사회의 시선 속에서 어떤 존재로 여겨지는지를 보여준다. 특히 사람들의 환호가 콰지모도의 인간적인 내면보다는 그의 독특한 외모에 집중된다는 점에서 장애를 가진 인물이 오락의 대상으로 대상화되는 모습을 읽을 수 있다. 이는 장애를 개인의 신체적 특징만으로 이해하기보다, 장애인을 바라보는 사회의 편견과 차별까지 함께 살펴봐야 한다는 점을 시사한다.
@@ -34,3 +41,10 @@ Released in 2006, this song is one of My Chemical Romance's most famous songs. I
 
 ## 나의 장례식 음악
 내 장례식에서는 My Chemical Romance의 [Welcome to the Black Parade](https://youtu.be/RRKJiM9Njr8?si=Iz4cibehAKMWnH3t)가 연주되었으면 한다. 2006년 발매된 My Chemical Romance의 대표곡으로, 죽음을 앞둔 한 인물이 과거 아버지와 함께했던 퍼레이드의 기억을 떠올리는 이야기에서 출발한다. 곡에서 퍼레이드는 죽음과 마주하는 과정이자 한 사람의 삶을 상징하는 이미지로 해석할 수 있다. 피아노 선율로 시작해 점차 웅장한 록 사운드로 고조되는 것이 특징이다. 나는 죽음을 단순히 슬프고 무거운 이별로 받아들이기보다는, 한 사람의 인생이 마무리되는 하나의 거대한 퍼레이드처럼 표현하고 싶어 이 곡을 선택했다. 웅장하고 극적인 분위기를 통해 조문객들이 나를 슬픔 속에서만 기억하기보다는, 자신만의 색깔을 가지고 당당하게 살아갔던 사람으로 기억해 주었으면 한다. 마지막 순간까지도 평범하지 않고 나다운 퇴장을 하고 싶다는 의미를 담았다.
+
+## 나의 질문
+1. Q1: 왜 사람들은 콰지모도의 내면이나 목소리보다 그의 외모를 먼저 보고 평가하는가?
+2. Q2: 장애는 개인의 신체적 특성 때문에 발생하는 것인가, 아니면 그 차이를 받아들이지 못하는 사회적 환경에 의해 더욱 심화되는 것인가?
+3. Q3: 오늘날에도 우리는 타인의 외모나 신체적 차이를 이유로 그 사람의 가치와 가능성을 제한하고 있지는 않은가?
+
+이 질문들이 중요한 이유는 장애와 신체적 차이를 바라보는 시선이 개인의 삶과 존염성에 어떤 영향을 미치는지 생각하게 하기 때문이다. <노틀담 드 파리>의 콰지모도를 통해 과거의 편견을 살펴보는 데 그치지 않고, 오늘날 우리 사회에도 여전히 존재하는 차별과 배제의 문제를 돌아볼 수 있다.
