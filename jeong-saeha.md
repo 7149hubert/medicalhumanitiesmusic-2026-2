@@ -29,3 +29,26 @@ Stephen’s illness narrative in The Theory of Everything moves away from a rest
 ## My Funeral Music
 
 At my funeral, I would like [“When This Night Passes” (이 밤이 지나면)](https://youtu.be/FS1qGVFaRIA?si=ZmEykCVTsXotdBNo) by Yim Jae-beom to be played. Despite its bittersweet lyrics of parting, the song carries an upbeat, bright melody that creates a uniquely romantic atmosphere. I chose this track because I want everyone at my funeral to smile and remember me warmly through its cheerful rhythm rather than being overwhelmed by sorrow. I hope to share this romantic farewell song with my beloved family, friends, and everyone who has been part of my life.
+
+## My Questions
+
+Q1. When Stephen receives the diagnosis of motor neuron disease, why does the scene move from silence into the restrained sounds of Jóhann Jóhannsson's "Collapsing Inwards"? What can this music express about the fear and uncertainty of a diagnosis that words alone cannot convey? Week 3
+
+Q2. If a diagnosis describes Stephen's disease from a medical perspective, how might his experience of living with ALS differ from that diagnosis? Through Frank's concept of illness narratives, can Stephen's life be understood as more than a story of physical decline? Week 13
+
+Q3. In The Music Never Stopped, Gabriel's memories and identity change after his illness, while Stephen continues to pursue his life and ambitions despite ALS. When someone's body, memories, or abilities change because of illness, who gets to decide whether that person is still the same person? Is it the individual, or the people who remember who they used to be? Week 15
+
+Why these questions matter: These questions encourage us to look beyond a medical diagnosis and consider the person who continues to live with the illness. They also challenge us to recognize that a person's identity cannot be defined solely by what has changed or been lost.
+
+## 나의 질문
+
+나의 질문
+
+Q1. 스티븐이 운동신경질환 진단을 받는 장면에서 왜 침묵 이후 요한 요한슨의 「Collapsing Inwards」가 절제된 선율로 흘러나올까? 말로는 온전히 표현하기 어려운 진단의 두려움과 불확실성을 음악은 어떻게 전달하고 있을까? Week 3
+
+Q2. 의학적 진단이 스티븐의 질병을 설명해 준다면, ALS를 안고 살아가는 스티븐의 경험은 그 진단과 어떻게 다를까? 프랭크의 질환 서사 개념을 통해 볼 때, 스티븐의 삶을 단순히 신체적 기능을 잃어가는 이야기 이상의 것으로 이해할 수 있을까? Week 13
+
+Q3. 《더 뮤직 네버 스톱드》에서 가브리엘은 질병 이후 기억과 정체성에 변화를 겪고, 스티븐은 ALS를 안고 살아가면서도 자신의 삶과 목표를 이어간다. 질병으로 인해 누군가의 신체와 기억, 능력이 달라졌을 때 그 사람이 여전히 같은 사람인지를 판단할 권리는 누구에게 있을까? 당사자일까, 아니면 과거의 모습을 기억하는 주변 사람들일까? Week 15
+
+이 질문이 중요한 이유: 이 질문은 의학적 진단을 넘어 질병을 안고 살아가는 한 사람의 삶을 바라보게 한다. 또한 한 사람의 정체성이 변화하거나 무언가를 잃었다는 이유만으로 그 사람을 이전과 다른 존재로 규정할 수 있는지 돌아보게 한다.
+
