@@ -22,13 +22,13 @@ I would like IU's [Love Letter](https://youtu.be/xpX34ZxTtdQ?si=w4306Rk1Ljiu6AYE
 
 ## My Questions
 
-1. Q1: While 'Happy' plays, where can Seha's feelings be heard when his face is expressionless? Does the music voice his heart, or cover it?
+1. Q1: While 'Happy' plays, where can Seha's feelings be heard when his face is expressionless? Does the music voice his heart, or cover it? 'Week3'
 
-2. Q2: Should the joy while the music plays and the dialogue after it ends be placed in Frank's restitution narrative or his chaos narrative, or do the two coexist within a single scene? 'Week13'
+2. Q2: Should the joy while the music plays and the dialogue after it ends be placed in Frank's restitution narrative or the chaos narrative, or do the two coexist? 'Week13'
 
-3. Q3: When bright music makes people with disabilities look like members of a shared moment of joy, am I also hearing the constraints of their daily lives, or am I reassured by seeing only the bright side?
+3. Q3: When bright music makes people with disabilities look like members of a shared moment of joy, am I also hearing the constraints of their daily lives, or am I reassured by seeing only the bright side? 'Week15'
 
-Why these questions matter: Holding on to them, I stop hearing a scene filled with bright music as simply 'happy' and start hearing the daily constrains behind it. They also lead me to ask whether, outside the film, I see people with disabilities only through a certain image. 
+Why these questions matter: Keeping these questions in mind, I stop hearing a scene filled with bright music as simply 'happy' and start hearing the daily constrains behind it. They also lead me to ask whether, outside the film, I see people with disabilities only through a certain image. 
 
 # 나의 특별한 형제
 
@@ -44,10 +44,10 @@ Why these questions matter: Holding on to them, I stop hearing a scene filled wi
 
 ## 나의 질문
 
-1. Q1: Happy가 흐르는 동안 무표정한 세하의 감정은 어디에서 들릴까? 음악은 세하의 마음을 들려주는 걸까, 가리는 걸까?
+1. Q1: Happy가 흐르는 동안 무표정한 세하의 감정은 어디에서 들릴까? 음악은 세하의 마음을 들려주는 걸까, 가리는 걸까? 'Week3'
 
-2. Q2: 음악이 흐르는 동안의 즐거움과 음악이 끝난 뒤의 대사는 프랭크가 말한 복원 서사와 혼돈 서사 중 어디에 놓아야 할까, 아니면 한 장면 안에 함께 있는 걸까? 'Week13'
+2. Q2: 음악이 흐르는 동안의 즐거움과 음악이 끝난 뒤의 대사는 프랭크가 말한 복원 서사와 혼돈 서사 중 어디에 놓아야 할까, 아니면 함께 있는 걸까? 'Week13'
 
-3. Q3: 밝은 음악이 장애를 가진 사람들을 즐거움을 나누는 일원으로 보이게 할때, 나는 그들의 일상적인 제약까지 함께 듣고 있는가,아니면 밝은 모습만 보고 안심하고 있는가?
+3. Q3: 밝은 음악이 장애를 가진 인물들을 즐거워 보이게 할때, 나는 그들의 일상적인 제약까지 함께 듣고 있는가,아니면 밝은 모습만 보고 안심하고 있는가? 'Week15'
 
-이 질문이 중요한 이유: 이 질문을 붙들면 밝은 음악이 흐르는 장면을 "행복하다"라고만 받아들이지 않고 그 뒤의 일상적 제약까지 함께 듣게 된다. 영화 밖에서 내가 장애를 가진 사람들을 어떤 이미지로만 보고 있지는 않은지도 돌아보게 된다. 
+이 질문이 중요한 이유: 이 질문을 떠올리면 밝은 음악이 흐르는 장면을 "행복하다"라고만 받아들이지 않고 그 뒤의 일상적 제약까지 함께 듣게 된다. 영화 밖에서 내가 장애를 가진 사람들을 어떤 이미지로만 보고 있지는 않은지도 돌아보게 된다. 
