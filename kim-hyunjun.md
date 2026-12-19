@@ -19,6 +19,12 @@ icd: "6A01.1"
 
 <img src="./kim-hyunjun.png" alt="1940년대 라디오 방송실에서 마이크 앞에 선 인물의 뒷모습. 불규칙하게 끊기는 음성 파형과 일정하게 이어지는 음악 파형이 대비된다." width="300" />
 
+## 나의 장례식 음악
+
+내 장례식에서는 콜드플레이(Coldplay)의 [Fix You] 가 연주되었으면 한다. 이 곡은 잔잔한 건반 연주로 시작해 기타와 드럼이 더해지며 점차 고조되는 음악으로, 슬픔 속에서도 누군가에게 위로를 건네는 듯한 느낌을 준다. 나는 장례식이 단순히 나의 부재를 슬퍼하는 자리가 아니라 함께했던 시간을 따뜻하게 돌아보는 시간이 되었으면 한다. 특히 가족과 친구들이 이 음악을 들으며 슬픔에만 머무르기보다 서로에게 위로를 건네고 좋은 기억을 떠올릴 수 있기를 바란다.
+
+[Fix You 듣기](https://www.youtube.com/watch?v=k4V3Mo61fJM)
+
 # The King's Speech
 
 *The King's Speech* (2010), directed by Tom Hooper, is based on the true story of King George VI of Britain, who struggles with public speaking due to his stuttering. As a member of the royal family, George VI is required to deliver official speeches, but his stuttering causes him severe anxiety and frustration. He later meets speech therapist Lionel Logue and undergoes various training exercises, gradually learning to accept his disability and regain his confidence. At the end of the film, he delivers an important radio speech to the British people as World War II is about to begin. In this final speech scene, the second movement of Beethoven's Symphony No. 7 plays an important role in musically portraying the protagonist's stuttering. George VI repeatedly pauses when beginning to speak or pronouncing certain words, while the background music maintains a steady rhythm and continues without interruption. This contrast highlights the irregularity of George VI's speech. In particular, even when George VI pauses and resumes his speech, the music maintains a steady rhythm, further emphasizing the interruptions caused by his stuttering and his determination to continue speaking despite his anxiety. The music's repetitive rhythm reflects his efforts to continue his speech, while the gradually intensifying melody and instrumentation emphasize the tension caused by his disability and his determination to overcome it. Ultimately, rather than directly imitating the sound of stuttering itself, the music conveys the psychological anxiety caused by the disability and the process of confronting it through sound. In this respect, the film can also be compared with [The Legend of 1900](./yang-hyunsoo.md), as both use music to portray the characters' psychological struggles.
@@ -28,3 +34,9 @@ George VI's illness narrative in The King's Speech initially shows some elements
 [Watch the speech scene from The King's Speech](https://www.youtube.com/shorts/463RBlNRhJE)
 
 <img src="./kim-hyunjun.png" alt="A figure standing before a microphone in a 1940s radio studio, with interrupted speech waves contrasting against a steady musical rhythm." width="300" />
+
+## My Funeral Music
+
+I would like Coldplay's "Fix You" to be played at my funeral. The song begins with gentle keyboard sounds and gradually builds with guitars and drums, conveying a sense of comfort even in moments of sadness. I hope my funeral will be a time not only to mourn my absence but also to remember the meaningful moments we shared. In particular, I would like my family and friends to listen to this song and find comfort in one another while remembering the good times we spent together.
+
+[Play "Fix You"](https://www.youtube.com/watch?v=k4V3Mo61fJM)
