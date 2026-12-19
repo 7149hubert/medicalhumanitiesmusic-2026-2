@@ -26,7 +26,7 @@ At my funeral, I would like [“Endangered Love” (멸종위기사랑)](https:/
 
 1. Q1: When Ga-yul presses the first keys of the “Hungarian Dance No. 5” and Jin-tae answers, who is leading whom, and what changes when a man who speaks mostly in set phrases becomes the one his listener must follow? `Week 11`
 2. Q2: If Ga-yul’s silence and return to the piano move from Frank’s chaos narrative toward a quest, but Jin-tae’s story fits none of the three types, can the framework of illness narrative hold a disability that is not meant to be cured, or does a story of achievement simply fill the empty place? `Week 13`
-3. Q3: When I join the applause for a disabled performer, am I listening beside him, or am I hearing “genius” before I hear his sound, and what kind of listening would let a disabled musician be accepted without first proving an exceptional gift? `Week 15`
+3. Q3: When I join the applause for a disabled performer, am I listening beside him, or am I hearing “genius” before I hear his sound? Like the contrast [Lee Seohyun](./lee-seohyun.md) draws in *Shine* between applause in the concert hall and applause in a small restaurant, what kind of listening would let a disabled musician be accepted without first proving an exceptional gift? `Week 15`
 
 Why these questions matter: Holding on to them, I stop hearing Jin-tae’s playing as proof of a talent that earns him a place, and start asking what it would mean to listen to him the way Ga-yul does at the keyboard, as someone sitting beside him.
 
@@ -47,6 +47,6 @@ Why these questions matter: Holding on to them, I stop hearing Jin-tae’s playi
 
 1. Q1: 가율이 「헝가리 무곡 제5번」의 첫 건반을 누르고 진태가 응답할 때, 누가 누구를 이끄는가? 평소 짧은 정해진 말을 주로 하는 진태가 상대가 따라가야 하는 사람이 될 때, 그 자리에서 무엇이 달라지는가? `Week 11`
 2. Q2: 가율의 침묵과 피아노로의 귀환이 프랭크의 혼돈 서사에서 탐구 서사로 옮겨 간다면, 세 유형 어디에도 들어맞지 않는 진태의 이야기 앞에서 질환서사의 틀은 치료할 대상이 아닌 장애를 담아낼 수 있는가, 아니면 그 빈자리를 성취의 서사가 대신 채우는가? `Week 13`
-3. Q3: 장애가 있는 연주자에게 박수를 보낼 때 나는 그 곁에서 듣고 있는가, 아니면 그의 소리보다 ‘천재’라는 해석을 먼저 듣고 있는가? 비범한 재능을 먼저 증명하지 않아도 장애인 음악가가 받아들여지는 청취는 어떤 모습일까? `Week 15`
+3. Q3: 장애가 있는 연주자에게 박수를 보낼 때 나는 그 곁에서 듣고 있는가, 아니면 그의 소리보다 ‘천재’라는 해석을 먼저 듣고 있는가? [이서현](./lee-seohyun.md)이 《샤인》에서 대비한 콘서트홀의 박수와 작은 레스토랑의 박수처럼, 비범한 재능을 먼저 증명하지 않아도 장애인 음악가가 받아들여지는 청취는 어떤 모습일까? `Week 15`
 
 이 질문이 중요한 이유: 이 질문을 붙들면 진태의 연주를 자리를 얻기 위한 재능의 증명으로 듣는 대신, 건반 앞의 가율처럼 그의 곁에 앉은 사람으로 듣는다는 것이 무엇인지 묻게 된다.
