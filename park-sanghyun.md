@@ -25,6 +25,15 @@ This scene also recalls [Queen of Tears](./seo-kihoon.md).
 
 At my funeral, I would like Yoo Hae-jun's [「내 소중한 사람에게」](https://youtu.be/VylHFPmG_1w?si=oANNPp7PEm2n2XeU) to be played. I've loved this song since my school days. Whenever my friends and I went to karaoke, I always sang it, and I hummed it so often at home that my family knows it well too. While the melody plays, I imagine my friends will remember the nights we sang it at the top of our lungs, and my family will remember my voice drifting from somewhere in the house. If those memories let them feel that I am still by their side, I could not ask for more. True to its title, I hope this song becomes my final farewell to the people most precious to me.
 
+## My Questions
+**Q1.** Through Stages 5 and 6 there is almost nothing but noise; then, at the end of the final track, an organ and something like a choir suddenly return clearly, followed by a minute of silence. When I heard it, the tension left me before I knew it. At a stage where memory is supposedly almost gone, whose heart was it that responded to this "recognizable" sound? `Week 3`
+
+**Q2.** Frank argues that chaos cannot be told from inside suffering. When a composer standing outside places an ending of choir and silence after the chaos, where does this album's chaos narrative belong to the patient, and where does it begin to serve the listener? Linked to [*The Father*](./an-iseong.md) `Week 13`
+
+**Q3.** This album also spread as a "challenge" to endure all six and a half hours to the end. Where does listening to dementia's progression as a test of endurance part ways with bearing the urge to switch it off in order to imagine the patient's place? Is the difference made by the music, or by the listener and the society they belong to? `Week 8`
+
+**Why these questions matter:** These questions make me ask whom my discomfort and relief are really about. Only by not confusing the listener's feelings with the patient's experience can I avoid consuming this music as a spectacle of fear.
+
 # 에브리웨어 앳 디 엔드 오브 타임
 
 영국의 전자음악가 제임스 리랜드 커비(1974– )는 '더 케어테이커'라는 이름으로 2016년부터 2019년까지 《에브리웨어 앳 디 엔드 오브 타임》을 발표했다. 알츠하이머형 치매의 진행을 6단계, 약 6시간 30분에 걸쳐 그린 앨범이다. 1단계에서는 알 볼리(1899–1941)가 1931년에 부른 《하트에이크스》(앨 호프먼 작곡, 존 클레너 작사)가 레코드 잡음 너머로 아련한 옛 기억처럼 흐른다. 젊은 시절에 들은 음악은 치매가 깊어진 뒤에도 비교적 오래 남는 기억으로 알려져 있다. 그래서 1930년대 볼룸 음악인 이 곡은 환자가 끝까지 붙들고 있는 지난날의 기억을 상징한다. 2·3단계에서 선율은 조금씩 늘어지고 같은 구간을 맴돌며, 흐려지는 기억을 붙잡으려 애쓰는 듯 들린다. 4단계부터는 곡의 경계가 무너져 선율이 끊기고 다른 곡과 뒤엉킨다. 5·6단계에 이르면 노이즈에 가까운 소리만 남는다. 의학적 분류를 그대로 옮긴 것은 아니지만, 이 흐름은 임상에서 말하는 치매의 진행을 대체로 떠올리게 한다. 1~3단계는 기억이 흐려지는 것을 스스로 느끼는 초기를, 4단계는 자신의 상태를 인식하지 못하고 혼란이 커지는 중기를, 5·6단계는 언어와 인지 능력 대부분을 잃는 말기를 연상시킨다. 방금 들은 선율조차 확신할 수 없게 되는 순간, 청자는 환자를 바깥에서 바라보기만 하는 관찰자에 머물지 않고, 익숙하던 것이 낯설어질 때의 불편함을 자기 자리에서 잠시 겪게 된다. 마지막 곡 《플레이스 인 더 월드 페이즈 어웨이》의 짧은 합창과 그 뒤의 침묵은 끝까지 남아 있던 무언가마저 사라지는 순간을 들려준다. 이 작품은 질병을 설명하는 음악을 넘어, 질병을 겪는 이가 느낄 낯섦에 청자가 소리를 통해 어디까지 다가갈 수 있는지를 묻는다.
@@ -44,9 +53,9 @@ At my funeral, I would like Yoo Hae-jun's [「내 소중한 사람에게」](htt
 내 장례식에서는 유해준의 [「내 소중한 사람에게」](https://youtu.be/VylHFPmG_1w?si=oANNPp7PEm2n2XeU)가 연주되었으면 한다. 학생 시절부터 좋아한 곡이라 친구들과 노래방에 가면 빠지지 않고 불렀고, 집에서도 늘 흥얼거려서 가족들 귀에도 익숙하다. 그 선율이 흐르는 동안 친구들은 함께 목청껏 부르던 밤을, 가족들은 집 안 어딘가에서 들려오던 내 목소리를 떠올릴 것이다. 그 기억 속에서 내가 아직 곁에 있다고 느껴 준다면 더 바랄 것이 없겠다. 제목 그대로, 이 곡이 내 소중한 사람들에게 건네는 마지막 인사가 되기를 바란다.
 
 ## 나의 질문
-**Q1.** 5·6단계 내내 노이즈만 이어지다가, 마지막 곡 끝에서 갑자기 오르간과 합창처럼 또렷한 소리가 돌아오고 1분 동안 침묵이 이어진다. 그 소리가 들렸을 때 나는 [안도했다/울컥했다]. 기억이 거의 사라졌다는 단계에서 들려온 이 '알아들을 수 있는' 소리에 반응한 것은 누구의 마음이었을까? `Week 3`
+**Q1.** 5·6단계 내내 노이즈만 이어지다가, 마지막 곡 끝에서 갑자기 오르간과 합창처럼 또렷한 소리가 돌아오고 1분 동안 침묵이 이어진다. 그 소리가 들렸을 때 나도 모르게 긴장이 풀렸다. 기억이 거의 사라졌다는 단계에서 들려온 이 '알아들을 수 있는' 소리에 반응한 것은 누구의 마음이었을까? `Week 3`
 
-**Q2.** 프랭크는 혼돈은 그 한가운데서 이야기될 수 없다고 했다. 바깥에 선 작곡가가 혼돈 끝에 합창과 침묵이라는 '끝'을 놓았을 때, 이 앨범의 혼돈 서사는 어디까지가 환자의 것이고 어디부터가 듣는 사람을 위한 것일까? [다른항목](./an-iseong.md)과연결 `Week 13`
+**Q2.** 프랭크는 혼돈은 그 한가운데서 이야기될 수 없다고 했다. 바깥에 선 작곡가가 혼돈 끝에 합창과 침묵이라는 '끝'을 놓았을 때, 이 앨범의 혼돈 서사는 어디까지가 환자의 것이고 어디부터가 듣는 사람을 위한 것일까? [더 파더](./an-iseong.md)와 연결 `Week 13`
 
 **Q3.** 이 앨범은 6시간 반을 끝까지 버티는 '챌린지'로 퍼지기도 했다. 치매의 진행을 견디기 시험처럼 듣는 일과, 끄고 싶은 불편함을 견디며 환자의 자리를 상상하는 일은 어디에서 갈라질까? 그 차이를 만드는 것은 음악일까, 듣는 사람과 그 사람이 속한 사회일까? `Week 8`
 
