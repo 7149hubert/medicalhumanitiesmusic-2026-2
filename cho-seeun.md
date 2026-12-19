@@ -29,7 +29,7 @@ Q2. If 《Beyond My Dreams》 portrays Woo's "own world," what kind of sound doe
 
 Q3. When I call Woo's world her "own world," am I listening beside her to the sounds that come from within it, or watching it from the outside? From what kind of "normal" am I looking at this character and [another character](./jung-jaehwan.md)? `Week 15`
 
-Why these questions matter: Whether the triple meter of "Beyond My Dreams" is a guide that helps Woo Young-woo or a norm that trains the listener cannot be settled by the music alone. It is decided by where the listener stands, so before speaking about Woo's world, I have to ask about my own place.
+Why these questions matter: Whether the triple meter of 《Beyond My Dreams》 is a guide that helps Woo Young-woo or a norm that trains the listener cannot be settled by the music alone. It is decided by where the listener stands, so before speaking about Woo's world, I have to ask about my own place.
 
 
 # 이상한 변호사 우영우
