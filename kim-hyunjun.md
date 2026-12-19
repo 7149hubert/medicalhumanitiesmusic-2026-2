@@ -6,7 +6,7 @@ Director: Tom Hooper
 Music: "Symphony No. 7 in A major, Op. 92, II. Allegretto"
 Composer: "Ludwig van Beethoven (1770–1827)"
 Disability: Stuttering
-Icd: "6A01.1"
+ICD: "6A01.1"
 ---
 
 # 킹스 스피치
