@@ -26,7 +26,7 @@ At my funeral, I would like Leellamarz's ["Trip"](https://youtu.be/5C-UzW1FLiA?s
 
 1. Q1: Why does the silence Ruben faces after removing his device sound not like an absence of sound, but like a musical scene in its own right? `Week 8`
 2. Q2: If we read the process of wearing and removing the cochlear implant as a restitution narrative, is the final silence a failure of restitution, or a quest that goes beyond it? `Week 13`
-3. Q3: The silence offered to hearing audiences in Ruben's story and the frenzied playing in [*Shine*](./jay0608-cyber.md) both risk becoming a spectacle. Am I listening beside the person whose experience it is, or merely watching it? `Week 15`
+3. Q3: The silence offered to hearing audiences in Ruben's story and the frenzied playing in [*Shine*](./jung-ahyoung.md) both risk becoming a spectacle. Am I listening beside the person whose experience it is, or merely watching it? `Week 15`
 
 Why these questions matter: Holding on to them, I can hear the silence without fixing it as a single meaning, either deprivation or enlightenment, and remember that Ruben's experience is not the experience of all Deaf and hard-of-hearing people.
 
@@ -48,6 +48,6 @@ Why these questions matter: Holding on to them, I can hear the silence without f
 
 1. Q1: 루벤이 장치를 벗고 마주하는 마지막 침묵은 왜 '소리가 없는 상태'가 아니라 하나의 음악적 장면처럼 들릴까? `Week 8`
 2. Q2: 인공와우를 착용하고 벗는 과정을 복원 서사로 읽는다면, 마지막 침묵은 복원의 실패일까, 복원을 넘어선 탐구 서사일까? `Week 13`
-3. Q3: 청인 관객에게 건네지는 루벤의 침묵과, 비장애 관객에게 건네지는 [《샤인》](./jay0608-cyber.md)의 광기어린 연주는 모두 '구경거리'가 될 위험이 있다. 이 소리를 듣는 나는 당사자 곁에서 듣는가, 구경하는가? `Week 15`
+3. Q3: 청인 관객에게 건네지는 루벤의 침묵과, 비장애 관객에게 건네지는 [《샤인》](./jung-ahyoung.md)의 광기어린 연주는 모두 '구경거리'가 될 위험이 있다. 이 소리를 듣는 나는 당사자 곁에서 듣는가, 구경하는가? `Week 15`
 
 이 질문이 중요한 이유: 이 질문들을 붙들면 침묵을 '결핍'이나 '깨달음'이라는 하나의 의미로 고정하지 않고, 루벤의 경험이 모든 농인·난청인의 경험이 아니라는 점을 기억하며 들을 수 있다.
