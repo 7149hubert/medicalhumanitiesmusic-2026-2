@@ -25,6 +25,8 @@ David Helfgott's illness narrative in *Shine* does not remain fixed in a single 
 2. Q2: I interpreted this scene as "the moment his illness breaks out." But if I add no explanation and simply listen to the sound of a body struggling to play, is that sound still evidence of illness, or is it David himself, as he is in this very moment? `Week 15`
 3. Q3: Doctors and audiences alike tend to hear other people's breathing and bodily sounds as "symptoms." When I face imperfect sounds, like David's playing when he sits at the piano again ([another entry on *Shine*](./lee-seohyun.md)), can I listen to him as he is, as someone who stays beside him rather than someone who diagnoses him? `Week 2`
 
+Why these questions matter: These questions help me hear the scene not just as a picture of illness, but as the sound of a real person whom I listen to from beside him.
+
 # 샤인
  
 영화《샤인》(1996)에서 [라흐마니노프 피아노 협주곡 3번](https://www.youtube.com/watch?v=GvKQKnIVy1I&list=RDGvKQKnIVy1I&start_radio=1)은 단순한 배경음악이 아니다. 주인공의 내면의 균열, 신경의 과부하를 청각적으로 들려주는 매개체이다. 1악장 카덴차의 템포가 가속되고 타건의 밀도가 극에 달할 때, 영화는 오케스트라의 반주를 서서히 소거하고 데이비드의 거친 숨소리와 건반을 내리치는 물리적 타격음만을 부각한다. 이는 아버지의 [억압적 환청과 인정 욕구](./shin-minji.md)가 뒤엉켜 주인공의 뇌 신경이 한계에 도달하는 과정을 묘사하며, 곡의 폭발적인 클라이맥스와 주인공의 정신적 붕괴를 완벽히 일치시켜 정신질환의 발현 순간을 강렬하게 형상화한다.
