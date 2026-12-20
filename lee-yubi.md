@@ -23,7 +23,7 @@ At my funeral, I would like the second movement of Schubert’s String Quartet N
 ## My Questions
 
 1. Q1: Where eye charts measure what counts as “normal,” why does Selma begin her song from the noise of factory machines and trains, and what do those sounds let her know? `Week 2`
-2. Q2: If Selma, who knows the world through sound, seeks to restore not her own sight but her son’s eyes, whose illness narrative is that restitution, and as whose story does her song let it be heard? `Week 13`
+2. Q2: If Selma, who knows the world through sound, seeks to restore not her own sight but the eyes of her son, Gene, whose illness narrative is that restitution, and as whose story does her song let it be heard? `Week 13`
 3. Q3: Hearing her broken song from outside the screen, am I a witness beside her or an audience laying my own feelings over her, and how would that differ from watching a family feel a song through sign language in [*CODA*](./lee-yerin.md)? `Week 15`
 
 Why these questions matter: Holding on to them, I hear Selma’s song not as something to pity but as the way she knows the world and hands over her story.
@@ -43,7 +43,7 @@ Why these questions matter: Holding on to them, I hear Selma’s song not as som
 ## 나의 질문
 
 1. Q1: 시력 검사표가 '정상'을 재는 곳에서 셀마는 왜 공장 기계와 기차의 소음으로 노래를 시작하며, 그 소리는 셀마에게 무엇을 알게 해 줄까? `Week 2`
-2. Q2: 소리로 세계를 아는 셀마가 자신의 시력이 아니라 아들의 눈을 되찾으려 한다면, 그 복원 서사는 누구의 질환서사이며 셀마의 노래는 그 이야기를 누구의 것으로 들려줄까? `Week 13`
+2. Q2: 소리로 세계를 아는 셀마가 자신의 시력이 아니라 아들 진의 눈을 되찾으려 한다면, 그 복원 서사는 누구의 질환서사이며 셀마의 노래는 그 이야기를 누구의 것으로 들려줄까? `Week 13`
 3. Q3: 끊긴 노래를 화면 밖에서 듣는 나는 셀마 곁의 증인일까, 내 감상을 덧씌우는 청중일까? 그것은 가족이 수어로 노래를 느끼는 [《코다》](./lee-yerin.md)를 볼 때와 무엇이 다를까? `Week 15`
 
 이 질문이 중요한 이유: 이 질문을 붙들면 셀마의 노래를 동정할 대상이 아니라, 셀마가 세계를 알고 자기 이야기를 건네는 방식으로 듣게 된다.
