@@ -23,9 +23,9 @@ I would like My Chemical Romance's ["Welcome to the Black Parade"](https://youtu
 Released in 2006, this song is one of My Chemical Romance's most famous songs. It begins with the story of a dying man who remembers a parade he once attended with his father. In the song, the parade can be interpreted as a symbol of facing death and reflecting on one's life. The song begins with a piano melody and gradually builds into a powerful and dramatic rock sound. I chose this song because I do not want death to be seen only as a sad and painful farewell. Instead, I want it to feel like one grand parade marking the end of a person's life. Through its powerful and dramatic atmosphere, I hope the people attending my funeral will remember me not only with sadness, but also as someone who lived confidently and expressed their own unique personality. I want my final departure to be just as unique as the way I lived.
 
 ## My Questions
-1. Q1: Why do people judge Quasimodo by his appearance rather than his inner self or voice?
-2. Q2: Is disability shaped by an individual's physical condition, or intensified by a society that refuses to accept differences?
-3. Q3: Even today, do we limit someone's worth and potential based on their appearance or physical differences?
+1. Q1: Why do people judge Quasimodo by his appearance rather than his inner self or voice? `Week 6`
+2. Q2: Is disability shaped by an individual's physical condition, or intensified by a society that refuses to accept differences? `Week 12`
+3. Q3: Even today, do we limit someone's worth and potential based on their appearance or physical differences? [참조항목](./yeon-sumin.md) `Week 3`
 
 These questions are important because they encourage us to think about how society's views of disabilities and physical differences affect an individual's life and dignity. Through Quasimodo in notre-dame de paris, we can go beyond examining prejudice in the past and reflect on the issues of discrimination and exclusion that still exist in our society today.
 
