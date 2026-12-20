@@ -16,13 +16,13 @@ Can George VI’s repeated pauses and difficulty getting his next words out be u
 
 ## My Funeral Music
 
-At my funeral, I’d like people to hear Radiohead’s [*No Surprises*](https://www.youtube.com/watch?v=u5CVsCnxyXg). The lyrics make me think of wanting a little peace, with nothing to startle you. I hope the people who come won’t feel they have to be sad just because it’s a funeral. I’d like them to feel at ease, sit down together and have a meal before they go.
+I’d like Radiohead’s [*No Surprises*](https://www.youtube.com/watch?v=u5CVsCnxyXg) to play at my funeral. The melody calms me down at first. Then, as I listen closely to the lyrics, I think a question might creep into the back of my mind. Is death really such a surprise? I hope the people who come to my funeral can take a break from grieving, sit down together and enjoy a meal before they go.
 
 ## My Questions
 
-1. Q1: Whenever George VI paused during his speech, why did I find myself hoping his next words would come out smoothly? When did I start thinking that a good speech had to flow without pauses? `Week 12`
-2. Q2: As the strings grew louder toward the end, why did finishing the speech feel like overcoming his stutter? Looking back at Frank’s restitution narrative, what kind of ending had I been hoping for? `Week 13`
-3. Q3: In [a classmate’s essay on *CODA*](./lee-yerin.md), Ruby’s family experiences her singing through her signs and facial expressions. When someone pauses while talking to me, what expressions or gestures might I miss while waiting for their next words? `Week 15`
+1. Q1: When George VI pauses during [the final speech](https://www.youtube.com/watch?v=92upyRGrn44), how uncomfortable would viewers find the silence if even the strings in the background fell silent? If all I felt was frustration, had I been judging a good speech by how smoothly someone speaks without even realizing it? `Week 12`
+2. Q2: As the music swells toward the end of the speech, it seems as though George VI has overcome his stutter. Thinking back to Frank’s restitution narrative, what kind of ending had I been expecting? `Week 13`
+3. Q3: In [a classmate’s essay on *CODA*](./lee-yerin.md), Ruby’s family experiences her singing through sign language and facial expressions. When someone pauses while talking to me, could they be so preoccupied with the silence that they miss my facial expressions or gestures? `Week 15`
 
 **Why these questions matter**
 
@@ -38,13 +38,13 @@ At first, I thought the accompaniment made the king’s pauses feel longer. Now 
 
 ## 나의 장례식 음악
 
-내 장례식에서는 라디오헤드의 [〈No Surprises〉](https://www.youtube.com/watch?v=u5CVsCnxyXg)가 흘렀으면 한다. 가사를 들으면 놀랄 일 없이 잠시 조용히 지내고 싶다는 마음이 떠오른다. 내 장례식에 와 준 사람들도 장례식이라고 꼭 슬퍼해야 한다는 부담은 없었으면 좋겠다. 그냥 편안하게 앉아서 같이 밥 한 끼 먹고 갔으면 한다.
+나의 장례식에는 라디오헤드의 [No Surpries](https://www.youtube.com/watch?v=u5CVsCnxyXg)를 틀었으면 좋겠다. 먼저 음악의 멜로디를 듣다보면 차분해지는 마음이들고 후에 찬찬히 가사를 듣고 있으면 죽음이 그렇게 놀랄일인가? 마음 한켠에 의문이 생길 것 같다. 내 장례식에 와준 사람들은 꼭 내 죽음에 대해 슬퍼만하지 않고 편안하게 밥한끼 하고 갔으면 좋겠다.
 
 ## 나의 질문
 
-1. Q1: 조지 6세가 연설 도중 말을 멈출 때마다 나는 왜 다음 말은 막힘없이 나오길 기다렸을까? 나는 언제부터인가 막힘없이 말하는 것을 좋은 연설의 기준으로 삼고 있었던 것은 아닐까? `Week 12`
-2. Q2: 연설 후반부에 현악기 소리가 커지면서 연설을 끝마친 것이 왜 말더듬까지 이겨낸 것처럼 느껴졌을까? 프랭크의 복원서사를 떠올려 보면 내가 기대했던 결말은 어떤 것이었을까? `Week 13`
-3. Q3: [《코다》에 관한 글](./lee-yerin.md)에서 루비의 가족은 수어와 표정을 통해 노래를 감상한다. 누군가 나와 대화하다 말을 멈췄을 때 나는 다음 말이 언제 나올지 기다리느라 상대방의 어떤 표정이나 몸짓을 놓치고 있을까? `Week 15`
+1. Q1: [마지막 연설](https://www.youtube.com/watch?v=92upyRGrn44)에서 조지 6세가 말을 멈췄을 때 배경음악에서 나오는 현악기 소리마저 없었다면 그 장면을 보는 사람은 그 침묵을 얼마나 답답하게 느낄까? 만약 그저 답답한 느낌만 들었다면 나도모르게 좋은 연설은 막힘없이 말하는 것으로 기준을 산고 있지 않았나? `Week 12`
+2. Q2: 연설 후반부에 배경음악이 커지면서 말더듬는 것을 이겨낸 것처럼 보여진다. 프랭크의 복원서사를 떠올려보면 내가 기대했던 결말은 무엇이였을까? `Week 13`
+3. Q3: [코다에 관한 글](./lee-yerin.md)에서 루비의 가족은 수어와 표정을 통해 노래를 감상한다. 누군가 나와 대화할 때 말을 잠시 멈춘다면 그 침묵이 신경쓰여 상대방이 나의 표정이나 몸짓을 놓치고 있을까? `Week 15`
 
 **이 질문이 중요한 이유**
 
