@@ -23,7 +23,7 @@ At my funeral, I would like ["I'mma Do" (아마두) by Yumdda, Deepflow, Paloalt
 ## My Questions
 
 1. Q1: After Peter steps away, do the seven unbroken movements embrace his loss, or do they tell the cold fact that the music goes on without him? `Week 6`
-2. Q2: If Adorno heard Beethoven's late works not as reconciliation but as fracture, have I covered that fracture with reconciliation by reading Peter's exit, before the same late quartet, as a quest narrative of accepting loss? `Week 13`
+2. Q2: If Adorno heard Beethoven's late works not as reconciliation but as fracture, have I covered that fracture with reconciliation by reading Peter's exit, before the same late quartet, as a quest narrative of accepting loss? If so, does the playing that the remaining musicians carry on without stopping fill that fracture, or leave it audible to the end? `Week 13`
 3. Q3: When a performer can no longer play and leaves the stage, do we listen as witnesses beside them, or consume it as a moving scene, like the return to the stage in [*Shine*](./kim-seonnam.md)? Am I hearing someone's loss only as something moving? `Week 15`
 
 Why these questions matter: Holding on to them, I hear the last scene of *A Late Quartet* not as a beautiful exit but as a place where I stand beside someone and witness what he has lost.
@@ -43,7 +43,7 @@ Why these questions matter: Holding on to them, I hear the last scene of *A Late
 ## 나의 질문
 
 1. Q1: 피터가 물러난 뒤에도 쉬지 않고 이어지는 일곱 악장은 그의 상실을 감싸 주는 소리일까, 아니면 그가 없어도 음악은 계속된다는 냉정한 사실을 들려주는 소리일까? `Week 6`
-2. Q2: 아도르노가 베토벤의 말년 작품을 화해가 아니라 균열로 들었다면, 같은 말년의 곡 앞에서 피터의 퇴장을 '상실을 인정하는 탐구 서사'로 읽은 나는 그 균열을 화해로 덮어 버린 것은 아닐까? `Week 13`
+2. Q2: 아도르노가 베토벤의 말년 작품을 화해가 아니라 균열로 들었다면, 같은 말년의 곡 앞에서 피터의 퇴장을 '상실을 인정하는 탐구 서사'로 읽은 나는 그 균열을 화해로 덮어 버린 것은 아닐까? 그렇다면 남은 연주자들이 멈추지 않고 이어 가는 연주는 그 균열을 메우는 소리일까, 아니면 끝까지 들리게 남겨 두는 소리일까? `Week 13`
 3. Q3: 연주자가 더는 연주할 수 없게 되어 무대를 내려올 때, 우리는 그 곁에서 지켜보는 증인으로 듣는가, 아니면 [《샤인》](./kim-seonnam.md)의 무대 복귀처럼 감동적인 장면으로 소비하는가? 나는 누군가의 상실을 감동으로만 듣고 있지는 않은가? `Week 15`
 
 이 질문이 중요한 이유: 이 질문을 붙들면 《마지막 4중주》의 마지막 장면을 아름다운 퇴장이 아니라, 한 사람이 잃은 것을 곁에서 지켜보는 자리로 듣게 된다.
