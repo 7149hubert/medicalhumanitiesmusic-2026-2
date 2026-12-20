@@ -2,7 +2,7 @@
 Title: CODA
 Year: 2021
 Genre: Film
-Music: Both with side
+Music: Both side, Now
 Composer: Joni Mitchell (1943–present)
 Disability: Deafness
 ICD-11 Code: AB52 — Deafness not otherwise specified
