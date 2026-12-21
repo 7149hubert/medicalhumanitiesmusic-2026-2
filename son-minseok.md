@@ -12,7 +12,7 @@ ICD: 8A00.0
 
 In Yaron Zilberman's *A Late Quartet* (2012), cellist Peter Mitchell faces retirement after a Parkinson's diagnosis. He has played with the quartet for twenty-five seasons. In an early classroom scene, he explains that Beethoven's *String Quartet No. 14 in C-sharp minor, Op. 131* has seven movements played without a break: as the instruments go out of tune, the musicians must listen and adjust to one another. In the slow opening fugue, a quiet line passes from one instrument to another; to me, those overlapping entries make each player's dependence on the others audible. A [soundtrack excerpt performed by the Brentano String Quartet](https://www.youtube.com/watch?v=2shqZIeVBHU) lets us hear this music.
 
-At the final concert, however, Peter stops during the same quartet, Op. 131, and introduces Nina Lee as his replacement. His colleagues must continue with a different cellist. The interruption gives the opening lesson a painful weight. Peter has spent years helping to shape their shared sound, so leaving his chair means losing a familiar way of being himself among others. I read his decision to introduce Nina as an attempt to keep a say in that change, even when he cannot keep performing. I do not equate Peter's retirement with death, but I read this concert as a farewell ritual in which the musicians acknowledge the end of one period of their life together. The course distinction between disease and illness helps here: the diagnosis concerns his body, while the interrupted performance makes its consequences for his identity and relationships tangible.
+At the final concert, however, Peter stops during the same quartet, Op. 131, and introduces Nina Lee as his replacement. His colleagues must continue with a different cellist. The ensemble's musical flow gives way to Peter's spoken introduction; for me, listening now means attending to his words rather than waiting for the next phrase. The interruption gives the opening lesson a painful weight. Peter has spent years helping to shape their shared sound, so leaving his chair means losing a familiar way of being himself among others. I read his decision to introduce Nina as an attempt to keep a say in that change, even when he cannot keep performing. I do not equate Peter's retirement with death, but I read this concert as a farewell ritual in which the musicians acknowledge the end of one period of their life together. The course distinction between disease and illness helps here: the diagnosis concerns his body, while the interrupted performance makes its consequences for his identity and relationships tangible.
 
 The pause makes me question my own expectation that Peter should finish the concert in the role he has always held, even when playing has become difficult for him. For me, listening to him means allowing him to stop and accepting his decision to pass the part to another cellist.
 
@@ -30,7 +30,7 @@ At my funeral, I would like the first movement, [Adagio ma non troppo e molto es
 
 1. Q1: When Peter stops playing Op. 131 and introduces his replacement, how do I distinguish what I hear in that silence as bodily difficulty from the distress of leaving a place he has held for so long? `Week 6`
 2. Q2: When I read that silence as a quest narrative in Frank's sense, to what extent does my interpretation still expect Peter to demonstrate a new role or meaning after he steps aside? `Week 13`
-3. Q3: Thinking about the limits of that interpretation alongside [the scene in CODA where Frank feels singing through vibration](./sung-minje.md), how can I notice, in another person's words and responses at school or work, when my encouragement becomes pressure to keep going? `Week 15`
+3. Q3: Thinking about the limits of that interpretation alongside [the scene in CODA where Frank feels singing through vibration](./sung-minje.md), how can I keep asking what support and space another person wants at school or work, without either pressuring them to keep going or deciding their limits for them? `Week 15`
 
 Why these questions matter: These questions keep me from assuming that explaining Peter's silence means I have understood his experience. They also make me examine how I leave room for another person's account in everyday life.
 
@@ -38,7 +38,7 @@ Why these questions matter: These questions keep me from assuming that explainin
 
 야론 질버만 감독의 《마지막 4중주》(2012)에서 첼리스트 피터 미첼은 파킨슨병을 진단받고 은퇴를 고민한다. 그는 이 사중주단에서 스물다섯 시즌을 함께 연주해 왔다. 영화 초반 수업에서는 베토벤의 《현악4중주 제14번 올림다단조 Op. 131》이 일곱 악장을 쉬지 않고 이어 연주하는 곡이며, 악기마다 음정이 달라져도 서로의 소리를 들으며 맞춰 가야 한다고 설명한다. 느린 도입 푸가에서는 조용한 선율이 다른 악기로 차례로 이어지는데, 나는 이 소리의 겹침에서 서로에게 기대어 연주하는 관계를 느꼈다. 브렌타노 현악사중주단이 연주한 [영화 사운드트랙 발췌 음원](https://www.youtube.com/watch?v=2shqZIeVBHU)으로 이 곡을 들어 볼 수 있다.
 
-그런데 마지막 공연에서 피터는 같은 곡인 Op. 131을 연주하다가 멈추고 후임 첼리스트 니나 리를 소개한다. 동료들은 다른 첼리스트와 연주를 이어 가야 한다. 이 멈춤 때문에 초반의 설명이 더 아프게 다가온다. 오랫동안 함께 소리를 만들어 온 피터에게 자기 자리를 떠나는 일은 동료들 사이에서 자신으로 살아온 익숙한 방식을 잃는 일이기도 하다. 나는 그가 직접 니나를 소개하는 행동을, 연주를 계속할 수 없어도 자신의 변화에 관한 결정에는 참여하려는 시도로 읽었다. 피터의 은퇴를 죽음과 같은 사건으로 볼 수는 없지만, 이 무대는 함께 살아온 한 시기의 끝을 인정하고 작별을 나누는 의식처럼 느껴진다. 수업의 질병(disease)과 질환(illness)을 구분해 보면, 진단은 몸의 상태를 가리키지만 중단된 공연은 그 진단이 정체성과 관계에 미치는 영향을 구체적으로 보여 준다.
+그런데 마지막 공연에서 피터는 같은 곡인 Op. 131을 연주하다가 멈추고 후임 첼리스트 니나 리를 소개한다. 동료들은 다른 첼리스트와 연주를 이어 가야 한다. 합주의 흐름이 피터의 후임 소개 말로 바뀌면서, 나는 다음 선율보다 그가 전하는 말에 귀를 기울이게 된다. 이 멈춤 때문에 초반의 설명이 더 아프게 다가온다. 오랫동안 함께 소리를 만들어 온 피터에게 자기 자리를 떠나는 일은 동료들 사이에서 자신으로 살아온 익숙한 방식을 잃는 일이기도 하다. 나는 그가 직접 니나를 소개하는 행동을, 연주를 계속할 수 없어도 자신의 변화에 관한 결정에는 참여하려는 시도로 읽었다. 피터의 은퇴를 죽음과 같은 사건으로 볼 수는 없지만, 이 무대는 함께 살아온 한 시기의 끝을 인정하고 작별을 나누는 의식처럼 느껴진다. 수업의 질병(disease)과 질환(illness)을 구분해 보면, 진단은 몸의 상태를 가리키지만 중단된 공연은 그 진단이 정체성과 관계에 미치는 영향을 구체적으로 보여 준다.
 
 이 장면에서 나는 몸 상태가 달라진 피터에게도 예전의 첼리스트 역할을 지키며 공연을 끝까지 마치기를 기대하고 있지는 않은지 돌아보게 된다. 동료의 소리에 귀를 기울인다는 것은 그가 멈추고 다른 연주자에게 자리를 넘기겠다는 선택도 받아들이는 일이라고 생각한다.
 
@@ -56,6 +56,6 @@ Why these questions matter: These questions keep me from assuming that explainin
 
 1. Q1: 피터가 Op. 131 연주를 멈추고 후임을 소개할 때, 나는 그 침묵에서 몸의 어려움과 오래 지켜 온 자리를 떠나는 괴로움을 어떻게 구별해 듣고 있는가? `Week 6`
 2. Q2: 그 침묵을 프랭크의 탐구 서사로 읽는 나의 해석에는, 피터가 물러난 뒤에도 새로운 역할이나 의미를 보여 주어야 한다는 기대가 어디까지 섞여 있는가? `Week 13`
-3. Q3: 이 해석의 한계를 [《코다》에서 프랭크가 진동으로 노래를 느끼는 장면](./sung-minje.md)과 연결해 볼 때, 학교나 일터에서 내가 건네는 응원이 계속 해내라는 압박으로 바뀌는 지점을 상대의 말과 반응에서 어떻게 알아차릴 수 있을까? `Week 15`
+3. Q3: 이 해석의 한계를 [《코다》에서 프랭크가 진동으로 노래를 느끼는 장면](./sung-minje.md)과 연결해 볼 때, 학교나 일터에서 상대에게 계속 해내라고 압박하거나 내가 먼저 가능성을 제한하지 않으면서, 그가 원하는 도움과 거리를 어떻게 계속 확인할 수 있을까? `Week 15`
 
 이 질문이 중요한 이유: 나는 피터의 멈춤을 설명하는 내 글이 그의 경험까지 대신 정하고 있지는 않은지 묻고 싶다. 이 질문은 작품을 읽는 방식뿐 아니라, 일상에서 다른 사람의 말을 기다리는 나의 태도와도 관련된다.
