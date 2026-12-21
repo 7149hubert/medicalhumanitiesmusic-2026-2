@@ -20,6 +20,14 @@ The illness narratives of the characters in the musical Rent reveal a pattern of
 
 I hope [&lt;It All Fades Away&gt;](https://youtu.be/3Uyfe2LEddM?si=VBPmx9CPqAXqMDoC) from the musical *The Bridges of Madison County* will be performed at my funeral. This song speaks of memories, emotions, and love that remain in the heart, even as many things fade over time. I chose this song because it allows me to reflect on the time that has passed and the precious connections I want to cherish in the final moments of life. I want to share this song with my family and friends who have spent time with me and become a part of my life.
 
+## My Questions
+
+1. Q1: Why do the characters in *Rent* layer the same melody while expressing different fears in <Will I?>, and why do they sing the earlier <I'll Cover You> in a slower, more restrained way at Angel's funeral? `Week 13`
+2. Q2: Because pain is difficult to fully convey in words, a gap eventually forms between the person experiencing it and the one hearing it. Unlike [*Bohemian Rhapsody*](./jeon-sunghyun.md), which views illness as an individual’s artistic sublimation, does *Rent*’s method of layering multiple voices in harmony truly allow them to share each other’s pain, or does it cover up each person’s loneliness with the narrative of 'beautiful solidarity'? `Week 6`
+3. Q3: If HIV is now a medically manageable disease yet still remains a social sickness, are we truly listening to the individual illness beyond the beautiful solidarity when we hear patients’ songs and stories? `Week 3`
+
+Why these questions matter: Holding on to these questions reminds me of the loneliness that can be hidden behind the canonic structure and harmonies, and prompts me to ask how I should listen to the pain of others in the face of social stigma that cannot be erased by medical progress alone.
+
 # 렌트
 
 《렌트》(1996)는 HIV와 AIDS를 겪는 뉴욕의 젊은 예술가들의 사랑과 삶을 그린 뮤지컬이다. 뮤지컬 속 인물들은 질병에 대한 두려움과 그로 인한 미래의 불확실성에 대해 노래한다. [<Will I?>](https://youtu.be/0tDC6UyYkVM?si=qJ8_4IKxKlSZ453Z)에는 에이즈 환자들의 모임 자리에서 인물들이 자신이 질병으로 인해 존엄성을 잃게 될지, 자신을 돌봐 줄 사람이 있을지를 묻는 가사가 등장한다. 이는 에이즈라는 질병이 환자의 신체뿐 아니라 심리와 사회적 관계에도 영향을 미친다는 것을 보여준다. 이때 동일한 선율이 시간차를 두고 반복되는 돌림노래 형식이 여러 인물의 독립된 목소리가 하나의 흐름으로 어우러지는 모습을 보여준다. 목소리들의 중첩은 개인의 고통을 공동체가 함께하는 경험으로 확장시켜 연대감을 드러낸다. 질병으로 고통 받으면서도, 인물들은 친구들 간의 사랑과 우정 그리고 창작에 대한 열망을 잃지 않는다. 작품은 감염인들이 겪는 편견과 고통, 죽음의 문제들을 바깥의 시선이 아닌 당사자의 시선으로 조명한다. 나아가 《렌트》는 질병을 가진 인물들을 단순한 환자가 아니라 사랑하고 갈등하며 자신의 삶을 주체적으로 선택하는 존재로 묘사한다. 이를 통해 그들이 어떻게 연대하고 스스로의 존엄성과 정체성을 지켜내는지를 보여주는 작품이다. 에이즈를 다룬 [다른 작품](./jeon-sunghyun.md)과 함께 읽으면 좋다.
@@ -31,3 +39,11 @@ I hope [&lt;It All Fades Away&gt;](https://youtu.be/3Uyfe2LEddM?si=VBPmx9CPqAXqM
 ## 나의 장례식 음악
 
 내 장례식에서는 뮤지컬 《매디슨 카운티의 다리》의 [<내게 남은 건 그대>](https://youtu.be/3Uyfe2LEddM?si=VBPmx9CPqAXqMDoC)가 연주되었으면 한다. 이 곡은 시간이 흐르면서 많은 것들이 희미해지더라도 마음 속에 남는 기억과 감정, 사랑이 있음을 이야기한다. 삶의 마지막 순간에 지나온 시간과 간직하고 싶은 소중한 인연들을 돌아보게 해준다는 점에서 이 곡을 선택했다. 함께 시간을 보내며 삶의 일부가 되어준 가족과 친구들에게 이 노래를 전하고 싶다. 
+
+## 나의 질문
+
+1. Q1: 《렌트》의 인물들은 왜 <Will I?>에서 각자 다른 두려움을 말하면서도 같은 선율을 겹쳐 부르고, 앤젤의 장례식에서는 앞선 <I'll Cover You>를 더 느리고 절제된 소리로 다시 부르는가? `Week 13`
+2. Q2: 고통은 말로 온전히 옮기기 어렵기 때문에 결국 겪는 사람과 듣는 사람 사이에 틈이 생긴다. 병을 개인의 예술적 승화로 본 [《보헤미안 랩소디》](./jeon-sunghyun.md)와 달리 《렌트》에서 여러 목소리를 화음으로 겹쳐 노래하는 방식은 서로의 아픔을 진짜로 나누게 해 주는가, 아니면 각자의 외로움을 '아름다운 연대'라는 이야기로 덮어버리는가? `Week 6`
+3. Q3: 오늘날 HIV가 의학적으로는 관리 가능한 질병(disease)임에도 여전히 사회적 병(sickness)으로 남아 있다면, 우리는 환자들의 노래와 이야기를 들을 때 아름다운 연대 너머의 개별 질환(illness)까지 제대로 듣고 있는가? `Week 3`
+
+이 질문이 중요한 이유: 이 질문을 붙들면 돌림노래 형식과 화음 뒤에 가려질 수 있는 개인의 외로움을 다시 보게 되고, 의학적 발전만으로는 지워지지 않는 사회적 낙인 앞에서 우리가 타인의 아픔을 어떻게 들어야 하는지 묻게 된다.
