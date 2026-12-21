@@ -24,7 +24,7 @@ I hope [｢It All Fades Away｣](https://youtu.be/3Uyfe2LEddM?si=VBPmx9CPqAXqMDo
 
 1. Q1: Why do the characters in *Rent* layer the same melody while expressing different fears in ｢Will I?｣, and why do they sing the earlier ｢I'll Cover You｣ in a slower, more restrained way at Angel's funeral? `Week 13`
 2. Q2: Because pain is difficult to fully convey in words, a gap eventually forms between the person experiencing it and the one hearing it. Unlike [*Bohemian Rhapsody*](./jeon-sunghyun.md), which views illness as an individual’s artistic sublimation, does *Rent*’s method of layering multiple voices in harmony truly allow them to share each other’s pain, or does it cover up each person’s loneliness with the narrative of 'beautiful solidarity'? `Week 6`
-3. Q3: If HIV is now a medically manageable disease yet still remains a social sickness, are we truly listening to the individual illness beyond the beautiful solidarity when we hear patients’ songs and stories? `Week 3`
+3. Q3: If HIV is now a medically manageable disease yet still remains a social sickness, are we truly listening to the individual illness beyond the beautiful solidarity when we hear patients’ songs and stories? Furthermore, could the audience's tears and applause while watching *Rent* become a way of consuming their suffering as part of a moving performance, rather than understanding their individual illnesses, thereby reproducing the social stigma and prejudice surrounding HIV? If so, what should remain with the audience after the performance ends? `Week 3`
 
 Why these questions matter: Holding on to these questions reminds me of the loneliness that can be hidden behind the canonic structure and harmonies, and prompts me to ask how I should listen to the pain of others in the face of social stigma that cannot be erased by medical progress alone.
 
@@ -44,6 +44,6 @@ Why these questions matter: Holding on to these questions reminds me of the lone
 
 1. Q1: 《렌트》의 인물들은 왜 ｢Will I?｣에서 각자 다른 두려움을 말하면서도 같은 선율을 겹쳐 부르고, 앤젤의 장례식에서는 앞선 ｢I'll Cover You｣를 더 느리고 절제된 소리로 다시 부르는가? `Week 13`
 2. Q2: 고통은 말로 온전히 옮기기 어렵기 때문에 결국 겪는 사람과 듣는 사람 사이에 틈이 생긴다. 병을 개인의 예술적 승화로 본 [《보헤미안 랩소디》](./jeon-sunghyun.md)와 달리 《렌트》에서 여러 목소리를 화음으로 겹쳐 노래하는 방식은 서로의 아픔을 진짜로 나누게 해 주는가, 아니면 각자의 외로움을 '아름다운 연대'라는 이야기로 덮어버리는가? `Week 6`
-3. Q3: 오늘날 HIV가 의학적으로는 관리 가능한 질병(disease)임에도 여전히 사회적 병(sickness)으로 남아 있다면, 우리는 환자들의 노래와 이야기를 들을 때 아름다운 연대 너머의 개별 질환(illness)까지 제대로 듣고 있는가? `Week 3`
+3. Q3: 오늘날 HIV가 의학적으로는 관리 가능한 질병(disease)임에도 여전히 사회적 병(sickness)으로 남아 있다면, 우리는 환자들의 노래와 이야기를 들을 때 아름다운 연대 너머의 개별 질환(illness)까지 제대로 듣고 있는가? 나아가 관객이 《렌트》를 보며 눈물 흘리고 박수치는 행위가 그들의 개별 질환을 이해하는 대신, 오히려 고통을 감동적인 공연의 일부로 소비함으로써 HIV를 둘러싼 사회적 낙인과 편견을 재생산하는 방식이 되지는 않는가? 그렇다면 공연이 끝난 뒤 관객에게는 무엇이 남아야 하는가? `Week 3`
 
 이 질문이 중요한 이유: 이 질문을 붙들면 돌림노래 형식과 화음 뒤에 가려질 수 있는 개인의 외로움을 다시 보게 되고, 의학적 발전만으로는 지워지지 않는 사회적 낙인 앞에서 우리가 타인의 아픔을 어떻게 들어야 하는지 묻게 된다.
