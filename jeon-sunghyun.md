@@ -20,6 +20,14 @@ In Bohemian Rhapsody, Freddie Mercury's illness narrative is not a restitution n
 
 At my funeral, I would like Boohwal's ["Never Ending Story"](https://www.youtube.com/watch?v=VwkktTmIrxs) to be played. It is a rock ballad combining Lee Seung-chul's expressive vocals with a lyrical guitar melody, carrying the message that even when apart, our story does not end. Aside from being my all-time favorite song, I chose it because parting naturally follows meeting, and I hope my final farewell will not be overly heavy or gloomy. I want to share this song with everyone who comes to see me off, hoping they view our parting not as a permanent end, but as a brief goodbye, and continue living well in their own lives.
 
+## My Questions
+
+1. Q1: In *Bohemian Rhapsody*, why does the hospital hallway scene right after Freddie Mercury's AIDS diagnosis use only the quiet, restrained opening of "Who Wants to Live Forever" instead of its explosive climax? `Week 6`
+2. Q2: Does holding back pain inside a calm melody reveal the "unspeakable" suffering of Frank's chaos narrative, or does it prematurely smooth that pain over toward a quest narrative? `Week 13`
+3. Q3: Much like [*Loving Vincent*](./kim-chaeyeon.md), which frames an artist's suffering inside beautiful imagery, when I listen to music this calm and gentle, am I truly connecting with his pain, or just enjoying a sad, atmospheric movie scene? `Week 15`
+
+Why these questions matter: Holding on to these questions keeps me from brushing past the quiet opening of "Who Wants to Live Forever" as mere background music, and makes me reflect on both how illness is expressed and how I listen to it.
+
 # 보헤미안 랩소디
 
 <img src="./jeon-sunghyun.png" alt="악보가 놓인 병원 대기실 의자" style="width:50%;" />
@@ -31,3 +39,11 @@ At my funeral, I would like Boohwal's ["Never Ending Story"](https://www.youtube
 ## 나의 장례식 음악
 
 내 장례식에서는 부활의 [「Never Ending Story」](https://www.youtube.com/watch?v=VwkktTmIrxs)가 연주되었으면 한다. 이 곡은 이승철의 호소력 짙은 보컬과 서정적인 기타 선율이 어우러진 락발라드로, 떨어져 있더라도 우리의 이야기는 끝나지 않고 이어진다는 내용을 담고 있다. 평소 가장 좋아하는 노래이기도 하지만, 만남이 있으면 헤어짐도 당연히 찾아오는 법이니 마지막 자리만큼은 너무 무겁거나 우울하지 않았으면 해서 이 곡을 골랐다. 나를 배웅하러 와준 사람들에게 이별을 영원한 끝이 아닌 잠시의 헤어짐으로 받아들이며 각자의 자리에서 잘 살아가길 바란다는 마음을 전하고 싶다.
+
+## 나의 질문
+
+1. Q1: 영화 《보헤미안 랩소디》에서 에이즈 진단을 받은 직후 병원 복도 장면에 흐르는 「Who Wants to Live Forever」는 왜 폭발적인 후반부를 덜어 낸 채 잔잔하고 조용한 전반부만 들려줄까? `Week 6`
+2. Q2: 고통을 소리 높여 외치지 않고 조용한 선율로만 눌러 담는 방식은 프랭크가 말한 혼돈 서사처럼 ‘말할 수 없는 아픔’을 드러내는 걸까, 아니면 탐구 서사로 넘어가기 위해 감정을 차분히 정리해 버리는 걸까? `Week 13`
+3. Q3: 한 예술가의 고통을 아름다운 영상으로 감싸 보여 준 [《러빙 빈센트》](./kim-chaeyeon.md)처럼, 이렇게 듣기 편하고 담담한 음악 앞에서 나는 정말 그 사람의 아픔에 공감하고 있는가, 아니면 그저 슬프고 분위기 있는 명장면으로만 받아들이고 있는가? `Week 15`
+
+이 질문이 중요한 이유: 이 질문들을 붙들고 있으면 「Who Wants to Live Forever」의 잔잔한 전반부를 단순히 차분한 배경음악으로 흘려보내지 않고, 병의 고통을 어떻게 표현할지 그리고 그것을 듣는 나의 태도는 어떤지를 함께 돌아보게 된다.

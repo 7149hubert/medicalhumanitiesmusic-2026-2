@@ -1,12 +1,12 @@
 ---
-title: "The King's Speech"
-year: 2010
-genre: Film
-director: Tom Hooper
-music: "Symphony No. 7 in A major, Op. 92, II. Allegretto"
-composer: "Ludwig van Beethoven (1770–1827)"
-disability: Stuttering
-icd: "6A01.1"
+Title: "The King's Speech"
+Year: 2010
+Genre: Film
+Director: Tom Hooper
+Music: "Symphony No. 7 in A major, Op. 92, II. Allegretto"
+Composer: "Ludwig van Beethoven (1770–1827)"
+Disability: Stuttering
+ICD: "6A01.1"
 ---
 
 # 킹스 스피치
@@ -25,6 +25,16 @@ icd: "6A01.1"
 
 [Fix You 듣기](https://www.youtube.com/watch?v=k4V3Mo61fJM)
 
+## 나의 질문
+
+Q1: 조지 6세가 연설 도중 말을 멈췄다가 다시 시작하는 순간, 일정한 리듬으로 이어지는 베토벤 교향곡 제7번 제2악장은 관객이 그의 침묵과 불안을 어떻게 경험하게 만드는가? (Week 6)
+
+Q2: 조지 6세의 마지막 연설을 장애의 완전한 극복이 아닌 장애를 안고 살아가는 탐구 서사로 해석한다면, 같은 음악이 전달하는 의미는 어떻게 달라지는가? (Week 13)
+
+Q3: [《피아노의 전설》](./yang-hyunsoo.md)처럼 음악이 인물의 심리적 어려움을 전달하는 작품을 함께 살펴볼 때, 우리는 장애를 가진 사람의 목소리를 유창함이나 표현 능력이 아니라 그 안에 담긴 경험을 중심으로 들을 수 있는가? (Week 15)
+
+**이 질문이 중요한 이유**: 이 질문들은 음악을 단순히 장애 극복을 강조하는 장치로 바라보는 대신, 장애를 가진 인물의 불안과 노력을 이해하는 방법을 생각하게 한다. 또한 타인의 목소리를 평가하기보다 그 목소리에 담긴 경험에 귀 기울이는 태도의 중요성을 돌아보게 한다.
+
 # The King's Speech
 
 *The King's Speech* (2010), directed by Tom Hooper, is based on the true story of King George VI of Britain, who struggles with public speaking due to his stuttering. As a member of the royal family, George VI is required to deliver official speeches, but his stuttering causes him severe anxiety and frustration. He later meets speech therapist Lionel Logue and undergoes various training exercises, gradually learning to accept his disability and regain his confidence. At the end of the film, he delivers an important radio speech to the British people as World War II is about to begin. In this final speech scene, the second movement of Beethoven's Symphony No. 7 plays an important role in musically portraying the protagonist's stuttering. George VI repeatedly pauses when beginning to speak or pronouncing certain words, while the background music maintains a steady rhythm and continues without interruption. This contrast highlights the irregularity of George VI's speech. In particular, even when George VI pauses and resumes his speech, the music maintains a steady rhythm, further emphasizing the interruptions caused by his stuttering and his determination to continue speaking despite his anxiety. The music's repetitive rhythm reflects his efforts to continue his speech, while the gradually intensifying melody and instrumentation emphasize the tension caused by his disability and his determination to overcome it. Ultimately, rather than directly imitating the sound of stuttering itself, the music conveys the psychological anxiety caused by the disability and the process of confronting it through sound. In this respect, the film can also be compared with [The Legend of 1900](./yang-hyunsoo.md), as both use music to portray the characters' psychological struggles.
@@ -40,3 +50,13 @@ George VI's illness narrative in The King's Speech initially shows some elements
 I would like Coldplay's "Fix You" to be played at my funeral. The song begins with gentle keyboard sounds and gradually builds with guitars and drums, conveying a sense of comfort even in moments of sadness. I hope my funeral will be a time not only to mourn my absence but also to remember the meaningful moments we shared. In particular, I would like my family and friends to listen to this song and find comfort in one another while remembering the good times we spent together.
 
 [Play "Fix You"](https://www.youtube.com/watch?v=k4V3Mo61fJM)
+
+## My Questions
+
+Q1: When George VI pauses and resumes his speech, how does the steady rhythm of Beethoven's Symphony No. 7 shape the audience's experience of his silence and anxiety? (Week 6)
+
+Q2: If George VI's final speech is interpreted as a quest narrative rather than a story of completely overcoming his disability, how does the meaning of the music change? (Week 13)
+
+Q3: When considering films such as [The Legend of 1900](./yang-hyunsoo.md), where music conveys a character's psychological struggles, can we listen to the voices of people with disabilities by focusing on their experiences rather than their fluency or ability to express themselves? (Week 15)
+
+**Why these questions matter**: These questions encourage us to understand the anxiety and efforts of people with disabilities rather than viewing music simply as a tool for emphasizing the overcoming of disability. They also highlight the importance of listening to others' experiences instead of judging how they express themselves.
