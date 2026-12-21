@@ -20,6 +20,14 @@ Quasimodo's story in The Hunchback of Notre Dame is built from several narrative
 
 I want Jason Mraz's ["I'm Yours"](https://youtu.be/EkHTsc9PU2A?si=LCY_CwDyAyI_HGWn) played at my funeral, not for its lyrics or bright, gentle pop mood, but because of the joyful memory of first tracking it down. When I was a child watching TV with my family, it played as background music on a show, and I fondly remember how eagerly we searched together to identify it. Because its calm, peaceful atmosphere stays steady from start to finish and brings a sense of mental and physical calm, I want to share it with those seeking peace of mind.
 
+## My Questions
+
+1. Q1: In Korean dubbed version, Quasimodo says self-blame that he is a monster, in the bright latter part. In other words, he says that he doesn't belong in the range of normality. But in the original language version, that is the English version, there is no lyrics like that. Then, seeing the movie entirely, can we say that Quasimodo overcomes self-blame about his disability in the latter part of "Out There"? That is to say, does he embrace his disability? 'week2'
+2. Q2: In the latter part, Quasimodo sings his hope. In that part, bright and cheery melody is maintained not only in the English version, but also in the Korean version. Given that cheery sining is continued, can we says that he sublimates self-blame about his disability into his hope against others' eyes, with music, so he overcomes self-blame? Like music sublimates King George VI's pain in the moment of speech into the weights of public declaration against societal stigma in [*The King's Speech* (2010)](./kwon-hayoung.md). 'week6'
+3. Q3: We already know that Frollo's words that Quasimodo's disability is same with cirmes, that is disability is improper, are absurd. Also, we know that Quasimodo's self-blame about his disability is unacceptable. In other words, we think that blame about disability isn't right. Then, why we think like that? Is it because we can think that disability is not defect, but identity? However, our society usually sees people with disability with sympathy and pity, rather than seeing that they are in equivalent positions. That is, our society usually doesn't see disability as identity. Then, do we think that we should not blame disability because it is not right ethically, with the perspective that still sees disability with defect? 'week12'
+
+The reason that this question is important: With this question, we can know whether Quasimodo embraces his disability and goes in quest narrative in the latter part of "Out There", or his mind that he wants to go outside just becomes bigger than before.
+
 # 노틀담의 꼽추
 
 게리 트라우스데일, 커크 와이즈 감독의《노틀담의 꼽추》(1996)에서, 척추 장애를 가진 주인공 콰지모도는 파리의 영주 겸 판사인 프롤로에 의해 노트르담 대성당의 종탑에서 갇혀 산다. 콰지모도는 종탑 밖으로 나가고 싶어 하지만, 프롤로는 이를 저지한다. 이 상황에서 콰지모도와 프롤로가 함께 부른 노래가 「Out There」이다. 노래 [「Out There」](https://youtu.be/94NNTc44H44?si=li-ICx21taHLR81_) 전반부는 좁은 음역대와 반음계적 하행 및 비화성음을 이용하여 웅장하고 무거운 곡조로 노래가 진행된다. 프롤로는 장애는 죄고, 세상은 장애를 가진 그를 멸시할 것이라며 콰지모도에게 종탑 밖으로 나가지 말라고 명령한다. 프롤로는 오랜시간동안 콰지모도를 억압하고 콰지모도의 장애를 비난했었기에, 콰지모도는 자신의 장애에 대한 비난을 당연시하며 프롤로에게 복종한다. 이처럼 전반부에서는 프롤로의 비장애중심주의적인 시선을 보여준다. 전반부와는 달리, 후반부에서는 프롤로의 강요와 자신의 모습을 사람들의 멸시할 것이라는 두려움에 의해 평생을 종탑 밖으로 나가지 못한 슬픔과 그저 종탑 바깥의 세상을 거닐고 싶어하는 조그마한 소망을 노래하는 콰지모도의 독백이 이어진다. 후반부는 콰지모도의 소망을 노래하는 만큼, 넒은 음역대 사이에서의 음정 도약을 사용하는 밝으면서도 당찬 곡조가 노래를 이끈다. 전반부와 후반부의 대비를 통해, 프롤로의 장애에 대한 멸시에도 콰지모도가 꿋꿋하게 지켜온 소망에 대한 간절함과 자기 결정권을 향한 욕구를 강조하여 청중으로 하여금 콰지모도의 질환서사에 더욱 공감할 수 있도록 한다.
@@ -32,3 +40,11 @@ I want Jason Mraz's ["I'm Yours"](https://youtu.be/EkHTsc9PU2A?si=LCY_CwDyAyI_HG
 ## 나의 장례식 음악
 
 나의 장례식에서는 Jason Mraz의 [「I'm Yours」](https://youtu.be/EkHTsc9PU2A?si=LCY_CwDyAyI_HGWn)가 연주되었으면 한다.「I'm Yours」는 곡 내내 잔잔하면서도 밝은 분위기로 자신이 당신의 것이라는 가사를 가지고 있는 팝송이다. 나는 이 노래를 곡의 가사나 분위기 때문에 넣고 싶은 것이 아니라, 이 노래를 처음 찾았던 때가 아직도 기억에 남을만큼 즐거웠기 때문에 이 곡이 장례식에서 연주되었으면 좋겠다. 어렸을 때 가족과 함께 텔레비전을 보면서 어느 프로그램의 bgm으로 이 노래가 나왔는데, 나는 이 노래를 알고 싶었고, 가족들과 함께 열심히 찾았던 추억이 있다. 이 노래는 처음부터 끝까지 잔잔하고 평화로운 분위기를 이어나가고 있어 들을 때 심신이 안정되는 느낌이 들기 때문에, 마음의 안정을 찾고 싶은 사람들에게 들려주고 싶은 곡이다. 
+
+## 나의 질문
+
+1. Q1: 한국 더빙판에서는 콰지모도가 자신의 소망을 말하는 밝은 후반부에서도 자신 같은 괴물을 못 봐서 그럴 것이라는 자기 비난을, 다시 말하자면 자신이 다른 사람들과는 달리 정상의 범주에 속하지 못한다는 말이 가사에 있다. 하지만 영어 원어 가사에는 이러한 가사가 없다. 그렇다면 작품 전체적으로 봤을 때 과연 콰지모도는 「Out There」의 후반부에서 자신의 장애에 대한 자기 비난을 극복했다고 볼 수 있는가? 다르게 말하자면 자신의 장애를 받아들였다고 볼 수 있는가? 'week2'
+2. Q2: 후반부에서 콰지모도가 노래를 부르며 자신의 소망을 말하는데, 이때 한국 더빙판의 경우에도 자기 비난이 섞여있더라도 밝고 당찬 선율을 유지했다. 당찬 노래가 이어졌다는 점에서, 노래를 부르며, 즉 음악을 통해 자신의 장애에 대한 자기비난을 다른 사람의 시선에 맞서는 소망으로 승화시켰고, 이를 통해 그는 자기 비난을 극복했다고 봐도 되는가? [《킹스 스피치》(2010)](./kwon-hayoung.md)에서 음악이 국왕 조지가 연설을 할 동안 느낀 고통을 사회적 낙인에 맞서는 공적 선언의 무게로 승화시켰던 것처럼 말이다. 'week6'
+3. Q3: 우리는 콰지모도의 장애가 죄와 같다는, 즉 장애가 올바르지 못하다는 프롤로의 말이 터무니없는 발언임을 이미 알고 있고, 콰지모도가 스스로의 장애를 비난하는 것 또한 있어서는 안 되는 일이라는 것을 알고 있다. 다시 말하자면 우리는 장애에 대한 비난은 올바르지 못하다고 생각한다. 그렇다면 우리가 이렇게 생각하는 이유가 무엇인가? 장애는 결함이 아니라 정체성으로 볼 수 있다고 생각하기 때문인가? 하지만 우리 사회는 여전히 장애인을 우리와 동등한 위치에서 바라보기보다는, 즉 장애를 다른 인적 특징처럼 정체성이라고 보기보다는, 동정심과 측은지심을 가지고 그들을 바라보는 경우가 많다. 그렇다면 우리는 여전히 장애를 결함으로 보지만, 장애에 대해 비난하는 것은 도덕적으로 옳지 못하기 때문에 장애에 대한 비난을 해서는 안 된다고 생각하는 것인가? 'week12'
+
+이 질문이 중요한 이유: 이 질문을 통해 「Out There」의 후반부를 기점으로 콰지모도가 자신의 장애를 받아들이며 탐구서사로 들어간 것인지, 아니면 그저 밖에 나가고 싶다는 마음이 커진 것인지 알 수 있다.
