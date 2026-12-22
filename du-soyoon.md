@@ -27,6 +27,24 @@ I chose this piece because its elegant melody beautifully expresses the separati
 
 For me, funeral music is just as much for the living as it is for the departed. I want my family and friends to hear this and regard their longing not merely as grief of farewell, but as a quiet promise connecting this world with the next, and to continue living their lives as brilliantly as possible.
 
+## My Questions
+
+1. **Q1 – Week 6**
+
+   The cheerful melody of *Yo, también* sounds warm and hopeful at first. If we listen again knowing that Daniel experiences social exclusion because of his Down syndrome, does the same melody begin to sound like a mask that hides his loneliness?
+
+2. **Q2 – Week 13**
+
+   If the theme song connects Daniel's scattered and confusing daily experiences through a steady rhythm, is the music showing his chaos as it is, or is it quietly organizing that chaos for the audience?
+
+3. **Q3 – Week 15**
+
+   When I listen to this song alongside someone with an intellectual disability in real life, am I truly listening beside that person, or am I still observing their life from the outside?
+
+### Why These Questions Matter
+
+These questions encourage me to listen to *Yo, también* not simply as background music that explains Down syndrome, but as a musical experience that invites me to consider Daniel's perspective. I want to imagine listening alongside him, as if we were sitting next to each other wearing the same headphones.
+
 # 미 투
 
 영화 《미 투》(Yo, también, 2009)에서 기예 밀키웨이가 작곡한 오리지널 영화 음악은 다운증후군을 가진 34세 세비야 청년 다니엘의 이야기를 함께한다. 다니엘은 다운증후군을 가진 사람으로서 유럽 최초로 대학 학위를 취득한 인물로, 세비야 공공 행정기관에서 일을 시작하면서 동료 로라를 만난다. 두 사람은 가까운 우정에서 사랑으로 관계를 발전시키며, 동료와 가족이 품고 있는 사회적 편견과 무의식적인 기대에 맞서 나아간다.
@@ -44,3 +62,22 @@ For me, funeral music is just as much for the living as it is for the departed. 
 이 곡의 우아한 선율이 영혼과 육체의 이별을 아름답게 표현한다고 생각해 선택했으며, 이는 죽음을 삶의 의미 있는 여정으로 받아들이는 탐구 서사의 관점과도 일치한다. 이를 통해 제가 평생 소중히 여겼던 삶의 가치와 신념을 남아 있는 사람들에게 전하고 싶습니다.
 
 장례 음악은 떠나는 사람만큼이나 남은 이들을 위한 것이라고 생각합니다. 가족과 친구들이 이 노래를 듣고 슬픔을 단순한 이별로만 받아들이기보다, 그리움을 이 세상과 저세상을 잇는 조용한 약속으로 여기고 앞으로의 삶을 더욱 찬란하게 살아가기를 바랍니다.
+
+## 나의 질문들
+
+1. **Q1 – 6주차**
+
+   〈요, 탐비엔〉의 경쾌한 멜로디는 처음 들었을 때 따뜻하고 희망적으로 느껴진다. 하지만 다니엘이 다운증후군으로 인해 사회적 배제를 경험한다는 사실을 알고 다시 들으면, 같은 멜로디가 그의 외로움을 가리는 가면처럼 들리기 시작할까?
+
+2. **Q2 – 13주차**
+
+   주제곡이 일정한 리듬을 통해 다니엘의 흩어지고 혼란스러운 일상을 연결한다면, 음악은 그의 혼돈을 있는 그대로 보여 주는 것일까, 아니면 관객을 위해 그 혼돈을 조용히 정돈해 주는 것일까?
+
+3. **Q3 – 15주차**
+
+   실제로 지적장애가 있는 사람과 함께 이 노래를 들을 때, 나는 그 사람의 곁에서 진정으로 함께 듣고 있는 것일까, 아니면 여전히 그의 삶을 외부에서 바라보고 있는 것일까?
+
+### 이 질문들이 중요한 이유
+
+이러한 질문들은 나로 하여금 〈요, 탐비엔〉을 단순히 다운증후군을 설명하는 배경음악으로 듣는 것이 아니라, 다니엘의 관점에서 생각해 보도록 이끈다. 마치 같은 헤드폰을 끼고 나란히 앉아 함께 음악을 듣는 것처럼, 그의 경험을 함께 이해하고자 한다.
+
