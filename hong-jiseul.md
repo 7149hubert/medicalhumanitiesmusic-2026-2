@@ -3,7 +3,7 @@ Title: CODA
 Year: 2021
 Genre: Film
 Music: Both Sides Now
-Composer: Joni Mitchell (1943 - living)
+Composer: Joni Mitchell (1943-)
 Disease: Deafness
 ICD: AB52 
 ---
@@ -23,7 +23,7 @@ At my funeral, I would like ["Never Goodbye"](https://www.youtube.com/watch?v=Gh
 ## My Questions
 
 1. Q1: In the moment when Ruby's family, up in the balcony, cannot follow "Both Sides Now," which reaches them only as sound, can music no longer be a path that connects them to their daughter? `Week 2`
-2. Q2: If the moment the family cannot follow the song is seen as a chaos narrative, does that chaos come from deafness itself, or from the structure between a family that must rely on Ruby for interpreting and their livelihood and a society built for those who hear? `Week 13`
+2. Q2: If the chaos of the family being unable to follow the song turns into a quest narrative the moment Ruby carries the song into sign language, is that turn a resolution of the chaos, or does the work of bridging a hearing society and her family simply fall back on Ruby alone? `Week 13`
 3. Q3: Outside the standard of "normal" listening set by those who hear, what would it take for music to become not a test that only hearing people can pass but, as in [*A Silent Voice*](./oh-kyungseok.md), a bridge of communication that connects me, someone who hears, with those who do not? `Week 11`
 
 Why these questions matter: These questions matter because they move beyond a view of deafness as only a lack to be fixed or something to be overcome, and lead me to reflect on how I and our society should meet people who experience music in ways other than through sound.
@@ -43,7 +43,7 @@ Why these questions matter: These questions matter because they move beyond a vi
 ## 나의 질문
 
 1. Q1: 위층 객석의 루비 가족이 소리로만 흘러나오는 「Both Sides Now」를 따라가지 못하는 순간, 그들에게 음악은 더 이상 딸과 이어지는 통로가 될 수 없는 것일까? `Week 2`
-2. Q2: 가족이 그 노래를 따라가지 못하는 순간을 혼돈 서사로 본다면, 이 혼돈은 청각장애 자체에서 비롯된 것일까, 아니면 루비에게 통역과 생계를 기대야 하는 가족과 들리는 사회 사이의 구조에서 비롯된 것일까? `Week 13`
+2. Q2: 가족이 그 노래를 따라가지 못하던 혼돈이 루비가 수어로 노래를 옮기는 순간 탐구 서사로 바뀐다면, 그 전환은 혼돈이 풀린 것일까, 아니면 들리는 사회와 가족 사이를 잇는 일이 다시 루비 한 사람의 몫으로 옮겨진 것일까? `Week 13`
 3. Q3: 듣는 사람이 정해 둔 '정상적인 청취'의 기준 밖에서, 음악이 들을 수 있는 사람만 통과하는 시험대가 아니라 [《목소리의 형태》](./oh-kyungseok.md)에서처럼 듣는 나와 듣지 못하는 사람이 서로 이어지는 소통의 다리가 되려면 무엇이 필요할까? `Week 11`
 
 이 질문이 중요한 이유: 이 질문은 청각장애를 고쳐야 할 결핍이나 극복의 대상으로만 보는 관점에서 벗어나, 소리가 아닌 다른 방식으로 음악을 느끼는 사람들을 나와 우리 사회가 어떤 태도로 마주해야 하는지 성찰하게 만들기 때문에 중요하다.
