@@ -18,7 +18,7 @@ Will’s illness narrative in *Me Before You* does not remain confined to a sing
 ## My Funeral Music
 At my funeral, I would like 015B's ["Goodbye Now (이젠 안녕)"](https://www.youtube.com/watch?v=QrqYvbdAYcE&list=RDQrqYvbdAYcE&start_radio=1) to be played. In Korea, this song is often sung together at the end of graduations and gatherings, which makes it one of the most familiar farewell songs. I chose it because it feels less like a sorrowful parting and more like a calm wave goodbye, full of gratitude for the good times we shared. I want to offer a light-hearted final farewell to everyone who laughed and spent time with me. I hope you will grieve fully at my funeral, but once this song ends, I hope you will remember me in your hearts and return to your daily lives, living happily.
 
-## My Question
+## My Questions
 1. Q1: As Will begins a new experience with Louisa’s help, when “Unsteady” plays, does the music express his anticipation of change, or does it reveal his unstable inner turmoil as he still longs for his past? 'Week 3'
 2. Q2: Will, together with Louisa, seeks new destinations and plans a bucket list, encountering new possibilities in life. Then does this change mean that Will is moving from a narrative of chaos to one of the illness of inquiry, or is it another process of chaos in which despair and hope coexist? 'Week 13'
 3. Q3: Do those who empathize with Will’s loneliness and anxiety while listening to “Unsteady” in the film truly understand his emotions, or are [they merely musically interpreting Will’s suffering from the perspective of a non-disabled person?](./kim-yunsang.md) 'Week 15'
@@ -40,6 +40,6 @@ Why this question is important: These questions are important because they allow
 ## 나의 질문
 1. Q1: 윌이 루이자의 도움으로 새로운 경험을 시작하는 과정에서 「Unsteady」가 흐를 때, 이 음악은 윌의 변화에 대한 기대를 표현하는 것일까, 아니면 여전히 과거의 삶을 그리워하는 그의 불안정한 내면을 드러내는 것일까? 'Week 3'
 2. Q2: 윌은 루이자와 함께 여행지를 찾고 버킷리스트를 계획하며 삶의 새로운 가능성을 마주한다. 그렇다면 이러한 변화는 윌이 혼돈의 서사에서 탐구의 질환서사로 나아가고 있다는 의미일까, 아니면 절망과 희망이 공존하는 또 다른 혼돈의 과정일까? 'Week 13'
-3. Q3: 영화 속 「Unsteady」를 들으며 윌의 외로움과 불안에 공감하는 사람들은 그의 감정을 진정으로 이해하고 있는 것일까?, 혹은 [비장애인의 시선](./kimm-yunsang.md)에서 윌의 고통을 음악적으로 아름답게 해석하고 있는 것은 아닐까? 'Week 15'
+3. Q3: 영화 속 「Unsteady」를 들으며 윌의 외로움과 불안에 공감하는 사람들은 그의 감정을 진정으로 이해하고 있는 것일까?, 혹은 [비장애인의 시선](./kim-yunsang.md)에서 윌의 고통을 음악적으로 아름답게 해석하고 있는 것은 아닐까? 'Week 15'
    
 이 질문이 중요한 이유: 이 질문들은 음악이 인물의 내면과 질환서사의 변화를 어떻게 전달하는지 살펴볼 수 있다는 점에서 중요하다. 또한 윌의 심리적 변화가 단순한 극복의 과정인지 고민하고, 장애를 경험하지 않은 관객이 그의 고통에 공감하는 방식과 그 한계를 돌아보게 한다.
