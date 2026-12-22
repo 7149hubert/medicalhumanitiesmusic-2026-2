@@ -27,7 +27,7 @@ At my funeral, I would like Oasis's [「"Don't Look Back in Anger"」](https://w
 
 1. Q1: When Helfgott collapses right after the Rachmaninoff Third, why does the most brilliant sound coincide with his most painful moment? `Week 3`
 2. Q2: When "Flight of the Bumblebee" speaks in place of his scattered words in the restaurant, has he entered a quest narrative in Frank's sense, or does our admiration keep us from hearing the chaos that remains? `Week 13`
-3. Q3: [Yeeun Kim's entry on Shine](./kim-yeeun.md) hears the music as David's own voice. How would I listen to the pain of someone who has no brilliant performance to offer? `Week 15`
+3. Q3: [Yeeun Kim's entry on Shine](./kim-yeeun.md) hears the music as David's own voice. When admiration for David's talent turns into the judgment that "if he can play like that, he must be all right," how does his everyday suffering get buried? And how can we be moved by his performance while still hearing the sounds that this very emotion causes us to miss? `Week 15`
 
 Why these questions matter: They make me ask whether I am listening to a person or only to his talent. They also turn my attention to people whose pain never sounds beautiful.
 
