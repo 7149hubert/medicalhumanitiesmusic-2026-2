@@ -1,5 +1,5 @@
-
-| --- | --- |
+|  |  |
+|---|---|
 | Title | Me Too |
 | Year | 2009 |
 | Genre | Drama |
@@ -8,7 +8,6 @@
 | Singer | La Casa Azul |
 | Disease | Down Syndrome (Trisomy 21) |
 | ICD | Q90.9 |
-
 # Me Too
 
 In the film *Me Too* (2009), the original score composed by Guille Milkyway runs through the story of Daniel, a 34-year-old man with Down syndrome who is the first European person with the condition to obtain a university degree. After he starts working in public administration in Seville, he meets his coworker Laura, and their relationship grows from close friendship into romance, pushing back against widespread social prejudice and unexamined expectations from colleagues and family.
