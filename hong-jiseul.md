@@ -24,7 +24,7 @@ At my funeral, I would like ["Never Goodbye"](https://www.youtube.com/watch?v=Gh
 
 1. Q1: In the moment when Ruby's family, up in the balcony, cannot follow "Both Sides Now," which reaches them only as sound, can music no longer be a path that connects them to their daughter, or can it still connect them without sound, through Ruby's expressions and gestures on stage? `Week 2`
 2. Q2: If the moment the family cannot follow the song is seen as a chaos narrative, does that chaos come from deafness itself, or from the structure between a family that must rely on Ruby for interpreting and their livelihood and a society built for those who hear? `Week 13`
-3. Q3: Outside the standard of "normal" listening set by those who hear, what would it take for music to become not a test that only hearing people can pass but, as in [*A Silent Voice*](./oh-kyungseok.md), a bridge of communication that connects me, someone who hears, with those who do not, what would those who make music and those who listen to it each need? `Week 11`
+3. Q3: Outside the standard of "normal" listening set by those who hear, for music to become not a test that only hearing people can pass but, as in [*A Silent Voice*](./oh-kyungseok.md), a bridge of communication that connects me, someone who hears, with those who do not, what would those who make music and those who listen to it each need? `Week 11`
 
 Why these questions matter: These questions matter because they move beyond a view of deafness as only a lack to be fixed or something to be overcome, and lead me to reflect on how I and our society should meet people who experience music in ways other than through sound.
 
