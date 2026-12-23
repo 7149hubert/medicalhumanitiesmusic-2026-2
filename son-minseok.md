@@ -18,7 +18,7 @@ The pause makes me question my own expectation that Peter should finish the conc
 
 Beethoven completed this quartet in 1826, when he was already deaf. He could still compose, while Peter must leave the ensemble; I would not take either response as a rule for how someone ought to live with a changing body. The reflection on [*CODA*](./sung-minje.md) offers a useful comparison: Frank puts his hand on Ruby's throat to feel her singing, while Peter steps aside so another cellist can continue. In *CODA*, music is shared by changing how it is perceived; in *A Late Quartet*, it continues through a change in the ensemble. Both scenes ask others to adjust their expectations instead of demanding that one body keep doing what it cannot.
 
-I read Peter's move from wanting to play as before toward redefining his place in the quartet as a shift from restitution toward quest. The silence in the final concert unsettles the audience's expectation of an uninterrupted performance. Calling this a quest narrative, however, may still make his decision seem acceptable only because it gives the ensemble a new beginning. I want to leave open what that reading misses about the loss of a role he has held for so long.
+I read Peter's move from wanting to play as before toward redefining his place in the quartet as a shift from restitution toward quest. The silence in the final concert unsettles the audience's expectation of an uninterrupted performance. But if the film ended when he stopped playing, before he introduced his replacement, I would find it harder to call his choice a quest narrative. My reading depends partly on knowing that the quartet will continue with another cellist. Without that ending, I would want to hear more from Peter before deciding what his withdrawal means, rather than treating an unresolved ending as evidence of chaos. His decision to stop should not need to give the ensemble a new beginning in order for me to respect it.
 
 <img src="./son-minseok.png" alt="A cello stands beside an empty chair with a bow resting on its seat. Three more empty chairs and music stands sit farther back in the rehearsal space." style="width:25%;" />
 
@@ -29,7 +29,7 @@ At my funeral, I would like the first movement, [Adagio ma non troppo e molto es
 ## My Questions
 
 1. Q1: When Peter stops playing Op. 131 and introduces his replacement, how do I distinguish what I hear in that silence as bodily difficulty from the distress of leaving a place he has held for so long? `Week 6`
-2. Q2: When I read that silence as a quest narrative in Frank's sense, to what extent does my interpretation still expect Peter to demonstrate a new role or meaning after he steps aside? `Week 13`
+2. Q2: If the film ended when Peter stopped playing, before he introduced his replacement, would I still read his silence as a quest narrative in Frank's sense? How much does that reading depend on expecting his withdrawal to give the quartet a new beginning? `Week 13`
 3. Q3: Thinking about the limits of that interpretation alongside [the scene in CODA where Frank feels singing through vibration](./sung-minje.md), how can I keep asking what support and space another person wants at school or work, without either pressuring them to keep going or deciding their limits for them? `Week 15`
 
 Why these questions matter: These questions keep me from assuming that explaining Peter's silence means I have understood his experience. They also make me examine how I leave room for another person's account in everyday life.
@@ -44,7 +44,7 @@ Why these questions matter: These questions keep me from assuming that explainin
 
 베토벤은 이미 청력을 잃은 말년인 1826년에 이 곡을 완성했다. 베토벤은 작곡을 이어 갔고 피터는 합주에서 물러나지만, 나는 어느 한쪽을 몸의 변화에 대응하는 정답으로 삼고 싶지는 않다. [《코다》의 단상](./sung-minje.md)과 비교하면 이 점이 더 분명해진다. 프랭크는 루비의 목에 손을 대어 노래를 느끼고, 피터는 다른 첼리스트가 연주를 이어 갈 수 있도록 자리를 넘긴다. 《코다》에서는 음악을 느끼는 방식이, 《마지막 4중주》에서는 함께 연주하는 구성이 바뀐다. 두 장면 모두 한 사람의 몸에 계속 같은 일을 요구하기보다 주변 사람들이 기대와 방식을 바꾸어야 한다고 생각하게 한다.
 
-나는 예전처럼 연주하려던 피터가 사중주단 안에서 자신의 자리를 다시 정하는 과정을 복원에서 탐구로 옮겨 가는 서사로 읽었다. 마지막 공연의 침묵은 연주가 끊기지 않고 계속되리라는 관객의 기대를 흔든다. 다만 이를 탐구 서사라고 부를 때, 나는 그의 선택이 합주에 새 출발을 가져다준다는 이유로만 물러남을 받아들이고 있는지도 돌아보게 된다. 이 해석만으로는 오랫동안 지켜 온 역할을 떠나는 상실까지 다 설명할 수 없다고 생각한다.
+나는 예전처럼 연주하려던 피터가 사중주단 안에서 자신의 자리를 다시 정하는 과정을 복원에서 탐구로 옮겨 가는 서사로 읽었다. 마지막 공연의 침묵은 연주가 끊기지 않고 계속되리라는 관객의 기대를 흔든다. 그런데 후임을 소개하기 전, 피터가 연주를 멈추는 순간에 영화가 끝났다면 그의 선택을 지금처럼 탐구 서사라고 부르기는 어려울 것 같다. 내 해석은 다른 첼리스트와 합주가 이어진다는 결말에도 기대고 있기 때문이다. 그런 결말이 없다면, 끝맺음이 없다는 이유로 혼돈 서사라고 정하기보다 피터에게 이 물러남이 어떤 의미인지 더 듣고 싶다. 합주에 새 출발을 가져다주지 않더라도 그의 멈춤을 존중할 수 있어야 한다고 생각한다.
 
 <img src="./son-minseok.png" alt="첼로가 빈 의자 옆에 세워져 있고 의자 위에는 활이 놓여 있다. 뒤쪽에는 빈 의자 세 개와 보면대가 놓여 있다." style="width:25%;" />
 
@@ -55,7 +55,7 @@ Why these questions matter: These questions keep me from assuming that explainin
 ## 나의 질문
 
 1. Q1: 피터가 Op. 131 연주를 멈추고 후임을 소개할 때, 나는 그 침묵에서 몸의 어려움과 오래 지켜 온 자리를 떠나는 괴로움을 어떻게 구별해 듣고 있는가? `Week 6`
-2. Q2: 그 침묵을 프랭크의 탐구 서사로 읽는 나의 해석에는, 피터가 물러난 뒤에도 새로운 역할이나 의미를 보여 주어야 한다는 기대가 어디까지 섞여 있는가? `Week 13`
+2. Q2: 영화가 피터의 후임 소개 전에, 그가 연주를 멈추는 순간에 끝났다면 나는 그 침묵을 여전히 프랭크의 탐구 서사로 읽었을까? 그 해석에는 그의 물러남이 사중주단에 새 출발을 가져다주어야 한다는 기대가 얼마나 섞여 있는가? `Week 13`
 3. Q3: 이 해석의 한계를 [《코다》에서 프랭크가 진동으로 노래를 느끼는 장면](./sung-minje.md)과 연결해 볼 때, 학교나 일터에서 상대에게 계속 해내라고 압박하거나 내가 먼저 가능성을 제한하지 않으면서, 그가 원하는 도움과 거리를 어떻게 계속 확인할 수 있을까? `Week 15`
 
 이 질문이 중요한 이유: 나는 피터의 멈춤을 설명하는 내 글이 그의 경험까지 대신 정하고 있지는 않은지 묻고 싶다. 이 질문은 작품을 읽는 방식뿐 아니라, 일상에서 다른 사람의 말을 기다리는 나의 태도와도 관련된다.
