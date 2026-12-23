@@ -22,9 +22,10 @@ At my funeral, I would like Simon & Garfunkel's ["Bridge Over Troubled Water"](h
 
 ## My Questions
 
-1. Q1: The scene in which Stella walks with Will while reducing the six-foot distancing rule to five feet is portrayed as an act of autonomous resistance against the illness. When taking a fatal risk of infection is glorified as courage or love within a romance narrative, what distortions arise in how audiences view safety protocols for chronic illnesses? `Week 2`
-2. Q2: From the perspective of the aesthetics of suffering, which consumes illness and loss as material for aesthetic emotion, how does this portrayal erase or distort the strict safety protocols that people with chronic illnesses must follow every day in the audience's perception? `Week 6`
-3. Q3: When our society demands a complete cure or a return to a normal daily life as the natural goal and best possible ending for illness and disability, in what ways is the present of [those living with bodies that can never be restored being devalued](./you-minseo.md)? `Week 13`
+- 1. Q1: The scene in which Stella walks with Will while reducing the six-foot distancing rule to five feet is portrayed as an act of autonomous resistance against the illness. When taking a fatal risk of infection is glorified as courage or love within a romance narrative, what distortions arise in how audiences view safety protocols for chronic illnesses? `Week 2`
++ 1. Q1: When narratives emphasizing an individual's effort and love to overcome illness are repeated, how does the audience come to perceive the responsibility of society and the medical environment to ensure the patient's safety, and in what way can that responsibility be shifted onto individual courage and sacrifice? `Week 2`
+- 2. Q2: From the perspective of the aesthetics of suffering, which consumes illness and loss as material for aesthetic emotion, how does this portrayal erase or distort the strict safety protocols that people with chronic illnesses must follow every day in the audience's perception? `Week 6`
+- 3. Q3: When our society demands a complete cure or a return to a normal daily life as the natural goal and best possible ending for illness and disability, in what ways is the present of [those living with bodies that can never be restored being devalued](./you-minseo.md)? `Week 13`
 
 Why these questions matter: These questions are important because they move beyond a perspective that consumes illness solely as something to be cured or overcome, prompting reflection on what attitude I and our society should take toward the suffering of those living with ill bodies.
 
@@ -42,8 +43,9 @@ Why these questions matter: These questions are important because they move beyo
 
 ## 나의 질문
 
-1. Q1: 스텔라가 낭포성 섬유증 환자의 생명과 직결된 6피트 거리 두기 수칙을 5피트로 줄이며 윌과 함께 걷는 장면은 질병에 맞서는 주체적인 저항으로 그려진다. 치명적인 감염 위험을 감수하는 행위가 로맨스 서사 속에서 용기나 사랑으로 미화될 때, 관객이 만성 질환의 안전 수칙을 바라보는 시선에는 어떤 왜곡이 생길까? `Week 2`
-2. Q2: 질병과 상실을 심미적 감동의 재료로 소비하는 고통의 미학의 관점에서 볼 때, 이러한 연출은 만성 질환자가 매일 지켜야 하는 엄격한 안전 수칙을 관객의 인식 속에서 어떻게 지우거나 변질시킬까? `Week 6`
-3. Q3: 우리 사회가 질병과 장애를 향해 완치, 또는 정상적인 일상으로의 복귀를 당연한 목표이자 최선의 결말로 요구할 때, 끝내 [복원될 수 없는 몸을 안고 살아가는 사람들](./you-minseo.md)의 현재는 어떤 방식으로 평가절하되고 있을까? `Week 13`
+- 1. Q1: 스텔라가 낭포성 섬유증 환자의 생명과 직결된 6피트 거리 두기 수칙을 5피트로 줄이며 윌과 함께 걷는 장면은 질병에 맞서는 주체적인 저항으로 그려진다. 치명적인 감염 위험을 감수하는 행위가 로맨스 서사 속에서 용기나 사랑으로 미화될 때, 관객이 만성 질환의 안전 수칙을 바라보는 시선에는 어떤 왜곡이 생길까? `Week 2`
++ 1. Q1: 질병을 극복하기 위한 개인의 노력과 사랑을 강조하는 서사가 반복될 때, 관객은 환자의 안전을 보장해야 할 사회와 의료 환경의 책임을 어떻게 인식하게 되며 그 책임은 어떤 방식으로 개인의 용기와 희생에 떠넘겨질 수 있을까? `Week 2`
+- 2. Q2: 질병과 상실을 심미적 감동의 재료로 소비하는 고통의 미학의 관점에서 볼 때, 이러한 연출은 만성 질환자가 매일 지켜야 하는 엄격한 안전 수칙을 관객의 인식 속에서 어떻게 지우거나 변질시킬까? `Week 6`
+- 3. Q3: 우리 사회가 질병과 장애를 향해 완치, 또는 정상적인 일상으로의 복귀를 당연한 목표이자 최선의 결말로 요구할 때, 끝내 [복원될 수 없는 몸을 안고 살아가는 사람들](./you-minseo.md)의 현재는 어떤 방식으로 평가절하되고 있을까? `Week 13`
 
 이 질문이 중요한 이유: 이 질문은 질병을 완치나 극복의 대상으로만 소비하는 관점에서 벗어나, 아픈 몸을 안고 살아가는 사람들의 고통을 나와 우리 사회가 어떤 태도로 대해야 하는지 성찰하게 만들기 때문에 중요하다.
