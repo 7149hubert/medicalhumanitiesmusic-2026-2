@@ -10,7 +10,7 @@ ICD: C71.9
 
 # The Music Never Stopped
 
-*The Music Never Stopped* (2011) is a film directed by Jim Kohlberg. This American musical drama tells the story of a man who has difficulty forming new memories due to brain damage caused by a brain tumor. I also found it interesting that the film is based on an essay called "The Last Hippie," which is included in Oliver Sacks's book An Anthropologist on Mars. I found the film meaningful because it is based on a real case and shows the relationship between a person with memory impairment and his family through music.
+*The Music Never Stopped* (2011) is a film directed by Jim Kohlberg. This American musical drama tells the story of a man who has difficulty forming new memories due to brain damage caused by a brain tumor. I also found it interesting that the film is based on an essay called "The Last Hippie," which is included in Oliver Sacks's book *An Anthropologist on Mars*. I found the film meaningful because it is based on a real case and shows the relationship between a person with memory impairment and his family through music.
 
 # Music Information
 
@@ -26,7 +26,7 @@ What I found most interesting about the film was that Gabriel usually had diffic
 
 # Reading through the Three Types of Illness Narratives
 
-I think The Music Never Stopped is closer to a quest narrative, although it also includes elements of restitution and chaos. At first, Henry tries to help Gabriel return to his old self, which reminds me of a restitution narrative. The family also experiences confusion because of Gabriel's sudden memory loss, which shows elements of chaos. However, when Gabriel listens to The Beatles and starts talking about their music, I felt that music helps him and his father become closer again. Even though Gabriel cannot completely return to his previous life, he finds a new way to communicate with his father through music, which is why I think this story is closer to a quest narrative.
+I think *The Music Never Stopped* is closer to a quest narrative, although it also includes elements of restitution and chaos. At first, Henry tries to help Gabriel return to his old self, which reminds me of a restitution narrative. The family also experiences confusion because of Gabriel's sudden memory loss, which shows elements of chaos. However, when Gabriel listens to The Beatles and starts talking about their music, I felt that music helps him and his father become closer again. Even though Gabriel cannot completely return to his previous life, he finds a new way to communicate with his father through music, which is why I think this story is closer to a quest narrative.
 
 <img src="./jo-minseong.png" alt="A father is playing the guitar while his son listens to music through headphones, and the two are smiling at each other. Sheet music and musical notes connect the two, while a glowing brain is depicted in the upper right corner. This image represents how music can stimulate memory and help maintain the bond between family members." style="width100%;" />
 
@@ -36,13 +36,13 @@ The song I would like to play at my funeral is [You'll Never Walk Alone](https:/
 
 ## My Questions
 
-Q1. Gabriel usually has difficulty keeping a conversation going, but when he listens to music, his expression brightens and he begins to express his memories and feelings. Does this mean that we tend to judge someone's ability to express themselves mainly through speech or language? How should we understand and accept other forms of expression, such as music or body movements? 'Week 11'
+Q1. Gabriel usually has difficulty keeping a conversation going, but when he listens to music, his expression brightens and he begins to express his memories and feelings. Does this mean that when we try to understand others' expressions, we tend to judge them mainly through speech or language? How should we understand and accept other forms of expression, such as music or body movements? 'Week 11'
 
-Q2. Through music, Gabriel gradually reconnects with his past memories and his relationship with his father. However, by the end of the film, he does not completely return to the way he was before. Can classifying a person's experience of illness into categories such as restitution or quest fully explain what that person has gone through? To what extent can illness narratives be explained through a single category? 'Week 13'
+Q2. Through music, Gabriel gradually reconnects with his past memories and his relationship with his father, but even at the end of the film, he does not completely return to the way he was before. Can dividing the experiences of people living with illness into categories such as restitution or quest fully explain what they have gone through? To what extent can illness narratives be explained through a single category? 'Week 13'
 
-Q3. In The Music Never Stopped, Gabriel expresses his memories and feelings through music. In The King's Speech, King George VI continues his speech one phrase at a time with the help of his speech therapist, Lionel Logue. Both characters find their own ways to express themselves, with the patience and support of others along the way. When listening to someone's story, how long should we wait, and how can we stay by their side and support them? 'Week 15'
+Q3. In *The Music Never Stopped*, Gabriel expresses his memories and feelings through music, while in *The King's Speech*, King George VI continues his speech one phrase at a time with the help of his speech therapist, Lionel Logue. In both films, the two characters continue to express themselves in their own ways, with the patience and support of those around them. When listening to others, how much should we respect and wait for their ways of communicating and expressing themselves? Also, how can we make sure that our efforts to be considerate and patient do not become a burden or an interference for them? 'Week 15'
 
-Why These Questions Matter: I think everyone has different ways of expressing their feelings and experiences, and there is no single right way to understand them. Through these questions, I want to think about how we can listen to others and build relationships with them without judging their expressions based on our own standards.
+Why These Questions Matter: I think everyone has different ways of expressing their feelings and experiences through communication, and there is no single correct way to understand them. When communicating with others, I feel it is important to think about how our efforts to understand and care for someone can sometimes become a burden for them. This makes me think about how we can respect another person's way of expressing themselves while also offering appropriate help. Through these questions, I want to think about how we can listen to and understand people who express themselves differently from us, and how we can build relationships based on mutual respect.
 
 # The Music Never Stopped
 
