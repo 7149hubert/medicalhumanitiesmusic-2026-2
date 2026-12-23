@@ -20,6 +20,8 @@ Beethoven completed this quartet in 1826, when he was already deaf. He could sti
 
 I read Peter's move from wanting to play as before toward redefining his place in the quartet as a shift from restitution toward quest. The silence in the final concert unsettles the audience's expectation of an uninterrupted performance. But if the film ended when he stopped playing, before he introduced his replacement, I would find it harder to call his choice a quest narrative. My reading depends partly on knowing that the quartet will continue with another cellist. Without that ending, I would want to hear more from Peter before deciding what his withdrawal means, rather than treating an unresolved ending as evidence of chaos. His decision to stop should not need to give the ensemble a new beginning in order for me to respect it.
 
+For now, I would call that moment a pause, without deciding what must come next. Waiting for Peter to find meaning could still become an expectation that he will eventually give me an answer. Staying beside him would begin with not rushing that answer and asking whether he wants company or space.
+
 <img src="./son-minseok.png" alt="A cello stands beside an empty chair with a bow resting on its seat. Three more empty chairs and music stands sit farther back in the rehearsal space." style="width:25%;" />
 
 ## My Funeral Music
@@ -29,7 +31,7 @@ At my funeral, I would like the first movement, [Adagio ma non troppo e molto es
 ## My Questions
 
 1. Q1: When Peter stops playing Op. 131 and introduces his replacement, how do I distinguish what I hear in that silence as bodily difficulty from the distress of leaving a place he has held for so long? `Week 6`
-2. Q2: If the film ended when Peter stopped playing, before he introduced his replacement, would I still read his silence as a quest narrative in Frank's sense? How much does that reading depend on expecting his withdrawal to give the quartet a new beginning? `Week 13`
+2. Q2: If the film ended when Peter stopped playing, before he introduced his replacement, would I still read his silence as a quest narrative in Frank's sense? When no new role or meaning follows, how can I stay with that silence without treating it as a stage he ought to move beyond? `Week 13`
 3. Q3: Thinking about the limits of that interpretation alongside [the scene in CODA where Frank feels singing through vibration](./sung-minje.md), how can I keep asking what support and space another person wants at school or work, without either pressuring them to keep going or deciding their limits for them? `Week 15`
 
 Why these questions matter: These questions keep me from assuming that explaining Peter's silence means I have understood his experience. They also make me examine how I leave room for another person's account in everyday life.
@@ -46,6 +48,8 @@ Why these questions matter: These questions keep me from assuming that explainin
 
 나는 예전처럼 연주하려던 피터가 사중주단 안에서 자신의 자리를 다시 정하는 과정을 복원에서 탐구로 옮겨 가는 서사로 읽었다. 마지막 공연의 침묵은 연주가 끊기지 않고 계속되리라는 관객의 기대를 흔든다. 그런데 후임을 소개하기 전, 피터가 연주를 멈추는 순간에 영화가 끝났다면 그의 선택을 지금처럼 탐구 서사라고 부르기는 어려울 것 같다. 내 해석은 다른 첼리스트와 합주가 이어진다는 결말에도 기대고 있기 때문이다. 그런 결말이 없다면, 끝맺음이 없다는 이유로 혼돈 서사라고 정하기보다 피터에게 이 물러남이 어떤 의미인지 더 듣고 싶다. 합주에 새 출발을 가져다주지 않더라도 그의 멈춤을 존중할 수 있어야 한다고 생각한다.
 
+나는 우선 그다음을 정하지 않고 그 순간을 ‘멈춤’이라고만 부르고 싶다. 피터가 의미를 찾을 때까지 기다린다고 말하면, 언젠가는 답을 내놓아야 한다는 요구가 될 수도 있다. 곁에 머무는 일은 대답을 재촉하지 않고, 함께 있을지 혼자 있을지도 그가 고를 수 있도록 묻는 데서 시작할 것 같다.
+
 <img src="./son-minseok.png" alt="첼로가 빈 의자 옆에 세워져 있고 의자 위에는 활이 놓여 있다. 뒤쪽에는 빈 의자 세 개와 보면대가 놓여 있다." style="width:25%;" />
 
 ## 나의 장례식 음악
@@ -55,7 +59,7 @@ Why these questions matter: These questions keep me from assuming that explainin
 ## 나의 질문
 
 1. Q1: 피터가 Op. 131 연주를 멈추고 후임을 소개할 때, 나는 그 침묵에서 몸의 어려움과 오래 지켜 온 자리를 떠나는 괴로움을 어떻게 구별해 듣고 있는가? `Week 6`
-2. Q2: 영화가 피터의 후임 소개 전에, 그가 연주를 멈추는 순간에 끝났다면 나는 그 침묵을 여전히 프랭크의 탐구 서사로 읽었을까? 그 해석에는 그의 물러남이 사중주단에 새 출발을 가져다주어야 한다는 기대가 얼마나 섞여 있는가? `Week 13`
+2. Q2: 영화가 피터의 후임 소개 전에, 그가 연주를 멈추는 순간에 끝났다면 나는 그 침묵을 여전히 프랭크의 탐구 서사로 읽었을까? 그 뒤에 새로운 역할이나 의미가 제시되지 않을 때, 나는 그 침묵을 벗어나야 할 단계로 여기지 않고 어떻게 곁에 머물 수 있을까? `Week 13`
 3. Q3: 이 해석의 한계를 [《코다》에서 프랭크가 진동으로 노래를 느끼는 장면](./sung-minje.md)과 연결해 볼 때, 학교나 일터에서 상대에게 계속 해내라고 압박하거나 내가 먼저 가능성을 제한하지 않으면서, 그가 원하는 도움과 거리를 어떻게 계속 확인할 수 있을까? `Week 15`
 
 이 질문이 중요한 이유: 나는 피터의 멈춤을 설명하는 내 글이 그의 경험까지 대신 정하고 있지는 않은지 묻고 싶다. 이 질문은 작품을 읽는 방식뿐 아니라, 일상에서 다른 사람의 말을 기다리는 나의 태도와도 관련된다.
