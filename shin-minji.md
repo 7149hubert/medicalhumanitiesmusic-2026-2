@@ -1,5 +1,5 @@
 ---
-Title: Notre-Dame de Paris(1998)
+Title: Notre-Dame de Paris
 Year: 1998
 Genre: Musical
 Music: Le pape des fous
