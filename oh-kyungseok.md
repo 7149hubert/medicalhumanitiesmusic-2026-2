@@ -27,7 +27,7 @@ I would like ["In My Life"](https://www.youtube.com/watch?v=YBcdt6DsLQA) by the 
 
 1. Q1: In the final school festival scene of *A Silent Voice*, how does the gradually intensifying music of "lit(var)" communicate Shoya's emotional transformation and the pain that the characters struggle to express through words? `Week 6`
 
-2. Q2: Considering Rachel Kolb's discussion of the bodily and relational nature of music, how might Shoko experience the emotions of this scene through facial expressions, physical sensations, and relationships rather than through sound alone? `Week 11`
+2. Q2: Considering Rachel Kolb's discussion of the bodily and relational nature of music, how might Shoko experience the emotions of this scene through facial expressions, physical sensations, and relationships rather than through sound alone? What barriers to communication might remain even when people genuinely try to understand each other? `Week 11`
 
 3. Q3: If the music in the final festival scene of *A Silent Voice* primarily follows Shoya's emotional transformation, am I truly standing alongside Shoko when I am moved by the music, or am I viewing her experience from Shoya's perspective? When encountering the suffering of others through music in *A Silent Voice* and [*Loving Vincent*](./kim-chaeyeon.md), how can I become a witness who respects their experiences without imposing my own perspective on them? `Week 15`
 
@@ -52,7 +52,7 @@ Why these questions matter: These questions encourage me to reconsider whether u
 
 1. Q1: 《목소리의 형태》의 마지막 학교 축제 장면에서 점차 풍성하고 강렬해지는 「lit(var)」의 선율은 쇼야의 내면 변화와 인물들이 말로 표현하기 어려운 고통을 어떻게 전달하는가? `Week 6`
 
-2. Q2: 레이첼 콜브가 이야기한 음악의 신체성과 관계성을 고려할 때, 쇼코는 소리뿐만 아니라 표정과 신체적 감각, 타인과의 관계를 통해 이 장면의 감정을 어떻게 경험할 수 있을까? `Week 11`
+2. Q2: 레이첼 콜브가 이야기한 음악의 신체성과 관계성을 고려할 때, 쇼코는 청각에만 의존하지 않고 표정과 신체적 감각, 타인과의 관계를 통해 이 장면의 감정을 어떻게 경험할 수 있을까? 또한 서로를 진심으로 이해하려고 노력하더라도 여전히 남아 있을 수 있는 소통의 한계는 무엇일까? `Week 11`
 
 3. Q3: 《목소리의 형태》의 마지막 축제 장면에서 음악이 주로 쇼야의 내면 변화를 따라간다면, 그 음악에 감동하는 나는 진정으로 쇼코의 곁에 있는 것일까, 아니면 쇼야의 시선에서 쇼코의 경험을 바라보고 있는 것일까? 《목소리의 형태》와 [《러빙 빈센트》](./kim-chaeyeon.md)에서 음악을 통해 타인의 고통을 마주할 때, 나는 나의 관점을 상대방에게 투영하지 않고 그들의 경험을 존중하는 증인이 되기 위해 어떻게 해야 할까? `Week 15`
 
