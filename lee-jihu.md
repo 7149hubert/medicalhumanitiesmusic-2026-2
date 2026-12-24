@@ -24,7 +24,7 @@ At my funeral, I would like JONGHYUN’s [Our Season (따뜻한 겨울)](https:/
 
 1. Q1: In the Royal College of Music competition scene, when the orchestra fades away and leaves only frantic keystrokes, ragged breathing, and a pounding heartbeat, why do we feel David’s inner pain even more vividly at the very moment musical expression seems to break down—and what does that tell us about the boundary between “music” and bodily suffering? `Week 6`
 2. Q2: Between David’s playful, uninhibited Flight of the Bumblebee at the neighborhood restaurant and his eventual return to the concert stage, how does the very meaning of “playing music” shift for him—and how does that shift keep his comeback from being a restitution narrative restoring past virtuosity, turning it instead into a quest narrative lived alongside ongoing vulnerability? `Week 13`
-3. Q3: Just as listening to the pauses in [*The King's Speech*](./park-haeun.md) invites us to hear hesitation not as failure but as part of the speaker’s voice, when I listen to a musician living with mental illness or disability, whose story am I actually hearing—am I listening beside their vulnerability, or merely watching a romanticized spectacle of genius and madness? `Week 15`
+3. Q3: Just as listening to [*The King's Speech*](./park-haeun.md) asks us not to erase the king’s pauses, when I listen to a musician living with mental illness or disability, what kind of listening habit must I set aside to face their vulnerability with neither pity nor romanticized awe? `Week 15`
 
 **Why these questions matter:** Holding on to these questions keeps me from reducing David’s performance to a dramatic triumph over illness, and instead asks me to examine how I listen to the vulnerable human being behind the music.
 
@@ -44,6 +44,6 @@ At my funeral, I would like JONGHYUN’s [Our Season (따뜻한 겨울)](https:/
 
 1. Q1: 왕립음악원 콩쿠르 장면에서 오케스트라가 사라지고 급박한 건반 타격음과 거친 숨소리, 심장 박동만 남을 때, 우리는 왜 음악적 표현이 무너지는 것처럼 보이는 바로 그 순간에 데이비드의 내면적 고통을 오히려 더 생생하게 느끼게 되는가? 이 역설은 ‘음악’과 ‘몸의 고통’ 사이의 경계에 대해 무엇을 묻고 있는가? `Week 6`
 2. Q2: 동네 레스토랑에서의 자유로운 〈왕벌의 비행〉과 마지막 콘서트 무대 사이에서, 데이비드에게 ‘연주한다’라는 말의 뜻은 어떻게 달라지는가? 그리고 그 의미의 변화는 그의 무대 복귀를 과거의 천재성을 되찾는 복원 서사가 아니라, 취약함을 안고 살아가는 탐구 서사의 연장으로 읽게 만드는가? `Week 13`
-3. Q3: [《킹스 스피치》](./park-haeun.md)에서 말의 멈춤을 실패가 아닌 발화의 일부로 귀 기울여 듣는 것처럼, 내가 정신질환이나 장애를 겪는 예술가의 연주를 들을 때 나는 누구의 이야기를 듣고 있는가? 나는 그 사람의 취약함 곁에서 함께 듣고 있는가, 아니면 천재성과 광기라는 낭만적 구경거리를 소비하고 있는가? `Week 15`
+3. Q3: [《킹스 스피치》](./park-haeun.md)에서 말의 멈춤을 지우지 않고 듣는 일처럼, 정신질환이나 장애를 겪는 예술가의 연주를 들을 때 ‘동정’도 ‘찬사’도 아닌 자리에서 그 사람의 취약함을 있는 그대로 마주하려면 나는 어떤 귀를 내려놓아야 하는가? `Week 15`
 
 **이 질문이 중요한 이유:** 이 질문들을 붙들면 데이비드의 연주를 질병을 극복한 극적인 성공담으로 소비하지 않고, 음악 너머에서 숨 쉬는 취약한 한 인간 곁에서 내가 어떻게 듣고 있는지를 성찰하게 된다.
