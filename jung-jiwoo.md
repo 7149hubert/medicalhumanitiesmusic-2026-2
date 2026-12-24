@@ -26,7 +26,7 @@ I would like ["I'll Remember"](https://www.youtube.com/watch?v=toJH0cYZBX0) by D
 
 1. Q1: The lyrics of Hwanhee's "Love Sick", featured in the drama, sing of love. Is the main character's pain that we hear in this song, then, a "disease", or the experience of an "illness" in which he has to push away the person he loves? `Week 3`
 2. Q2: If this song voices Shin Joon-young's "illness" for him, is it closer to a chaos narrative or a quest narrative? `Week 13`
-3. Q3: When I, as a viewer, grieve along with dramas like *Uncontrollably Fond* or [*Queen of Tears*](./choi-minji.md), am I beside the person who is ill, or merely watching the scene? `Week 15`
+3. Q3: When viewers like me grieve over an ill character's pain in dramas like *Uncontrollably Fond* or [*Queen of Tears*](./choi-minji.md), how is that different from truly understanding their pain? What more is needed for that sadness to become understanding? `Week 15`
 
 Why these questions matter: Holding on to these questions, I can also hear the feelings of someone who is ill in a song from the drama that once sounded like only a sad love song.
 
@@ -46,8 +46,8 @@ Why these questions matter: Holding on to these questions, I can also hear the f
 
 ## 나의 질문
 
-1. Q1: 작중 환희의「사랑이 아프다」의 가사는 사랑을 노래한다. 그렇다면 이 노래가 들려주는 주인공의 아픔은 '질병'일까, 혹은 사랑하는 사람을 밀어내야 하는 '질환'의 경험일까?  `Week 3`
+1. Q1: 작중 환희의 「사랑이 아프다」의 가사는 사랑을 노래한다. 그렇다면 이 노래가 들려주는 주인공의 아픔은 '질병'일까, 혹은 사랑하는 사람을 밀어내야 하는 '질환'의 경험일까?  `Week 3`
 2. Q2: 이 노래가 신준영의 '질환'을 대신 노래한다면, 혼돈 서사에 더 가까울까, 탐구 서사에 더 가까울까? `Week 13`
-3. Q3: 《함부로 애틋하게》나 [《눈물의 여왕》](./choi-minji.md)과 같은 드라마를 보며 함께 슬퍼하는 시청자인 나는 아픈 인물의 곁에 있는 걸까, 아니면 그 장면을 구경하고 있는 걸까? `Week 15`
+3. Q3: 《함부로 애틋하게》혹은 [《눈물의 여왕》](./choi-minji.md)과 같은 드라마를 보며 나와 같은 시청자가 아픈 인물의 고통에 함께 슬퍼하는 것과 실제로 그들의 고통을 이해하는 것은 어떤 차이가 있을까? 그 슬픔이 이해로까지 이어지려면 무엇이 더 필요할까? `Week 15`
 
-이 질문이 중요한 이유: 이 질문을 붙들면 단순히 슬픈 사랑 노래로만 들리던 작중 노래에서 아픈 사람의 마음도 들을 수 있기 때문이다.
+이 질문이 중요한 이유: 이 질문을 붙들면 단순히 슬픈 사랑 노래로만 들리던 작중 노래에서 아픈 사람의 마음도 들을 수 있기 때문이다. 
